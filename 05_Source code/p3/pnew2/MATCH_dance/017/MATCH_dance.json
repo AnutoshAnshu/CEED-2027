@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ART",
+ "q": "Match each dance form with the state it is most associated with.<br><b>P</b> Kuchipudi<br><b>Q</b> Bharatanatyam<br><b>R</b> Yakshagana<br><b>S</b> Mohiniyattam<br><b>i</b> Karnataka<br><b>ii</b> Kerala<br><b>iii</b> Tamil Nadu<br><b>iv</b> Andhra Pradesh",
+ "figs": [],
+ "ans": 2,
+ "exp": "Kuchipudi: Andhra Pradesh; Bharatanatyam: Tamil Nadu; Yakshagana: Karnataka; Mohiniyattam: Kerala. Fix the pairs you are surest of first; that usually leaves only one option.",
+ "t": 50,
+ "opts_txt": [
+  "P\u2013ii, Q\u2013iv, R\u2013i, S\u2013iii",
+  "P\u2013i, Q\u2013iii, R\u2013iv, S\u2013ii",
+  "P\u2013iv, Q\u2013iii, R\u2013i, S\u2013ii",
+  "P\u2013iii, Q\u2013iv, R\u2013i, S\u2013ii"
+ ],
+ "id": "MATCH_dance"
+}

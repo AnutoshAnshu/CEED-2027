@@ -1,0 +1,271 @@
+{
+  "year": 2026,
+  "exam_date": "2026-01-18",
+  "exam_time": "09:00-12:00 IST",
+  "paper_pdf": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2026_Question_Paper.pdf",
+  "key_pdf": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2026_Answer_Key.pdf",
+  "key_status": "final (document title: 'CEED 2026, PART-A: Model Answer Key - Final')",
+  "date_source": "https://www.ceed.iitb.ac.in/2026/downloads/CEED2026_Brochure.pdf",
+  "sections": [
+    {
+      "type": "NAT",
+      "from": 1,
+      "to": 8,
+      "marks": 4,
+      "neg": 0
+    },
+    {
+      "type": "MSQ",
+      "from": 9,
+      "to": 18,
+      "marks": 4,
+      "neg": -1,
+      "partial": true
+    },
+    {
+      "type": "MCQ",
+      "from": 19,
+      "to": 44,
+      "marks": 3,
+      "neg": -0.5
+    }
+  ],
+  "answers": {
+    "1": {
+      "type": "NAT",
+      "value": null,
+      "min": 6,
+      "max": 6.5,
+      "key_text": "6 to 6.5"
+    },
+    "2": {
+      "type": "NAT",
+      "value": null,
+      "min": 126,
+      "max": 128,
+      "key_text": "126 to 128"
+    },
+    "3": {
+      "type": "NAT",
+      "value": null,
+      "min": 24.0,
+      "max": 25.5,
+      "key_text": "24.0 to 25.5"
+    },
+    "4": {
+      "type": "NAT",
+      "value": 18,
+      "min": 18,
+      "max": 18
+    },
+    "5": {
+      "type": "NAT",
+      "value": 19,
+      "min": 19,
+      "max": 19
+    },
+    "6": {
+      "type": "NAT",
+      "value": 4,
+      "min": 4,
+      "max": 4
+    },
+    "7": {
+      "type": "NAT",
+      "value": 2,
+      "min": 2,
+      "max": 2
+    },
+    "8": {
+      "type": "NAT",
+      "value": 15,
+      "min": 15,
+      "max": 15
+    },
+    "9": {
+      "type": "MSQ",
+      "value": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "10": {
+      "type": "MSQ",
+      "value": [
+        "C",
+        "D"
+      ]
+    },
+    "11": {
+      "type": "MSQ",
+      "value": [
+        "A",
+        "D"
+      ]
+    },
+    "12": {
+      "type": "MSQ",
+      "value": [
+        "B",
+        "D"
+      ]
+    },
+    "13": {
+      "type": "MSQ",
+      "value": [
+        "A",
+        "C"
+      ]
+    },
+    "14": {
+      "type": "MSQ",
+      "value": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "15": {
+      "type": "MSQ",
+      "value": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "16": {
+      "type": "MSQ",
+      "value": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "17": {
+      "type": "MSQ",
+      "value": [
+        "D"
+      ]
+    },
+    "18": {
+      "type": "MSQ",
+      "value": [
+        "B",
+        "D"
+      ]
+    },
+    "19": {
+      "type": "MCQ",
+      "value": "A"
+    },
+    "20": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "21": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "22": {
+      "type": "MCQ",
+      "value": "D"
+    },
+    "23": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "24": {
+      "type": "MCQ",
+      "value": "D"
+    },
+    "25": {
+      "type": "MCQ",
+      "value": "D"
+    },
+    "26": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "27": {
+      "type": "MCQ",
+      "value": "D"
+    },
+    "28": {
+      "type": "MCQ",
+      "value": "D"
+    },
+    "29": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "30": {
+      "type": "MCQ",
+      "value": "D"
+    },
+    "31": {
+      "type": "MCQ",
+      "value": "A"
+    },
+    "32": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "33": {
+      "type": "MCQ",
+      "value": "D"
+    },
+    "34": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "35": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "36": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "37": {
+      "type": "MCQ",
+      "value": "D"
+    },
+    "38": {
+      "type": "MCQ",
+      "value": "D"
+    },
+    "39": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "40": {
+      "type": "MCQ",
+      "value": "A"
+    },
+    "41": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "42": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "43": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "44": {
+      "type": "MCQ",
+      "value": "B"
+    }
+  },
+  "dropped": [],
+  "uncertain": [],
+  "notes": [
+    "NAT Q1-Q3 are ranges ('X to Y'); treat min/max as inclusive. value is null for range answers; score with min/max.",
+    "MSQ Q17 has a single correct option (D): selecting only D = +4; any incorrect option = -1.",
+    "No dropped / marks-to-all / alternative answers noted in the key.",
+    "Key transcribed via three independent WebFetch reads of the official PDF (direct download blocked); all reads identical."
+  ]
+}

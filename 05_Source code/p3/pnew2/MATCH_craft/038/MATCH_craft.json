@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "CRAFT",
+ "q": "Match each craft with the state it is most associated with.<br><b>P</b> Sujani embroidery<br><b>Q</b> Pattachitra<br><b>R</b> Chanderi weaving<br><b>S</b> Warli painting<br><b>i</b> Maharashtra<br><b>ii</b> Madhya Pradesh<br><b>iii</b> Bihar<br><b>iv</b> Odisha",
+ "figs": [],
+ "ans": 1,
+ "exp": "Sujani embroidery: Bihar; Pattachitra: Odisha; Chanderi weaving: Madhya Pradesh; Warli painting: Maharashtra. Fix the pairs you are surest of first; that usually leaves only one option.",
+ "t": 50,
+ "opts_txt": [
+  "P\u2013iv, Q\u2013i, R\u2013ii, S\u2013iii",
+  "P\u2013iii, Q\u2013iv, R\u2013ii, S\u2013i",
+  "P\u2013ii, Q\u2013iv, R\u2013iii, S\u2013i",
+  "P\u2013iii, Q\u2013i, R\u2013ii, S\u2013iv"
+ ],
+ "id": "MATCH_craft"
+}

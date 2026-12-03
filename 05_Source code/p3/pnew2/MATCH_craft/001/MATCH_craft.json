@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "CRAFT",
+ "q": "Match each craft with the state it is most associated with.<br><b>P</b> Chikankari<br><b>Q</b> Pithora painting<br><b>R</b> Madhubani painting<br><b>S</b> Bidriware<br><b>i</b> Karnataka<br><b>ii</b> Bihar<br><b>iii</b> Uttar Pradesh<br><b>iv</b> Gujarat",
+ "figs": [],
+ "ans": 2,
+ "exp": "Chikankari: Uttar Pradesh; Pithora painting: Gujarat; Madhubani painting: Bihar; Bidriware: Karnataka. Fix the pairs you are surest of first; that usually leaves only one option.",
+ "t": 50,
+ "opts_txt": [
+  "P\u2013iii, Q\u2013i, R\u2013iv, S\u2013ii",
+  "P\u2013iv, Q\u2013iii, R\u2013ii, S\u2013i",
+  "P\u2013iii, Q\u2013iv, R\u2013ii, S\u2013i",
+  "P\u2013iii, Q\u2013ii, R\u2013iv, S\u2013i"
+ ],
+ "id": "MATCH_craft"
+}

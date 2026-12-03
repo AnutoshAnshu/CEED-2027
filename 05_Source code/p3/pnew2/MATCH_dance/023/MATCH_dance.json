@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ART",
+ "q": "Match each dance form with the state it is most associated with.<br><b>P</b> Ghoomar<br><b>Q</b> Manipuri<br><b>R</b> Kathak<br><b>S</b> Bharatanatyam<br><b>i</b> Tamil Nadu<br><b>ii</b> Uttar Pradesh<br><b>iii</b> Rajasthan<br><b>iv</b> Manipur",
+ "figs": [],
+ "ans": 2,
+ "exp": "Ghoomar: Rajasthan; Manipuri: Manipur; Kathak: Uttar Pradesh; Bharatanatyam: Tamil Nadu. Fix the pairs you are surest of first; that usually leaves only one option.",
+ "t": 50,
+ "opts_txt": [
+  "P\u2013iv, Q\u2013i, R\u2013ii, S\u2013iii",
+  "P\u2013iv, Q\u2013iii, R\u2013ii, S\u2013i",
+  "P\u2013iii, Q\u2013iv, R\u2013ii, S\u2013i",
+  "P\u2013ii, Q\u2013iv, R\u2013iii, S\u2013i"
+ ],
+ "id": "MATCH_dance"
+}

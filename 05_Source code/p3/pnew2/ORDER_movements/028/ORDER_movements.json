@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ART",
+ "q": "Arrange these art and design movements in the order in which they <b>began</b>, earliest first.<br><b>P</b> Art Deco<br><b>Q</b> Memphis Group<br><b>R</b> Renaissance<br><b>S</b> Pop Art",
+ "figs": [],
+ "ans": 2,
+ "exp": "Approximate start dates: Renaissance (1400), Art Deco (1925), Pop Art (1956), Memphis Group (1981).",
+ "t": 45,
+ "opts_txt": [
+  "R \u2192 P \u2192 Q \u2192 S",
+  "S \u2192 P \u2192 R \u2192 Q",
+  "R \u2192 P \u2192 S \u2192 Q",
+  "R \u2192 S \u2192 P \u2192 Q"
+ ],
+ "id": "ORDER_movements"
+}

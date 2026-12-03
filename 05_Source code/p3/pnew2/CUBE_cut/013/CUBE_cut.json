@@ -1,0 +1,16 @@
+{
+ "sec": "NAT",
+ "mod": "spatial",
+ "cat": "VOL",
+ "q": "A solid cube of side 10 cm is cut by one flat cut. The cut meets the four vertical edges at the heights marked; the height on the hidden back edge is not marked (lengths in cm). What is the volume, in cm\u00b3, of the <b>blue</b> piece?",
+ "figs": [
+  "fig.png"
+ ],
+ "ans": {
+  "v": 550.0,
+  "tol": 0.05
+ },
+ "exp": "A flat cut meets opposite vertical edges at heights with equal sums, so the hidden height is 7 + 4 \u2212 8 = 3. The blue piece is a prism with a slanted top; its volume is the base area times the average height: 10\u00b2 \u00d7 (3 + 7 + 8 + 4) \u00f7 4 = 550.",
+ "t": 110,
+ "id": "CUBE_cut"
+}

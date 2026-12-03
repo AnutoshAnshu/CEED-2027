@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ART",
+ "q": "Arrange these art and design movements in the order in which they <b>began</b>, earliest first.<br><b>P</b> Fauvism<br><b>Q</b> Renaissance<br><b>R</b> Impressionism<br><b>S</b> Art Deco",
+ "figs": [],
+ "ans": 1,
+ "exp": "Approximate start dates: Renaissance (1400), Impressionism (1872), Fauvism (1905), Art Deco (1925).",
+ "t": 45,
+ "opts_txt": [
+  "Q \u2192 P \u2192 R \u2192 S",
+  "Q \u2192 R \u2192 P \u2192 S",
+  "R \u2192 Q \u2192 P \u2192 S",
+  "Q \u2192 R \u2192 S \u2192 P"
+ ],
+ "id": "ORDER_movements"
+}

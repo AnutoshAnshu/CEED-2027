@@ -1,0 +1,16 @@
+{
+ "sec": "NAT",
+ "mod": "logic",
+ "cat": "AL",
+ "q": "A token starts on square 1. It is moved with a special die whose faces show only 1, 2 and 3. A ladder (brown) takes the token up from its foot to its top; a snake (green, head marked with a dot) takes it down from its head to its tail. The token must land <b>exactly</b> on 30; a throw that would go past 30 is not used. If every throw comes out as you wish, what is the fewest number of throws needed to reach 30?",
+ "figs": [
+  "fig.png"
+ ],
+ "ans": {
+  "v": 5,
+  "tol": 0
+ },
+ "exp": "Work backwards and forwards with the ladders: list the squares you can reach after 1 throw, after 2 throws and so on (a breadth-first search), applying every ladder and snake the moment you land. The first throw count that can land exactly on 30 is 5. Without using any ladder it would take 10, so the ladders that save throws are the ones worth aiming for, and squares at a snake head are to be avoided.",
+ "t": 120,
+ "id": "LADDER_min"
+}

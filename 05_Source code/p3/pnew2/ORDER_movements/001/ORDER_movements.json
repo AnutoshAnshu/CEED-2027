@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ART",
+ "q": "Arrange these art and design movements in the order in which they <b>began</b>, earliest first.<br><b>P</b> Arts and Crafts movement<br><b>Q</b> Bauhaus<br><b>R</b> Rococo<br><b>S</b> Fauvism",
+ "figs": [],
+ "ans": 2,
+ "exp": "Approximate start dates: Rococo (1730), Arts and Crafts movement (1860), Fauvism (1905), Bauhaus (1919).",
+ "t": 45,
+ "opts_txt": [
+  "R \u2192 P \u2192 Q \u2192 S",
+  "R \u2192 S \u2192 P \u2192 Q",
+  "R \u2192 P \u2192 S \u2192 Q",
+  "P \u2192 R \u2192 S \u2192 Q"
+ ],
+ "id": "ORDER_movements"
+}

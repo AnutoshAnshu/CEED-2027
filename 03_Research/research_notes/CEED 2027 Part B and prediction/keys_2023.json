@@ -1,0 +1,267 @@
+{
+  "year": 2023,
+  "exam_date": "2023-01-22",
+  "paper_pdf": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2023_Question_Paper.pdf",
+  "key_pdf": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2023_Answer_Key.pdf",
+  "sections": [
+    {
+      "type": "NAT",
+      "from": 1,
+      "to": 8,
+      "marks": 3,
+      "neg": 0
+    },
+    {
+      "type": "MSQ",
+      "from": 9,
+      "to": 18,
+      "marks": 3,
+      "neg": 0.2,
+      "partial": false,
+      "partial_rule": "+3 only if all correct choices are selected; -0.2 in all other cases; 0 if unanswered"
+    },
+    {
+      "type": "MCQ",
+      "from": 19,
+      "to": 41,
+      "marks": 2,
+      "neg": 0.5
+    }
+  ],
+  "answers": {
+    "1": {
+      "type": "NAT",
+      "value": 8,
+      "min": 8,
+      "max": 8
+    },
+    "2": {
+      "type": "NAT",
+      "value": 13,
+      "min": 13,
+      "max": 13
+    },
+    "3": {
+      "type": "NAT",
+      "value": 16,
+      "min": 16,
+      "max": 16
+    },
+    "4": {
+      "type": "NAT",
+      "value": 3,
+      "min": 3,
+      "max": 3
+    },
+    "5": {
+      "type": "NAT",
+      "value": 20,
+      "min": 20,
+      "max": 20
+    },
+    "6": {
+      "type": "NAT",
+      "value": 42,
+      "min": 42,
+      "max": 42
+    },
+    "7": {
+      "type": "NAT",
+      "value": 13,
+      "min": 13,
+      "max": 13
+    },
+    "8": {
+      "type": "NAT",
+      "value": 2,
+      "min": 2,
+      "max": 2
+    },
+    "9": {
+      "type": "MSQ",
+      "value": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "10": {
+      "type": "MSQ",
+      "value": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    "11": {
+      "type": "MSQ",
+      "value": [
+        "B",
+        "C"
+      ]
+    },
+    "12": {
+      "type": "MSQ",
+      "value": [
+        "C",
+        "D"
+      ]
+    },
+    "13": {
+      "type": "MSQ",
+      "value": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "14": {
+      "type": "MSQ",
+      "value": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "15": {
+      "type": "MSQ",
+      "value": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    "16": {
+      "type": "MSQ",
+      "value": [
+        "B"
+      ],
+      "accepted": [
+        [
+          "B"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "note": "Key printed 'B OR B, D': any one of the listed option sets is accepted as fully correct"
+    },
+    "17": {
+      "type": "MSQ",
+      "value": [
+        "B",
+        "C"
+      ]
+    },
+    "18": {
+      "type": "MSQ",
+      "value": [
+        "A",
+        "D"
+      ]
+    },
+    "19": {
+      "type": "MCQ",
+      "value": "D"
+    },
+    "20": {
+      "type": "MCQ",
+      "value": "D"
+    },
+    "21": {
+      "type": "MCQ",
+      "value": "A"
+    },
+    "22": {
+      "type": "MCQ",
+      "value": "A"
+    },
+    "23": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "24": {
+      "type": "MCQ",
+      "value": "A"
+    },
+    "25": {
+      "type": "MCQ",
+      "value": "D"
+    },
+    "26": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "27": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "28": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "29": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "30": {
+      "type": "MCQ",
+      "value": "A"
+    },
+    "31": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "32": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "33": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "34": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "35": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "36": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "37": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "38": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "39": {
+      "type": "MCQ",
+      "value": "A"
+    },
+    "40": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "41": {
+      "type": "MCQ",
+      "value": "A"
+    }
+  },
+  "dropped": [],
+  "uncertain": [
+    "exam_date: from news reports (Careers360), not from a ceed.iitb.ac.in page; the 2023 site is now only a redirect",
+    "16: printed 'B or B, D'; either set gets full marks (no partial marking in 2023)",
+    "key_pdf: titled only 'CEED 2023 - ANSWER KEY' (not labelled final). The draft key URL (/2023/downloads/CEED2023_draftAnswerkey.pdf) no longer loads, so the two could not be compared. The 'B or B, D' alternative suggests it is the post-challenge key."
+  ],
+  "part_a_total": 100,
+  "part_a_duration_min": 60,
+  "neg_convention": "neg = marks deducted for a wrong answer, as a positive number (neg 0.5 means -0.5)."
+}

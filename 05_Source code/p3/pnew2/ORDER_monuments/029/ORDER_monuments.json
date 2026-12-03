@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ENV",
+ "q": "Arrange these monuments from <b>north to south</b>.<br><b>P</b> Qutub Minar, Delhi<br><b>Q</b> Meenakshi Temple, Madurai<br><b>R</b> Hemis Monastery, Ladakh<br><b>S</b> Hawa Mahal, Jaipur",
+ "figs": [],
+ "ans": 1,
+ "exp": "By latitude (\u00b0N), north to south: Hemis Monastery, Ladakh (33.9), Qutub Minar, Delhi (28.5), Hawa Mahal, Jaipur (26.9), Meenakshi Temple, Madurai (9.9).",
+ "t": 45,
+ "opts_txt": [
+  "R \u2192 P \u2192 Q \u2192 S",
+  "R \u2192 P \u2192 S \u2192 Q",
+  "R \u2192 S \u2192 P \u2192 Q",
+  "P \u2192 R \u2192 S \u2192 Q"
+ ],
+ "id": "ORDER_monuments"
+}

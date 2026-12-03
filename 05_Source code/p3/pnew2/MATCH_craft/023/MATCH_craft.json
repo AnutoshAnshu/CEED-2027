@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "CRAFT",
+ "q": "Match each craft with the state it is most associated with.<br><b>P</b> Warli painting<br><b>Q</b> Channapatna toys<br><b>R</b> Kondapalli toys<br><b>S</b> Chanderi weaving<br><b>i</b> Andhra Pradesh<br><b>ii</b> Karnataka<br><b>iii</b> Madhya Pradesh<br><b>iv</b> Maharashtra",
+ "figs": [],
+ "ans": 2,
+ "exp": "Warli painting: Maharashtra; Channapatna toys: Karnataka; Kondapalli toys: Andhra Pradesh; Chanderi weaving: Madhya Pradesh. Fix the pairs you are surest of first; that usually leaves only one option.",
+ "t": 50,
+ "opts_txt": [
+  "P\u2013i, Q\u2013iv, R\u2013ii, S\u2013iii",
+  "P\u2013i, Q\u2013iii, R\u2013iv, S\u2013ii",
+  "P\u2013iv, Q\u2013ii, R\u2013i, S\u2013iii",
+  "P\u2013iii, Q\u2013ii, R\u2013iv, S\u2013i"
+ ],
+ "id": "MATCH_craft"
+}

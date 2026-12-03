@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ENV",
+ "q": "Arrange these monuments from <b>north to south</b>.<br><b>P</b> Gol Gumbaz, Vijayapura<br><b>Q</b> Victoria Memorial, Kolkata<br><b>R</b> Brihadisvara Temple, Thanjavur<br><b>S</b> Hemis Monastery, Ladakh",
+ "figs": [],
+ "ans": 1,
+ "exp": "By latitude (\u00b0N), north to south: Hemis Monastery, Ladakh (33.9), Victoria Memorial, Kolkata (22.5), Gol Gumbaz, Vijayapura (16.8), Brihadisvara Temple, Thanjavur (10.8).",
+ "t": 45,
+ "opts_txt": [
+  "S \u2192 Q \u2192 R \u2192 P",
+  "S \u2192 Q \u2192 P \u2192 R",
+  "P \u2192 Q \u2192 S \u2192 R",
+  "S \u2192 P \u2192 Q \u2192 R"
+ ],
+ "id": "ORDER_monuments"
+}

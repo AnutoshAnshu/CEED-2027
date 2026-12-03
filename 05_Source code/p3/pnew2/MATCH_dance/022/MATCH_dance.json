@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ART",
+ "q": "Match each dance form with the state it is most associated with.<br><b>P</b> Manipuri<br><b>Q</b> Sattriya<br><b>R</b> Lavani<br><b>S</b> Yakshagana<br><b>i</b> Karnataka<br><b>ii</b> Assam<br><b>iii</b> Manipur<br><b>iv</b> Maharashtra",
+ "figs": [],
+ "ans": 3,
+ "exp": "Manipuri: Manipur; Sattriya: Assam; Lavani: Maharashtra; Yakshagana: Karnataka. Fix the pairs you are surest of first; that usually leaves only one option.",
+ "t": 50,
+ "opts_txt": [
+  "P\u2013ii, Q\u2013iii, R\u2013iv, S\u2013i",
+  "P\u2013iv, Q\u2013ii, R\u2013i, S\u2013iii",
+  "P\u2013ii, Q\u2013i, R\u2013iv, S\u2013iii",
+  "P\u2013iii, Q\u2013ii, R\u2013iv, S\u2013i"
+ ],
+ "id": "MATCH_dance"
+}

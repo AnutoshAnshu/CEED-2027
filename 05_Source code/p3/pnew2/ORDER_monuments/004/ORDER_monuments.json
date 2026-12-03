@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ENV",
+ "q": "Arrange these monuments from <b>north to south</b>.<br><b>P</b> Hampi<br><b>Q</b> Ajanta Caves<br><b>R</b> Jaisalmer Fort<br><b>S</b> Gol Gumbaz, Vijayapura",
+ "figs": [],
+ "ans": 0,
+ "exp": "By latitude (\u00b0N), north to south: Jaisalmer Fort (26.9), Ajanta Caves (20.6), Gol Gumbaz, Vijayapura (16.8), Hampi (15.3).",
+ "t": 45,
+ "opts_txt": [
+  "R \u2192 Q \u2192 S \u2192 P",
+  "R \u2192 S \u2192 Q \u2192 P",
+  "Q \u2192 R \u2192 S \u2192 P",
+  "R \u2192 Q \u2192 P \u2192 S"
+ ],
+ "id": "ORDER_monuments"
+}

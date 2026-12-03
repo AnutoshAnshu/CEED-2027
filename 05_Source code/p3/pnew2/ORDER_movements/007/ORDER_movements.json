@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ART",
+ "q": "Arrange these art and design movements in the order in which they <b>began</b>, earliest first.<br><b>P</b> Minimalism<br><b>Q</b> Rococo<br><b>R</b> Post-Impressionism<br><b>S</b> Art Deco",
+ "figs": [],
+ "ans": 0,
+ "exp": "Approximate start dates: Rococo (1730), Post-Impressionism (1886), Art Deco (1925), Minimalism (1962).",
+ "t": 45,
+ "opts_txt": [
+  "Q \u2192 R \u2192 S \u2192 P",
+  "Q \u2192 S \u2192 R \u2192 P",
+  "R \u2192 Q \u2192 S \u2192 P",
+  "Q \u2192 R \u2192 P \u2192 S"
+ ],
+ "id": "ORDER_movements"
+}

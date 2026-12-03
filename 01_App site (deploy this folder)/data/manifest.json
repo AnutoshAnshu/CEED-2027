@@ -1,0 +1,1689 @@
+{
+"exam": "2027-01-17T09:00:00+05:30",
+"days": [
+{
+"date": "2026-11-30",
+"n": 1,
+"kind": "daily",
+"title": "Predicted full mock · Day 1",
+"blurb": "Part B: read all five questions first, then start with the one you are surest of."
+},
+{
+"date": "2026-12-01",
+"n": 2,
+"kind": "daily",
+"title": "Predicted full mock · Day 2",
+"blurb": "Part A: first pass on time targets, second pass for marked questions."
+},
+{
+"date": "2026-12-02",
+"n": 3,
+"kind": "daily",
+"title": "Predicted full mock · Day 3",
+"blurb": "MSQ: tick only what you are sure of. Partial marks are safe; one wrong tick costs −1."
+},
+{
+"date": "2026-12-03",
+"n": 4,
+"kind": "daily",
+"title": "Predicted full mock · Day 4",
+"blurb": "NAT has no negative marks. Never leave one blank."
+},
+{
+"date": "2026-12-04",
+"n": 5,
+"kind": "daily",
+"title": "Predicted full mock · Day 5",
+"blurb": "Sketching: gesture first, then construction, then line weight. Shade last."
+},
+{
+"date": "2026-12-05",
+"n": 6,
+"kind": "daily",
+"title": "Predicted full mock · Day 6",
+"blurb": "Icons: one stroke weight, one corner style, one level of detail across all four."
+},
+{
+"date": "2026-12-06",
+"n": 7,
+"kind": "pyq",
+"title": "Past-paper mock: CEED 2022",
+"blurb": "Official CEED 2022 paper under exam conditions, scored with its own key. The day's predicted paper is optional.",
+"pyq": "2022"
+},
+{
+"date": "2026-12-07",
+"n": 8,
+"kind": "daily",
+"title": "Predicted full mock · Day 8",
+"blurb": "Problem Identification: different angles (user, system, environment), each shown in a sketch."
+},
+{
+"date": "2026-12-08",
+"n": 9,
+"kind": "daily",
+"title": "Predicted full mock · Day 9",
+"blurb": "Creativity: give every frame a reason to exist; end with a twist."
+},
+{
+"date": "2026-12-09",
+"n": 10,
+"kind": "daily",
+"title": "Predicted full mock · Day 10",
+"blurb": "After the paper, open Results and redo the two slowest questions without the timer."
+},
+{
+"date": "2026-12-10",
+"n": 11,
+"kind": "daily",
+"title": "Predicted full mock · Day 11",
+"blurb": "Part B: read all five questions first, then start with the one you are surest of."
+},
+{
+"date": "2026-12-11",
+"n": 12,
+"kind": "daily",
+"title": "Predicted full mock · Day 12",
+"blurb": "Part A: first pass on time targets, second pass for marked questions."
+},
+{
+"date": "2026-12-12",
+"n": 13,
+"kind": "daily",
+"title": "Predicted full mock · Day 13",
+"blurb": "MSQ: tick only what you are sure of. Partial marks are safe; one wrong tick costs −1."
+},
+{
+"date": "2026-12-13",
+"n": 14,
+"kind": "pyq",
+"title": "Past-paper mock: CEED 2023",
+"blurb": "Official CEED 2023 paper under exam conditions, scored with its own key. The day's predicted paper is optional.",
+"pyq": "2023"
+},
+{
+"date": "2026-12-14",
+"n": 15,
+"kind": "daily",
+"title": "Predicted full mock · Day 15",
+"blurb": "Sketching: gesture first, then construction, then line weight. Shade last."
+},
+{
+"date": "2026-12-15",
+"n": 16,
+"kind": "daily",
+"title": "Predicted full mock · Day 16",
+"blurb": "Icons: one stroke weight, one corner style, one level of detail across all four."
+},
+{
+"date": "2026-12-16",
+"n": 17,
+"kind": "daily",
+"title": "Predicted full mock · Day 17",
+"blurb": "Form Sensitivity: keep the given form recognisable; add the details that make it work."
+},
+{
+"date": "2026-12-17",
+"n": 18,
+"kind": "daily",
+"title": "Predicted full mock · Day 18",
+"blurb": "Problem Identification: different angles (user, system, environment), each shown in a sketch."
+},
+{
+"date": "2026-12-18",
+"n": 19,
+"kind": "daily",
+"title": "Predicted full mock · Day 19",
+"blurb": "Creativity: give every frame a reason to exist; end with a twist."
+},
+{
+"date": "2026-12-19",
+"n": 20,
+"kind": "daily",
+"title": "Predicted full mock · Day 20",
+"blurb": "After the paper, open Results and redo the two slowest questions without the timer."
+},
+{
+"date": "2026-12-20",
+"n": 21,
+"kind": "pyq",
+"title": "Past-paper mock: CEED 2024",
+"blurb": "Official CEED 2024 paper under exam conditions, scored with its own key. The day's predicted paper is optional.",
+"pyq": "2024"
+},
+{
+"date": "2026-12-21",
+"n": 22,
+"kind": "daily",
+"title": "Predicted full mock · Day 22",
+"blurb": "Part A: first pass on time targets, second pass for marked questions."
+},
+{
+"date": "2026-12-22",
+"n": 23,
+"kind": "daily",
+"title": "Predicted full mock · Day 23",
+"blurb": "MSQ: tick only what you are sure of. Partial marks are safe; one wrong tick costs −1."
+},
+{
+"date": "2026-12-23",
+"n": 24,
+"kind": "daily",
+"title": "Predicted full mock · Day 24",
+"blurb": "NAT has no negative marks. Never leave one blank."
+},
+{
+"date": "2026-12-24",
+"n": 25,
+"kind": "daily",
+"title": "Predicted full mock · Day 25",
+"blurb": "Sketching: gesture first, then construction, then line weight. Shade last."
+},
+{
+"date": "2026-12-25",
+"n": 26,
+"kind": "daily",
+"title": "Predicted full mock · Day 26",
+"blurb": "Icons: one stroke weight, one corner style, one level of detail across all four."
+},
+{
+"date": "2026-12-26",
+"n": 27,
+"kind": "daily",
+"title": "Predicted full mock · Day 27",
+"blurb": "Form Sensitivity: keep the given form recognisable; add the details that make it work."
+},
+{
+"date": "2026-12-27",
+"n": 28,
+"kind": "pyq",
+"title": "Past-paper mock: CEED 2025",
+"blurb": "Official CEED 2025 paper under exam conditions, scored with its own key. The day's predicted paper is optional.",
+"pyq": "2025"
+},
+{
+"date": "2026-12-28",
+"n": 29,
+"kind": "daily",
+"title": "Predicted full mock · Day 29",
+"blurb": "Creativity: give every frame a reason to exist; end with a twist."
+},
+{
+"date": "2026-12-29",
+"n": 30,
+"kind": "daily",
+"title": "Predicted full mock · Day 30",
+"blurb": "After the paper, open Results and redo the two slowest questions without the timer."
+},
+{
+"date": "2026-12-30",
+"n": 31,
+"kind": "daily",
+"title": "Predicted full mock · Day 31",
+"blurb": "Part B: read all five questions first, then start with the one you are surest of."
+},
+{
+"date": "2026-12-31",
+"n": 32,
+"kind": "daily",
+"title": "Predicted full mock · Day 32",
+"blurb": "Part A: first pass on time targets, second pass for marked questions."
+},
+{
+"date": "2027-01-01",
+"n": 33,
+"kind": "daily",
+"title": "Predicted full mock · Day 33",
+"blurb": "MSQ: tick only what you are sure of. Partial marks are safe; one wrong tick costs −1."
+},
+{
+"date": "2027-01-02",
+"n": 34,
+"kind": "daily",
+"title": "Predicted full mock · Day 34",
+"blurb": "NAT has no negative marks. Never leave one blank."
+},
+{
+"date": "2027-01-03",
+"n": 35,
+"kind": "pyq",
+"title": "Past-paper mock: CEED 2026",
+"blurb": "Official CEED 2026 paper under exam conditions, scored with its own key. The day's predicted paper is optional.",
+"pyq": "2026"
+},
+{
+"date": "2027-01-04",
+"n": 36,
+"kind": "daily",
+"title": "Predicted full mock · Day 36",
+"blurb": "Icons: one stroke weight, one corner style, one level of detail across all four."
+},
+{
+"date": "2027-01-05",
+"n": 37,
+"kind": "daily",
+"title": "Predicted full mock · Day 37",
+"blurb": "Form Sensitivity: keep the given form recognisable; add the details that make it work."
+},
+{
+"date": "2027-01-06",
+"n": 38,
+"kind": "daily",
+"title": "Predicted full mock · Day 38",
+"blurb": "Problem Identification: different angles (user, system, environment), each shown in a sketch."
+},
+{
+"date": "2027-01-07",
+"n": 39,
+"kind": "daily",
+"title": "Predicted full mock · Day 39",
+"blurb": "Creativity: give every frame a reason to exist; end with a twist."
+},
+{
+"date": "2027-01-08",
+"n": 40,
+"kind": "daily",
+"title": "Predicted full mock · Day 40",
+"blurb": "After the paper, open Results and redo the two slowest questions without the timer."
+},
+{
+"date": "2027-01-09",
+"n": 41,
+"kind": "daily",
+"title": "Predicted full mock · Day 41",
+"blurb": "Part B: read all five questions first, then start with the one you are surest of."
+},
+{
+"date": "2027-01-10",
+"n": 42,
+"kind": "grand",
+"title": "Grand mock: predicted CEED 2027",
+"blurb": "Treat this one exactly like 17 January: 9:00 start, Part A then Part B, no breaks beyond the real one."
+},
+{
+"date": "2027-01-11",
+"n": 43,
+"kind": "daily",
+"title": "Predicted full mock · Day 43",
+"blurb": "MSQ: tick only what you are sure of. Partial marks are safe; one wrong tick costs −1."
+},
+{
+"date": "2027-01-12",
+"n": 44,
+"kind": "daily",
+"title": "Predicted full mock · Day 44",
+"blurb": "NAT has no negative marks. Never leave one blank."
+},
+{
+"date": "2027-01-13",
+"n": 45,
+"kind": "daily",
+"title": "Predicted full mock · Day 45",
+"blurb": "Sketching: gesture first, then construction, then line weight. Shade last."
+},
+{
+"date": "2027-01-14",
+"n": 46,
+"kind": "daily",
+"title": "Predicted full mock · Day 46",
+"blurb": "Icons: one stroke weight, one corner style, one level of detail across all four."
+},
+{
+"date": "2027-01-15",
+"n": 47,
+"kind": "daily",
+"title": "Predicted full mock · Day 47",
+"blurb": "Form Sensitivity: keep the given form recognisable; add the details that make it work."
+},
+{
+"date": "2027-01-16",
+"n": 48,
+"kind": "daily",
+"title": "Predicted full mock · Day 48",
+"blurb": "Problem Identification: different angles (user, system, environment), each shown in a sketch."
+}
+],
+"pyq": {
+"2022": {
+"paper": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2022_Qestion_Paper.pdf",
+"key": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2022_Answer_Key.pdf",
+"n": 41,
+"total": 100,
+"minutes": 60,
+"secs": [
+{
+"t": "NAT",
+"from": 1,
+"to": 8,
+"m": 3,
+"neg": 0,
+"partial": false
+},
+{
+"t": "MSQ",
+"from": 9,
+"to": 18,
+"m": 3,
+"neg": 0.2,
+"partial": false
+},
+{
+"t": "MCQ",
+"from": 19,
+"to": 41,
+"m": 2,
+"neg": 0.5,
+"partial": false
+}
+],
+"ans": {
+"1": {
+"min": 27,
+"max": 27,
+"text": "27"
+},
+"2": {
+"min": 3214765,
+"max": 3214765,
+"text": "3214765"
+},
+"3": {
+"min": 5,
+"max": 5,
+"text": "5"
+},
+"4": {
+"min": 0.5,
+"max": 0.5,
+"text": "0.5"
+},
+"5": {
+"min": 112,
+"max": 112,
+"text": "112"
+},
+"6": {
+"min": 7.2,
+"max": 7.2,
+"text": "7.2"
+},
+"7": {
+"min": 420,
+"max": 420,
+"text": "420"
+},
+"8": {
+"min": 14,
+"max": 14,
+"text": "14"
+},
+"9": {
+"v": [
+"B",
+"D"
+],
+"text": "B,D"
+},
+"10": {
+"v": [
+"D"
+],
+"text": "D"
+},
+"11": {
+"v": [
+"B",
+"D"
+],
+"text": "B,D"
+},
+"12": {
+"v": [
+"A",
+"C",
+"D"
+],
+"text": "A,C,D"
+},
+"13": {
+"v": [
+"B",
+"C"
+],
+"text": "B,C"
+},
+"14": {
+"v": [
+"A",
+"B"
+],
+"text": "A,B"
+},
+"15": {
+"v": [
+"B",
+"C"
+],
+"text": "B,C"
+},
+"16": {
+"v": [
+"C",
+"D"
+],
+"text": "C,D"
+},
+"17": {
+"v": [
+"A",
+"C",
+"D"
+],
+"text": "A,C,D"
+},
+"18": {
+"v": [
+"A",
+"C",
+"D"
+],
+"text": "A,C,D"
+},
+"19": {
+"v": "D",
+"text": "D"
+},
+"20": {
+"v": "C",
+"text": "C"
+},
+"21": {
+"v": "D",
+"text": "D"
+},
+"22": {
+"v": "C",
+"text": "C"
+},
+"23": {
+"v": "C",
+"text": "C"
+},
+"24": {
+"v": "C",
+"text": "C"
+},
+"25": {
+"v": "C",
+"text": "C"
+},
+"26": {
+"v": "A",
+"text": "A"
+},
+"27": {
+"v": "D",
+"text": "D"
+},
+"28": {
+"v": "C",
+"text": "C"
+},
+"29": {
+"v": "B",
+"text": "B"
+},
+"30": {
+"v": "C",
+"text": "C"
+},
+"31": {
+"v": "C",
+"text": "C"
+},
+"32": {
+"v": "D",
+"text": "D"
+},
+"33": {
+"v": "C",
+"text": "C"
+},
+"34": {
+"v": "A",
+"text": "A"
+},
+"35": {
+"v": "D",
+"text": "D"
+},
+"36": {
+"v": "B",
+"text": "B"
+},
+"37": {
+"v": "C",
+"text": "C"
+},
+"38": {
+"v": "D",
+"text": "D"
+},
+"39": {
+"v": "A",
+"text": "A"
+},
+"40": {
+"v": "C",
+"text": "C"
+},
+"41": {
+"v": "C",
+"text": "C"
+}
+},
+"note": "Marking as in the official CEED 2022 brochure: NAT +3, MSQ +3/−0.2, MCQ +2/−0.5."
+},
+"2023": {
+"paper": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2023_Question_Paper.pdf",
+"key": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2023_Answer_Key.pdf",
+"n": 41,
+"total": 100,
+"minutes": 60,
+"secs": [
+{
+"t": "NAT",
+"from": 1,
+"to": 8,
+"m": 3,
+"neg": 0,
+"partial": false
+},
+{
+"t": "MSQ",
+"from": 9,
+"to": 18,
+"m": 3,
+"neg": 0.2,
+"partial": false
+},
+{
+"t": "MCQ",
+"from": 19,
+"to": 41,
+"m": 2,
+"neg": 0.5,
+"partial": false
+}
+],
+"ans": {
+"1": {
+"min": 8,
+"max": 8,
+"text": "8"
+},
+"2": {
+"min": 13,
+"max": 13,
+"text": "13"
+},
+"3": {
+"min": 16,
+"max": 16,
+"text": "16"
+},
+"4": {
+"min": 3,
+"max": 3,
+"text": "3"
+},
+"5": {
+"min": 20,
+"max": 20,
+"text": "20"
+},
+"6": {
+"min": 42,
+"max": 42,
+"text": "42"
+},
+"7": {
+"min": 13,
+"max": 13,
+"text": "13"
+},
+"8": {
+"min": 2,
+"max": 2,
+"text": "2"
+},
+"9": {
+"v": [
+"A",
+"B",
+"C"
+],
+"text": "A,B,C"
+},
+"10": {
+"v": [
+"A",
+"B",
+"D"
+],
+"text": "A,B,D"
+},
+"11": {
+"v": [
+"B",
+"C"
+],
+"text": "B,C"
+},
+"12": {
+"v": [
+"C",
+"D"
+],
+"text": "C,D"
+},
+"13": {
+"v": [
+"A",
+"B",
+"C"
+],
+"text": "A,B,C"
+},
+"14": {
+"v": [
+"A",
+"B",
+"C",
+"D"
+],
+"text": "A,B,C,D"
+},
+"15": {
+"v": [
+"A",
+"B",
+"D"
+],
+"text": "A,B,D"
+},
+"16": {
+"v": [
+"B"
+],
+"text": "B or B,D",
+"accm": [
+[
+"B"
+],
+[
+"B",
+"D"
+]
+]
+},
+"17": {
+"v": [
+"B",
+"C"
+],
+"text": "B,C"
+},
+"18": {
+"v": [
+"A",
+"D"
+],
+"text": "A,D"
+},
+"19": {
+"v": "D",
+"text": "D"
+},
+"20": {
+"v": "D",
+"text": "D"
+},
+"21": {
+"v": "A",
+"text": "A"
+},
+"22": {
+"v": "A",
+"text": "A"
+},
+"23": {
+"v": "C",
+"text": "C"
+},
+"24": {
+"v": "A",
+"text": "A"
+},
+"25": {
+"v": "D",
+"text": "D"
+},
+"26": {
+"v": "C",
+"text": "C"
+},
+"27": {
+"v": "C",
+"text": "C"
+},
+"28": {
+"v": "C",
+"text": "C"
+},
+"29": {
+"v": "B",
+"text": "B"
+},
+"30": {
+"v": "A",
+"text": "A"
+},
+"31": {
+"v": "C",
+"text": "C"
+},
+"32": {
+"v": "C",
+"text": "C"
+},
+"33": {
+"v": "B",
+"text": "B"
+},
+"34": {
+"v": "C",
+"text": "C"
+},
+"35": {
+"v": "B",
+"text": "B"
+},
+"36": {
+"v": "C",
+"text": "C"
+},
+"37": {
+"v": "C",
+"text": "C"
+},
+"38": {
+"v": "B",
+"text": "B"
+},
+"39": {
+"v": "A",
+"text": "A"
+},
+"40": {
+"v": "C",
+"text": "C"
+},
+"41": {
+"v": "A",
+"text": "A"
+}
+},
+"note": ""
+},
+"2024": {
+"paper": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2024_Question_Paper.pdf",
+"key": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2024_Answer_Key.pdf",
+"n": 44,
+"total": 150,
+"minutes": 60,
+"secs": [
+{
+"t": "NAT",
+"from": 1,
+"to": 8,
+"m": 4,
+"neg": 0,
+"partial": false
+},
+{
+"t": "MSQ",
+"from": 9,
+"to": 18,
+"m": 4,
+"neg": 1,
+"partial": true
+},
+{
+"t": "MCQ",
+"from": 19,
+"to": 44,
+"m": 3,
+"neg": 0.5,
+"partial": false
+}
+],
+"ans": {
+"1": {
+"min": 25,
+"max": 25,
+"text": "25"
+},
+"2": {
+"acc": [
+7,
+9
+],
+"text": "7 or 9"
+},
+"3": {
+"min": 10,
+"max": 10,
+"text": "10"
+},
+"4": {
+"min": 3,
+"max": 3,
+"text": "3"
+},
+"5": {
+"min": 16,
+"max": 16,
+"text": "16"
+},
+"6": {
+"min": 162,
+"max": 162,
+"text": "162"
+},
+"7": {
+"min": 4,
+"max": 4,
+"text": "4"
+},
+"8": {
+"acc": [
+1,
+2
+],
+"text": "1 or 2"
+},
+"9": {
+"v": [
+"C",
+"D"
+],
+"text": "C,D"
+},
+"10": {
+"v": [
+"A",
+"C"
+],
+"text": "A,C"
+},
+"11": {
+"v": [
+"C",
+"D"
+],
+"text": "C,D"
+},
+"12": {
+"v": [
+"B"
+],
+"text": "B or B,C",
+"accm": [
+[
+"B"
+],
+[
+"B",
+"C"
+]
+]
+},
+"13": {
+"v": [
+"A",
+"C"
+],
+"text": "A,C"
+},
+"14": {
+"drop": true,
+"award": 4,
+"text": "dropped, marks to all"
+},
+"15": {
+"v": [
+"A",
+"B",
+"D"
+],
+"text": "A,B,D"
+},
+"16": {
+"v": [
+"B",
+"C"
+],
+"text": "B,C"
+},
+"17": {
+"v": [
+"A",
+"B"
+],
+"text": "A,B"
+},
+"18": {
+"v": [
+"C",
+"D"
+],
+"text": "C,D"
+},
+"19": {
+"v": "C",
+"text": "C"
+},
+"20": {
+"v": "B",
+"text": "B"
+},
+"21": {
+"v": "D",
+"text": "D"
+},
+"22": {
+"v": "B",
+"text": "B"
+},
+"23": {
+"v": "C",
+"text": "C"
+},
+"24": {
+"v": "D",
+"text": "D"
+},
+"25": {
+"v": "B",
+"text": "B"
+},
+"26": {
+"v": "A",
+"text": "A"
+},
+"27": {
+"v": "A",
+"text": "A"
+},
+"28": {
+"v": "C",
+"text": "C"
+},
+"29": {
+"v": "B",
+"text": "B"
+},
+"30": {
+"v": "A",
+"text": "A"
+},
+"31": {
+"v": "B",
+"text": "B"
+},
+"32": {
+"v": "D",
+"text": "D"
+},
+"33": {
+"v": "A",
+"text": "A"
+},
+"34": {
+"v": "A",
+"text": "A"
+},
+"35": {
+"v": "C",
+"text": "C"
+},
+"36": {
+"v": "B",
+"text": "B"
+},
+"37": {
+"v": "C",
+"text": "C"
+},
+"38": {
+"v": "C",
+"text": "C"
+},
+"39": {
+"v": "B",
+"text": "B"
+},
+"40": {
+"v": "D",
+"text": "D"
+},
+"41": {
+"v": "D",
+"text": "D"
+},
+"42": {
+"v": "C",
+"text": "C"
+},
+"43": {
+"v": "A",
+"text": "A"
+},
+"44": {
+"v": "D",
+"text": "D"
+}
+},
+"note": ""
+},
+"2025": {
+"paper": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2025_Question_Paper.pdf",
+"key": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2025_Answer_Key.pdf",
+"n": 44,
+"total": 150,
+"minutes": 60,
+"secs": [
+{
+"t": "NAT",
+"from": 1,
+"to": 8,
+"m": 4,
+"neg": 0,
+"partial": false
+},
+{
+"t": "MSQ",
+"from": 9,
+"to": 18,
+"m": 4,
+"neg": 1,
+"partial": true
+},
+{
+"t": "MCQ",
+"from": 19,
+"to": 44,
+"m": 3,
+"neg": 0.5,
+"partial": false
+}
+],
+"ans": {
+"1": {
+"min": 2,
+"max": 2,
+"text": "2"
+},
+"2": {
+"min": 10,
+"max": 10,
+"text": "10"
+},
+"3": {
+"min": 9,
+"max": 9,
+"text": "9"
+},
+"4": {
+"min": 11,
+"max": 11,
+"text": "11"
+},
+"5": {
+"min": 48,
+"max": 48,
+"text": "48"
+},
+"6": {
+"min": 96,
+"max": 96,
+"text": "96"
+},
+"7": {
+"min": 30,
+"max": 30,
+"text": "30"
+},
+"8": {
+"min": 41.4,
+"max": 41.4,
+"text": "41.4"
+},
+"9": {
+"v": [
+"A",
+"B",
+"C"
+],
+"text": "A,B,C"
+},
+"10": {
+"v": [
+"B",
+"D"
+],
+"text": "B,D"
+},
+"11": {
+"v": [
+"A",
+"D"
+],
+"text": "A,D"
+},
+"12": {
+"v": [
+"A",
+"B"
+],
+"text": "A,B"
+},
+"13": {
+"v": [
+"A",
+"C",
+"D"
+],
+"text": "A,C,D"
+},
+"14": {
+"v": [
+"A",
+"C"
+],
+"text": "A,C"
+},
+"15": {
+"v": [
+"B",
+"C"
+],
+"text": "B,C"
+},
+"16": {
+"v": [
+"B",
+"D"
+],
+"text": "B,D"
+},
+"17": {
+"v": [
+"A",
+"D"
+],
+"text": "A,D"
+},
+"18": {
+"v": [
+"C",
+"D"
+],
+"text": "C,D"
+},
+"19": {
+"v": "B",
+"text": "B"
+},
+"20": {
+"v": "B",
+"text": "B"
+},
+"21": {
+"v": "B",
+"text": "B"
+},
+"22": {
+"v": "A",
+"text": "A"
+},
+"23": {
+"v": "B",
+"text": "B"
+},
+"24": {
+"v": "C",
+"text": "C"
+},
+"25": {
+"v": "B",
+"text": "B"
+},
+"26": {
+"v": "C",
+"text": "C"
+},
+"27": {
+"v": "B",
+"text": "B"
+},
+"28": {
+"v": "B",
+"text": "B"
+},
+"29": {
+"v": "A",
+"text": "A"
+},
+"30": {
+"v": "B",
+"text": "B"
+},
+"31": {
+"v": "B",
+"text": "B"
+},
+"32": {
+"v": "D",
+"text": "D"
+},
+"33": {
+"v": "D",
+"text": "D"
+},
+"34": {
+"v": "A",
+"text": "A"
+},
+"35": {
+"v": "C",
+"text": "C"
+},
+"36": {
+"v": "B",
+"text": "B"
+},
+"37": {
+"v": "D",
+"text": "D"
+},
+"38": {
+"v": "A",
+"text": "A"
+},
+"39": {
+"v": "C",
+"text": "C"
+},
+"40": {
+"v": "C",
+"text": "C"
+},
+"41": {
+"drop": true,
+"award": 3,
+"text": "dropped, marks to all"
+},
+"42": {
+"v": "C",
+"text": "C"
+},
+"43": {
+"v": "C",
+"text": "C"
+},
+"44": {
+"v": "A",
+"text": "A"
+}
+},
+"note": ""
+},
+"2026": {
+"paper": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2026_Question_Paper.pdf",
+"key": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2026_Answer_Key.pdf",
+"n": 44,
+"total": 150,
+"minutes": 60,
+"secs": [
+{
+"t": "NAT",
+"from": 1,
+"to": 8,
+"m": 4,
+"neg": 0,
+"partial": false
+},
+{
+"t": "MSQ",
+"from": 9,
+"to": 18,
+"m": 4,
+"neg": 1,
+"partial": true
+},
+{
+"t": "MCQ",
+"from": 19,
+"to": 44,
+"m": 3,
+"neg": 0.5,
+"partial": false
+}
+],
+"ans": {
+"1": {
+"min": 6,
+"max": 6.5,
+"text": "6 to 6.5"
+},
+"2": {
+"min": 126,
+"max": 128,
+"text": "126 to 128"
+},
+"3": {
+"min": 24.0,
+"max": 25.5,
+"text": "24.0 to 25.5"
+},
+"4": {
+"min": 18,
+"max": 18,
+"text": "18"
+},
+"5": {
+"min": 19,
+"max": 19,
+"text": "19"
+},
+"6": {
+"min": 4,
+"max": 4,
+"text": "4"
+},
+"7": {
+"min": 2,
+"max": 2,
+"text": "2"
+},
+"8": {
+"min": 15,
+"max": 15,
+"text": "15"
+},
+"9": {
+"v": [
+"A",
+"B",
+"C"
+],
+"text": "A,B,C"
+},
+"10": {
+"v": [
+"C",
+"D"
+],
+"text": "C,D"
+},
+"11": {
+"v": [
+"A",
+"D"
+],
+"text": "A,D"
+},
+"12": {
+"v": [
+"B",
+"D"
+],
+"text": "B,D"
+},
+"13": {
+"v": [
+"A",
+"C"
+],
+"text": "A,C"
+},
+"14": {
+"v": [
+"A",
+"B",
+"C"
+],
+"text": "A,B,C"
+},
+"15": {
+"v": [
+"A",
+"B",
+"C"
+],
+"text": "A,B,C"
+},
+"16": {
+"v": [
+"A",
+"B",
+"C"
+],
+"text": "A,B,C"
+},
+"17": {
+"v": [
+"D"
+],
+"text": "D"
+},
+"18": {
+"v": [
+"B",
+"D"
+],
+"text": "B,D"
+},
+"19": {
+"v": "A",
+"text": "A"
+},
+"20": {
+"v": "B",
+"text": "B"
+},
+"21": {
+"v": "C",
+"text": "C"
+},
+"22": {
+"v": "D",
+"text": "D"
+},
+"23": {
+"v": "C",
+"text": "C"
+},
+"24": {
+"v": "D",
+"text": "D"
+},
+"25": {
+"v": "D",
+"text": "D"
+},
+"26": {
+"v": "C",
+"text": "C"
+},
+"27": {
+"v": "D",
+"text": "D"
+},
+"28": {
+"v": "D",
+"text": "D"
+},
+"29": {
+"v": "B",
+"text": "B"
+},
+"30": {
+"v": "D",
+"text": "D"
+},
+"31": {
+"v": "A",
+"text": "A"
+},
+"32": {
+"v": "B",
+"text": "B"
+},
+"33": {
+"v": "D",
+"text": "D"
+},
+"34": {
+"v": "B",
+"text": "B"
+},
+"35": {
+"v": "B",
+"text": "B"
+},
+"36": {
+"v": "B",
+"text": "B"
+},
+"37": {
+"v": "D",
+"text": "D"
+},
+"38": {
+"v": "D",
+"text": "D"
+},
+"39": {
+"v": "B",
+"text": "B"
+},
+"40": {
+"v": "A",
+"text": "A"
+},
+"41": {
+"v": "C",
+"text": "C"
+},
+"42": {
+"v": "B",
+"text": "B"
+},
+"43": {
+"v": "B",
+"text": "B"
+},
+"44": {
+"v": "B",
+"text": "B"
+}
+},
+"note": ""
+}
+},
+"pacing": [
+[
+"Recall and applied knowledge: materials, crafts, art, UI",
+"MCQ",
+40
+],
+[
+"Typeface matching, colour, gestalt",
+"MCQ/MSQ",
+55
+],
+[
+"Rotation, mirror, odd one out (2D)",
+"MCQ",
+50
+],
+[
+"Locus, jigsaw, hidden figure, distorted grid",
+"MCQ",
+70
+],
+[
+"Overlays and transparent folds",
+"MCQ",
+75
+],
+[
+"Views and projections (3D)",
+"MCQ/MSQ",
+85
+],
+[
+"Cube nets and folding",
+"MCQ/MSQ",
+80
+],
+[
+"Mechanisms and working principles",
+"all",
+60
+],
+[
+"Counting: cubes, surfaces, triangles, pairs, characters",
+"NAT",
+100
+],
+[
+"Fold and punch holes",
+"NAT",
+80
+],
+[
+"Calculation NATs: volume, density, scale, monospace length",
+"NAT",
+90
+],
+[
+"Board and path puzzles (fewest moves)",
+"NAT",
+120
+],
+[
+"Figure series with several rules",
+"MCQ",
+70
+],
+[
+"Data interpretation",
+"MSQ",
+90
+]
+],
+"limits": [
+"The questions are generated, not copied from real papers. Figures are rendered from 3D models and exact geometry: clean line drawings, shaded renders and pencil-sketch versions. They do not include real product photographs.",
+"The predicted blueprint is an estimate from 2020–2026 trends. The real 2027 paper can differ in mix, difficulty and new question types.",
+"Part B is marked by you against the criteria printed with each question. The optional AI feedback works only when the app is opened inside Claude, and it cannot reproduce the real double-blind evaluators exactly.",
+"Past papers open as the official PDFs from ceed.iitb.ac.in; the app does not copy them. Answer keys were read from the official key PDFs and cross-checked, but not compared visually. Check the PDF if a mark looks wrong.",
+"Target times are calibrated estimates that leave about 8 minutes for review. They are not official.",
+"Progress syncs across devices only inside Claude while signed in. On Netlify it is saved in that browser.",
+"The knowledge questions come from a bank rewritten in December 2026 to match the 2024-2026 papers: applied product, process, mechanism, ergonomics and media questions, and calculation NATs. Ordering and matching items (monuments, movements, crafts, dances) are generated from checked fact tables. Some bank items repeat over 48 days."
+],
+"built": "2026-12-03T02:49"
+}

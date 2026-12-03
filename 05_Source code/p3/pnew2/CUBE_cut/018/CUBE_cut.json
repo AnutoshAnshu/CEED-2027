@@ -1,0 +1,16 @@
+{
+ "sec": "NAT",
+ "mod": "spatial",
+ "cat": "VOL",
+ "q": "A solid cube of side 8 cm is cut by one flat cut. The cut runs parallel to one edge of the cube, cutting off a strip along that whole edge (lengths in cm). What is the volume, in cm\u00b3, of the <b>blue</b> piece?",
+ "figs": [
+  "fig.png"
+ ],
+ "ans": {
+  "v": 140.0,
+  "tol": 0.05
+ },
+ "exp": "The blue piece is a triangular prism: its end is a right triangle with legs 5 and 7, and it runs the full 8 cm of the edge. Volume = \u00bd \u00d7 5 \u00d7 7 \u00d7 8 = 140.",
+ "t": 110,
+ "id": "CUBE_cut"
+}

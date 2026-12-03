@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ART",
+ "q": "Match each dance form with the state it is most associated with.<br><b>P</b> Lavani<br><b>Q</b> Bhangra<br><b>R</b> Manipuri<br><b>S</b> Mohiniyattam<br><b>i</b> Maharashtra<br><b>ii</b> Punjab<br><b>iii</b> Kerala<br><b>iv</b> Manipur",
+ "figs": [],
+ "ans": 2,
+ "exp": "Lavani: Maharashtra; Bhangra: Punjab; Manipuri: Manipur; Mohiniyattam: Kerala. Fix the pairs you are surest of first; that usually leaves only one option.",
+ "t": 50,
+ "opts_txt": [
+  "P\u2013iv, Q\u2013i, R\u2013ii, S\u2013iii",
+  "P\u2013iv, Q\u2013ii, R\u2013i, S\u2013iii",
+  "P\u2013i, Q\u2013ii, R\u2013iv, S\u2013iii",
+  "P\u2013i, Q\u2013iii, R\u2013iv, S\u2013ii"
+ ],
+ "id": "MATCH_dance"
+}

@@ -1,0 +1,16 @@
+{
+ "sec": "NAT",
+ "mod": "spatial",
+ "cat": "VOL",
+ "q": "A solid cube of side 6 cm is cut by one flat cut. The cut cuts off one corner; the marked lengths are measured from that corner along its three edges (lengths in cm). What is the volume, in cm\u00b3, of the <b>blue</b> piece?",
+ "figs": [
+  "fig.png"
+ ],
+ "ans": {
+  "v": 6.67,
+  "tol": 0.05
+ },
+ "exp": "The cut-off corner is a pyramid whose three edges at the corner are at right angles: volume = \u00bd \u00d7 4 \u00d7 2 (base triangle) \u00d7 5 (height) \u00f7 3 = 6.66667.",
+ "t": 110,
+ "id": "CUBE_cut"
+}

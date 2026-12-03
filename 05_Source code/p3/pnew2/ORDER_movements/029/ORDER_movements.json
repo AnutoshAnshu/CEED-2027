@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ART",
+ "q": "Arrange these art and design movements in the order in which they <b>began</b>, earliest first.<br><b>P</b> Post-Impressionism<br><b>Q</b> Renaissance<br><b>R</b> Memphis Group<br><b>S</b> Fauvism",
+ "figs": [],
+ "ans": 0,
+ "exp": "Approximate start dates: Renaissance (1400), Post-Impressionism (1886), Fauvism (1905), Memphis Group (1981).",
+ "t": 45,
+ "opts_txt": [
+  "Q \u2192 P \u2192 S \u2192 R",
+  "R \u2192 P \u2192 S \u2192 Q",
+  "P \u2192 Q \u2192 S \u2192 R",
+  "Q \u2192 S \u2192 P \u2192 R"
+ ],
+ "id": "ORDER_movements"
+}

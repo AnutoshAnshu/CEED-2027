@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ENV",
+ "q": "Arrange these monuments from <b>north to south</b>.<br><b>P</b> Shore Temple, Mahabalipuram<br><b>Q</b> Charminar, Hyderabad<br><b>R</b> Mahabodhi Temple, Bodh Gaya<br><b>S</b> Hampi",
+ "figs": [],
+ "ans": 1,
+ "exp": "By latitude (\u00b0N), north to south: Mahabodhi Temple, Bodh Gaya (24.7), Charminar, Hyderabad (17.4), Hampi (15.3), Shore Temple, Mahabalipuram (12.6).",
+ "t": 45,
+ "opts_txt": [
+  "S \u2192 Q \u2192 R \u2192 P",
+  "R \u2192 Q \u2192 S \u2192 P",
+  "Q \u2192 R \u2192 S \u2192 P",
+  "R \u2192 Q \u2192 P \u2192 S"
+ ],
+ "id": "ORDER_monuments"
+}

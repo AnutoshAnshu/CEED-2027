@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ART",
+ "q": "Match each dance form with the state it is most associated with.<br><b>P</b> Ghoomar<br><b>Q</b> Bharatanatyam<br><b>R</b> Bhangra<br><b>S</b> Kuchipudi<br><b>i</b> Tamil Nadu<br><b>ii</b> Andhra Pradesh<br><b>iii</b> Punjab<br><b>iv</b> Rajasthan",
+ "figs": [],
+ "ans": 0,
+ "exp": "Ghoomar: Rajasthan; Bharatanatyam: Tamil Nadu; Bhangra: Punjab; Kuchipudi: Andhra Pradesh. Fix the pairs you are surest of first; that usually leaves only one option.",
+ "t": 50,
+ "opts_txt": [
+  "P\u2013iv, Q\u2013i, R\u2013iii, S\u2013ii",
+  "P\u2013ii, Q\u2013iv, R\u2013iii, S\u2013i",
+  "P\u2013iii, Q\u2013i, R\u2013iv, S\u2013ii",
+  "P\u2013iv, Q\u2013i, R\u2013ii, S\u2013iii"
+ ],
+ "id": "MATCH_dance"
+}

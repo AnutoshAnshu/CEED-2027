@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "CRAFT",
+ "q": "Match each craft with the state it is most associated with.<br><b>P</b> Paithani saree<br><b>Q</b> Kantha embroidery<br><b>R</b> Muga silk<br><b>S</b> Chanderi weaving<br><b>i</b> West Bengal<br><b>ii</b> Maharashtra<br><b>iii</b> Assam<br><b>iv</b> Madhya Pradesh",
+ "figs": [],
+ "ans": 2,
+ "exp": "Paithani saree: Maharashtra; Kantha embroidery: West Bengal; Muga silk: Assam; Chanderi weaving: Madhya Pradesh. Fix the pairs you are surest of first; that usually leaves only one option.",
+ "t": 50,
+ "opts_txt": [
+  "P\u2013ii, Q\u2013iv, R\u2013i, S\u2013iii",
+  "P\u2013i, Q\u2013iv, R\u2013iii, S\u2013ii",
+  "P\u2013ii, Q\u2013i, R\u2013iii, S\u2013iv",
+  "P\u2013iv, Q\u2013i, R\u2013ii, S\u2013iii"
+ ],
+ "id": "MATCH_craft"
+}

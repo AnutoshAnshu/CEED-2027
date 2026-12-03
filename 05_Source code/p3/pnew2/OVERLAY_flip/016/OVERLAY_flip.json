@@ -1,0 +1,20 @@
+{
+ "sec": "MCQ",
+ "mod": "spatial",
+ "cat": "VIEW",
+ "q": "Both sheets are transparent and printed on one side. Sheet 2 is <b>turned over like the page of a book</b> (its left edge goes to the right) and then laid exactly on Sheet 1. Which option shows what you see from above?",
+ "figs": [
+  "fig1.png",
+  "fig2.png"
+ ],
+ "ans": 2,
+ "exp": "Turning a sheet over like a page mirrors it left to right: each mark moves to the mirror column in the same row, and a diagonal changes direction (/ becomes \\). Circles stay circles. Then lay the result on Sheet 1 without moving Sheet 1. The wrong options show: Sheet 2 turned by 90\u00b0; Sheet 2 turned round by 180\u00b0 (not over); Sheet 2 laid on without turning it over.",
+ "t": 75,
+ "opts_img": [
+  "o0.png",
+  "o1.png",
+  "o2.png",
+  "o3.png"
+ ],
+ "id": "OVERLAY_flip"
+}

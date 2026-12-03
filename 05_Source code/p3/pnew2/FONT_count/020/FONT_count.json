@@ -1,0 +1,16 @@
+{
+ "sec": "NAT",
+ "mod": "typo",
+ "cat": "TYPO",
+ "q": "All but a few of the 12 characters in the figure are set in one typeface. The rest are set in a different but similar typeface, scaled to the same height. How many characters are in the different typeface?",
+ "figs": [
+  "fig.png"
+ ],
+ "ans": {
+  "v": 3,
+  "tol": 0
+ },
+ "exp": "Most characters are in Constantia; the odd ones out (G, J, Q) are in Bookman Old Style, so the answer is 3. Do not judge by size or blackness alone: compare stroke endings (flat or angled cuts), the shape of curves where they meet straight stems, apertures (how open c, e, 2, 3, 5 are) and the angle of diagonals.",
+ "t": 90,
+ "id": "FONT_count"
+}

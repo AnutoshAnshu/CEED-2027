@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CEED 2027 Daily Mock</title>
+<style>
+:root{--ink:#18181b;--mut:#6b6b74;--line:#e4e4e8;--bg:#f6f6f3;--card:#fff;--acc:#2450d6;--acc2:#e8eefc;--ok:#1f8a4c;--okb:#e5f4ea;--bad:#c62828;--badb:#fbeaea;--warn:#b7791f;--warnb:#fbf1dc;--r:14px}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;-webkit-text-size-adjust:100%}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:12px;padding:10px 16px;min-height:44px}
+button.p{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}button.g{background:transparent;border-color:transparent;color:var(--acc)}
+button:disabled{opacity:.45;cursor:default}a{color:var(--acc)}
+.wrap{max-width:860px;margin:0 auto;padding:16px 14px 90px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px;margin:12px 0}
+h1{font-size:26px;margin:4px 0 2px;letter-spacing:-.02em}h2{font-size:19px;margin:0 0 8px}h3{font-size:16px;margin:14px 0 6px}
+.mut{color:var(--mut)}.sm{font-size:13.5px}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.sp{flex:1}
+.pill{display:inline-block;padding:3px 10px;border-radius:99px;background:#efefec;font-size:12.5px;color:#444;margin-right:4px}
+.big{font-size:54px;font-weight:750;letter-spacing:-.03em;line-height:1}
+.cd{display:flex;gap:18px;align-items:flex-end;flex-wrap:wrap}.cd .u{font-size:13px;color:var(--mut)}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}.cal .h{font-size:11px;color:var(--mut);text-align:center}
+.cal .d{aspect-ratio:1;border-radius:9px;border:1px solid var(--line);background:#fff;font-size:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;padding:0;min-height:0}
+.cal .d.done{background:var(--okb);border-color:#bfe3cc}.cal .d.part{background:var(--warnb);border-color:#efd9a8}.cal .d.miss{background:#f1f1f1;color:#999}
+.cal .d.today{outline:2.5px solid var(--acc);outline-offset:-1px}.cal .d.exam{background:var(--ink);color:#fff}.cal .d .m{font-size:10px;line-height:1}
+.cal .d.off{visibility:hidden}
+.top{position:sticky;top:0;z-index:20;background:rgba(246,246,243,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .in{max-width:860px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:10px}
+.clock{font-variant-numeric:tabular-nums;font-weight:700;background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 10px}
+.qt{display:flex;align-items:center;gap:8px;font-size:13px}.bar{flex:1;height:8px;background:#ececec;border-radius:9px;overflow:hidden;min-width:80px}.bar i{display:block;height:100%;width:0;background:var(--ok);transition:width .3s}
+.bar.w i{background:#e3a33a}.bar.r i{background:var(--bad)}
+.qhead{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
+.qtext{font-size:17px;line-height:1.55}.qtext b{font-weight:650}
+.figs{display:flex;flex-direction:column;gap:10px;margin:12px 0}.fig{border:1px solid var(--line);border-radius:12px;padding:8px;background:#fff;text-align:center}
+.fig img{max-width:100%;height:auto;cursor:zoom-in}.fig .c{font-size:12.5px;color:var(--mut)}
+.opts{display:grid;gap:10px;margin-top:12px}.opts.img{grid-template-columns:1fr 1fr}.opts.img.wide{grid-template-columns:1fr}
+.opt{display:flex;gap:10px;align-items:flex-start;border:1.5px solid var(--line);border-radius:12px;padding:12px;background:#fff;text-align:left;min-height:52px;width:100%}
+.opt .k{flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid #bbb;display:flex;align-items:center;justify-content:center;font-weight:650;font-size:13px}
+.opt.msq .k{border-radius:7px}.opt.sel{border-color:var(--acc);background:var(--acc2)}.opt.sel .k{background:var(--acc);border-color:var(--acc);color:#fff}
+.opt.right{border-color:var(--ok);background:var(--okb)}.opt.wrong{border-color:var(--bad);background:var(--badb)}
+.opt img{max-width:100%;height:auto;display:block;margin:0 auto}.opt{position:relative}.zo{position:absolute;top:6px;right:6px;width:30px;height:30px;border-radius:8px;background:rgba(255,255,255,.92);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:15px;color:var(--acc)}.opts.img .opt{flex-direction:column;align-items:center}
+.zoom{font-size:12px;color:var(--acc);background:none;border:none;padding:2px;min-height:0}
+input.nat{font:inherit;font-size:20px;padding:12px;border:1.5px solid var(--line);border-radius:12px;width:100%;max-width:280px}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:6px}.pal button{padding:0;min-height:40px;border-radius:9px;font-size:13px}
+.pal .a{background:var(--ok);color:#fff;border-color:var(--ok)}.pal .m{background:#7b4fd6;color:#fff;border-color:#7b4fd6}.pal .am{background:#7b4fd6;color:#fff;box-shadow:inset 0 -4px 0 var(--ok)}.pal .v{background:#fde7e7;border-color:#f3b9b9}.pal .cur{outline:2.5px solid var(--acc)}
+.exp{background:#f7f7f4;border-radius:12px;padding:12px 14px;margin-top:12px;font-size:15px}
+.tabs{display:flex;gap:6px;overflow:auto;margin:6px 0}.tabs button{border-radius:99px;padding:6px 14px;min-height:36px;white-space:nowrap}.tabs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid var(--line);padding:7px 6px;text-align:left;vertical-align:top}th{font-size:12.5px;color:var(--mut);font-weight:600}
+.ok{color:var(--ok)}.bad{color:var(--bad)}.warn{color:var(--warn)}
+.sheet .r{display:flex;align-items:center;gap:8px;padding:8px;border-bottom:1px solid var(--line)}.sheet .r.act{background:var(--acc2);border-radius:10px}
+.sheet .r .n{width:34px;font-weight:650}.sheet .r button.o{min-width:40px;min-height:38px;padding:0 8px;border-radius:9px}.sheet .r button.o.sel{background:var(--acc);border-color:var(--acc);color:#fff}
+.sheet input{width:110px;font:inherit;padding:7px 9px;border:1px solid var(--line);border-radius:9px}
+.crit{display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center;font-size:14px}.crit input[type=range]{width:100%;grid-column:1/3}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:12px;z-index:60;font-size:14px;max-width:92vw;box-shadow:0 6px 24px rgba(0,0,0,.2)}
+#lb{position:fixed;inset:0;background:rgba(10,10,12,.94);z-index:100;display:none;touch-action:none;overflow:hidden}
+#lb img{position:absolute;left:50%;top:50%;max-width:96vw;max-height:86vh;transform-origin:center center;user-select:none;-webkit-user-drag:none;background:#fff;border-radius:6px}
+#lb .bt{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);display:flex;gap:8px}#lb .bt button{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.25)}
+#lb .x{position:absolute;top:12px;right:12px;background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.25)}
+.bbar{position:fixed;bottom:0;left:0;right:0;background:rgba(255,255,255,.97);border-top:1px solid var(--line);z-index:30}.bbar .in{max-width:860px;margin:0 auto;padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;gap:8px}
+.bbar button{flex:1}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}.kv div{background:#f7f7f4;border-radius:12px;padding:10px 12px}.kv b{display:block;font-size:22px}
+.note{background:var(--warnb);border-radius:12px;padding:10px 14px;font-size:14px}
+.pb{white-space:normal}.pb .prompt{font-size:16px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="lb"><img id="lbimg" alt="Zoomed figure"><button class="x" id="lbx">Close</button><div class="bt"><button id="lbm">−</button><button id="lb1">Fit</button><button id="lbp">+</button></div></div>
+<script>
+'use strict';
+const EXAM = new Date('2027-01-17T09:00:00+05:30');
+const $ = (s, r = document) => r.querySelector(s);
+const app = () => $('#app');
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt = s => { s = Math.max(0, Math.round(s)); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = s % 60; return (h ? h + ':' + String(m).padStart(2, '0') : m) + ':' + String(x).padStart(2, '0'); };
+const todayStr = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
+const dateObj = s => new Date(s + 'T00:00:00');
+const nice = s => dateObj(s).toLocaleDateString('en-IN', {weekday: 'short', day: 'numeric', month: 'short'});
+const LET = 'ABCD';
+const CATN = {COUNT:'Counting',VIEW:'Views & projections',ROT:'Rotation & mirror',FOLD:'Fold, cut & punch',CUBE:'Cubes & nets',SPO:'Other spatial',MECH:'Mechanisms',DATA:'Data interpretation',NUM:'Numbers & patterns',LOGIC:'Logic & patterns',OBS:'Observation',COL:'Colour',TYPO:'Typography',ERGO:'Ergonomics & UX',ANIM:'Animation & film',MAT:'Materials & making',ART:'Art',DES:'Design history',CRAFT:'Indian crafts',ENV:'Environment & society',GEN:'General awareness',LANG:'Language',SCI:'Science reasoning',VOL:'Volume & mensuration',AL:'Analytical reasoning',PAT:'Figure patterns'};
+function toast(m, ms = 2600) { const t = document.createElement('div'); t.className = 'toast'; t.textContent = m; document.body.appendChild(t); setTimeout(() => t.remove(), ms); }
+
+/* ---------------- storage: claude db when available, else localStorage ---------------- */
+const Store = {
+  db: null, uid: null, ready: null,
+  init() {
+    this.ready = (async () => {
+      try {
+        if (window.claude && window.claude.use) {
+          const [db, user] = await Promise.all([window.claude.use('db'), window.claude.use('user')]);
+          if (db && user) { const id = await user.id(); if (id) { this.db = db; this.uid = id; } }
+        }
+      } catch (e) {}
+    })();
+    return this.ready;
+  },
+  lk(k) { return 'ceed27:' + k; },
+  local(k) { try { return JSON.parse(localStorage.getItem(this.lk(k)) || 'null'); } catch (e) { return null; } },
+  setLocal(k, v) { try { localStorage.setItem(this.lk(k), JSON.stringify(v)); } catch (e) {} },
+  async get(k) {
+    let v = this.local(k);
+    if (this.db) { try { const s = await this.db.collection('data/users/' + this.uid).doc(k).get(); if (s.exists) { v = s.data(); this.setLocal(k, v); } } catch (e) {} }
+    return v;
+  },
+  q: Promise.resolve(),
+  set(k, v) {
+    this.setLocal(k, v);
+    if (this.db) this.q = this.q.then(() => this.db.collection('data/users/' + this.uid).doc(k).set(v)).catch(() => {});
+    return this.q;
+  }
+};
+const Settings = Object.assign({strict: false, nudge: true}, Store.local('settings') || {});
+function saveSettings() { Store.setLocal('settings', Settings); }
+
+/* ---------------- data ---------------- */
+let MAN = null; const DAYS = {};
+async function loadManifest() { if (!MAN) MAN = await (await fetch('data/manifest.json')).json(); return MAN; }
+async function loadDay(d) { if (!DAYS[d]) DAYS[d] = await (await fetch('data/days/' + d + '.json')).json(); return DAYS[d]; }
+let INDEX = {};
+async function loadIndex() { INDEX = (await Store.get('index')) || {}; return INDEX; }
+function saveIndex() { return Store.set('index', INDEX); }
+
+/* ---------------- lightbox with pinch-zoom and pan ---------------- */
+const LB = { s: 1, x: 0, y: 0, pts: new Map(), d0: 0, s0: 1, lastTap: 0,
+  open(src) { const lb = $('#lb'); $('#lbimg').src = src; this.s = 1; this.x = 0; this.y = 0; this.apply(); lb.style.display = 'block'; },
+  close() { $('#lb').style.display = 'none'; this.pts.clear(); },
+  apply() { $('#lbimg').style.transform = `translate(calc(-50% + ${this.x}px), calc(-50% + ${this.y}px)) scale(${this.s})`; },
+  zoom(f) { this.s = Math.min(8, Math.max(1, this.s * f)); if (this.s === 1) { this.x = 0; this.y = 0; } this.apply(); }
+};
+(function lbInit() {
+  const lb = $('#lb');
+  lb.addEventListener('pointerdown', e => {
+    if (e.target.tagName === 'BUTTON') return;
+    lb.setPointerCapture(e.pointerId); LB.pts.set(e.pointerId, {x: e.clientX, y: e.clientY});
+    if (LB.pts.size === 2) { const [a, b] = [...LB.pts.values()]; LB.d0 = Math.hypot(a.x - b.x, a.y - b.y); LB.s0 = LB.s; }
+    const now = Date.now(); if (LB.pts.size === 1 && now - LB.lastTap < 300) { LB.s = LB.s > 1 ? 1 : 2.5; if (LB.s === 1) { LB.x = LB.y = 0; } LB.apply(); } LB.lastTap = now;
+  });
+  lb.addEventListener('pointermove', e => {
+    if (!LB.pts.has(e.pointerId)) return; const p = LB.pts.get(e.pointerId); const dx = e.clientX - p.x, dy = e.clientY - p.y;
+    LB.pts.set(e.pointerId, {x: e.clientX, y: e.clientY});
+    if (LB.pts.size === 2) { const [a, b] = [...LB.pts.values()]; const d = Math.hypot(a.x - b.x, a.y - b.y); LB.s = Math.min(8, Math.max(1, LB.s0 * d / LB.d0)); }
+    else if (LB.s > 1) { LB.x += dx; LB.y += dy; }
+    LB.apply();
+  });
+  const up = e => { LB.pts.delete(e.pointerId); };
+  lb.addEventListener('pointerup', up); lb.addEventListener('pointercancel', up);
+  lb.addEventListener('wheel', e => { e.preventDefault(); LB.zoom(e.deltaY < 0 ? 1.15 : 1 / 1.15); }, {passive: false});
+  $('#lbx').onclick = () => LB.close(); $('#lbp').onclick = () => LB.zoom(1.5); $('#lbm').onclick = () => LB.zoom(1 / 1.5); $('#lb1').onclick = () => { LB.s = 1; LB.x = LB.y = 0; LB.apply(); };
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') LB.close(); });
+})();
+document.addEventListener('click', e => { const im = e.target.closest('img[data-z]'); if (im) { e.preventDefault(); e.stopPropagation(); LB.open(im.src); } }, true);
+function figsHTML(figs) {
+  if (!figs || !figs.length) return '';
+  return '<div class="figs">' + figs.map(f => `<div class="fig"><img data-z src="${f.src}" alt="${esc(f.cap || 'Figure')}">${f.cap ? `<div class="c">${esc(f.cap)}</div>` : ''}<div><button class="zoom" onclick="LB.open(this.parentNode.parentNode.querySelector('img').src)">Tap figure to zoom ⤢</button></div></div>`).join('') + '</div>';
+}
+
+/* ---------------- scoring ---------------- */
+function scoreQ(q, a) {   // 2027 scheme
+  if (q.sec === 'NAT') { if (a === undefined || a === null || a === '') return 0; const v = parseFloat(a); if (isNaN(v)) return 0; const lo = q.ans.min ?? (q.ans.v - (q.ans.tol || 0)), hi = q.ans.max ?? (q.ans.v + (q.ans.tol || 0)); return v >= lo - 1e-9 && v <= hi + 1e-9 ? 4 : 0; }
+  if (q.sec === 'MCQ') { if (a === undefined || a === null) return 0; return a === q.ans ? 3 : -0.5; }
+  if (!a || !a.length) return 0; const c = new Set(q.ans); if (a.some(x => !c.has(x))) return -1; if (a.length === c.size) return 4; return a.length;
+}
+function isRight(q, a) { return q.sec === 'MSQ' ? scoreQ(q, a) === 4 : scoreQ(q, a) > 0; }
+function answered(q, a) { return q.sec === 'MSQ' ? !!(a && a.length) : (a !== undefined && a !== null && a !== ''); }
+
+/* ---------------- router ---------------- */
+let TIMERS = [];
+function clearTimers() { TIMERS.forEach(t => clearInterval(t)); TIMERS = []; }
+function go(h) { location.hash = h; }
+window.addEventListener('hashchange', route);
+async function route() {
+  clearTimers(); window.scrollTo(0, 0);
+  const h = location.hash.slice(1).split('/');
+  try {
+    if (h[0] === 'day') return dayView(h[1]);
+    if (h[0] === 'a') return examA(h[1], h[2] || 'exam');
+    if (h[0] === 'res') return resultsA(h[1]);
+    if (h[0] === 'b') return partB(h[1]);
+    if (h[0] === 'pyq') return pyqA(h[1]);
+    if (h[0] === 'pyqres') return pyqRes(h[1]);
+    if (h[0] === 'progress') return progress();
+    if (h[0] === 'pacing') return pacing();
+    if (h[0] === 'about') return about();
+    return home();
+  } catch (e) { app().innerHTML = `<div class="wrap"><div class="card">Could not load this page. ${esc(e.message || e)}</div><button onclick="go('')">Home</button></div>`; }
+}
+
+/* ---------------- home ---------------- */
+function countdown() {
+  const ms = EXAM - new Date(); if (ms <= 0) return {d: 0, h: 0, m: 0, past: true};
+  return {d: Math.floor(ms / 864e5), h: Math.floor(ms % 864e5 / 36e5), m: Math.floor(ms % 36e5 / 6e4)};
+}
+function dayStatus(d) { const r = INDEX[d] || {}; if (r.a != null && r.b != null) return 'done'; if (r.a != null || r.b != null) return 'part'; return d < todayStr() ? 'miss' : ''; }
+async function home() {
+  await loadManifest(); await loadIndex();
+  const t = todayStr(); const days = MAN.days; const td = days.find(x => x.date === t) || (t < days[0].date ? days[0] : null);
+  const c = countdown();
+  const done = days.filter(x => INDEX[x.date] && INDEX[x.date].a != null);
+  const avgA = done.length ? done.reduce((s, x) => s + INDEX[x.date].a, 0) / done.length : null;
+  const bs = days.filter(x => INDEX[x.date] && INDEX[x.date].b != null); const avgB = bs.length ? bs.reduce((s, x) => s + INDEX[x.date].b, 0) / bs.length : null;
+  let streak = 0; for (let i = days.length - 1; i >= 0; i--) { const d = days[i].date; if (d > t) continue; if (INDEX[d] && INDEX[d].a != null) streak++; else if (d < t) break; }
+  const first = dateObj(days[0].date); const pad = (first.getDay() + 6) % 7;
+  const cells = []; for (let i = 0; i < pad; i++) cells.push('<div class="d off"></div>');
+  for (const x of days) {
+    const st = dayStatus(x.date); const mark = x.kind === 'pyq' ? '★' : x.kind === 'grand' ? '◆' : '';
+    cells.push(`<button class="d ${st} ${x.date === t ? 'today' : ''}" onclick="go('day/${x.date}')" title="${esc(x.title)}"><span>${dateObj(x.date).getDate()}</span><span class="m">${mark || (dateObj(x.date).getDate() === 1 ? dateObj(x.date).toLocaleDateString('en-IN', {month: 'short'}) : '&nbsp;')}</span></button>`);
+  }
+  cells.push(`<div class="d exam"><span>17</span><span class="m">EXAM</span></div>`);
+  const keyd = days.filter(x => x.kind !== 'daily');
+  app().innerHTML = `<div class="wrap">
+    <div class="row"><h1>CEED 2027</h1><span class="sp"></span><button class="g" onclick="go('about')">About & limits</button></div>
+    <div class="card"><div class="cd"><div><div class="big" id="cdd">${c.d}</div><div class="u">days</div></div><div><div style="font-size:30px;font-weight:700" id="cdh">${c.h}h ${c.m}m</div><div class="u">to Sun 17 Jan 2027, 9:00 AM IST</div></div></div>
+      <div class="sm mut" style="margin-top:8px">Part A 9:00–10:00 (computer) · Part B 10:00–12:00 (paper) · Final = 0.25 × A + 0.75 × B · Admit card from 1 Jan</div></div>
+    ${td ? `<div class="card"><div class="row"><div><div class="mut sm">${td.date === t ? 'Today' : 'Starts'} · ${nice(td.date)} · Day ${td.n} of ${days.length}</div><h2 style="margin:2px 0">${esc(td.title)}</h2><div class="sm mut">${esc(td.blurb || '')}</div></div></div>
+      <div class="row" style="margin-top:12px"><button class="p" onclick="go('day/${td.date}')">Open today's paper</button>${statusLine(td.date)}</div></div>` :
+      `<div class="card"><h2>${t >= '2027-01-17' ? 'Exam day. You have trained for this.' : 'No paper scheduled today'}</h2><div class="mut">Sleep well, carry your admit card and photo ID, sharpen pencils, no water colours.</div></div>`}
+    <div class="card"><h2>Calendar</h2><div class="sm mut" style="margin-bottom:8px">A full predicted mock every day · ★ past-paper mock (official PDF) · ◆ grand mock · green = both parts done, amber = one part done</div>
+      <div class="cal">${['M','T','W','T','F','S','S'].map(x => `<div class="h">${x}</div>`).join('')}${cells.join('')}</div></div>
+    <div class="card"><h2>Key dates</h2><table>${keyd.map(x => `<tr><td>${nice(x.date)}</td><td><a href="#day/${x.date}">${esc(x.title)}</a></td></tr>`).join('')}
+      <tr><td>Fri 1 Jan</td><td>Admit card download opens (1 PM)</td></tr><tr><td>Sun 17 Jan</td><td><b>CEED 2027</b>, 9:00 AM–12:00 noon</td></tr><tr><td>Tue 19 Jan</td><td>Draft answer key</td></tr></table></div>
+    <div class="card"><h2>Your numbers</h2><div class="kv"><div><span class="sm mut">Papers done</span><b>${done.length}</b></div><div><span class="sm mut">Avg Part A</span><b>${avgA == null ? '–' : avgA.toFixed(1)}</b><span class="sm mut">/150</span></div>
+      <div><span class="sm mut">Avg Part B (self)</span><b>${avgB == null ? '–' : avgB.toFixed(1)}</b><span class="sm mut">/100</span></div><div><span class="sm mut">Streak</span><b>${streak}</b><span class="sm mut">days</span></div></div>
+      <div class="row" style="margin-top:12px"><button onclick="go('progress')">Progress & weak areas</button><button onclick="go('pacing')">Pacing guide</button></div>
+      <div class="sm mut" style="margin-top:10px">${Store.db ? 'Progress syncs across your devices while you are signed in.' : 'Progress is saved in this browser. Use Back up to move it to another device.'}</div>
+      <div class="row" style="margin-top:8px"><button onclick="backupUI()">Back up progress</button><button onclick="restoreUI()">Restore</button></div><div id="bk"></div></div>
+  </div>`;
+  TIMERS.push(setInterval(() => { const c = countdown(); const a = $('#cdd'), b = $('#cdh'); if (a) { a.textContent = c.d; b.textContent = c.h + 'h ' + c.m + 'm'; } }, 30000));
+}
+function statusLine(d) { const r = INDEX[d] || {}; return `<span class="sm mut">${r.a != null ? `Part A <b>${r.a}</b>/150` : 'Part A not done'} · ${r.b != null ? `Part B <b>${r.b}</b>/100` : 'Part B not done'}${r.a != null && r.b != null ? ` · Final <b>${(0.25 * r.a + 0.75 * r.b).toFixed(1)}</b>/112.5` : ''}</span>`; }
+
+function backupUI() {
+  const data = {};
+  try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.startsWith('ceed27:') && !k.startsWith('ceed27:prog-')) data[k.slice(7)] = JSON.parse(localStorage.getItem(k)); } } catch (e) {}
+  data.index = INDEX; const txt = JSON.stringify({ceed27: 1, at: new Date().toISOString(), data});
+  let link = ''; if (!window.claude) try { const url = URL.createObjectURL(new Blob([txt], {type: 'application/json'})); link = `<a download="ceed27-progress.json" href="${url}"><button>Download file</button></a>`; } catch (e) {}
+  $('#bk').innerHTML = `<div class="sm" style="margin-top:10px">Copy this text (or download the file) and paste it into Restore on the other device.</div><textarea id="bktxt" style="width:100%;height:110px;font:12px monospace;margin-top:6px" readonly></textarea><div class="row" style="margin-top:6px"><button onclick="navigator.clipboard&&navigator.clipboard.writeText($('#bktxt').value).then(()=>toast('Copied'))">Copy</button>${link}</div>`;
+  $('#bktxt').value = txt;
+}
+function restoreUI() {
+  $('#bk').innerHTML = `<div class="sm" style="margin-top:10px">Paste your backup text, then press Restore. Records in the backup replace the same days here.</div><textarea id="rstxt" style="width:100%;height:110px;font:12px monospace;margin-top:6px"></textarea><div class="row" style="margin-top:6px"><button class="p" onclick="doRestore()">Restore</button></div>`;
+}
+async function doRestore() {
+  let o; try { o = JSON.parse($('#rstxt').value); } catch (e) { return toast('That text is not a valid backup.'); }
+  if (!o || !o.ceed27 || !o.data) return toast('That text is not a CEED 2027 backup.');
+  for (const [k, v] of Object.entries(o.data)) { if (k === 'index' || k === 'settings') continue; if (/^[a-z]{2}-[0-9a-z-]+$/.test(k)) await Store.set(k, v); }
+  INDEX = Object.assign({}, INDEX, o.data.index || {}); await saveIndex(); toast('Progress restored'); route();
+}
+
+/* ---------------- day ---------------- */
+async function dayView(d) {
+  await loadManifest(); await loadIndex(); const x = MAN.days.find(y => y.date === d); if (!x) return go('');
+  const future = d > todayStr();
+  const pyq = x.pyq ? MAN.pyq[x.pyq] : null; const r = INDEX[d] || {}; const pr = pyq ? (INDEX['pyq' + x.pyq] || {}) : null;
+  app().innerHTML = `<div class="wrap"><button class="g" onclick="go('')">← Home</button>
+    <div class="mut sm">${nice(d)} · Day ${x.n} · ${Math.ceil((EXAM - dateObj(d)) / 864e5)} days before the exam</div><h1>${esc(x.title)}</h1><div class="mut">${esc(x.blurb || '')}</div>
+    ${future ? `<div class="note" style="margin-top:10px">This paper is scheduled for ${nice(d)}. You can open it early, but doing one a day keeps the rhythm.</div>` : ''}
+    ${pyq ? `<div class="card"><h2>★ Past-paper mock: CEED ${x.pyq}</h2><div class="sm">${pyq.n} questions, ${pyq.total} marks, 60 minutes, using the ${x.pyq} marking scheme. Open the official question paper, keep this answer sheet beside it, and the app scores it with the official key. Then do Part B from the same PDF.</div>
+      <div class="row" style="margin-top:10px"><a href="${pyq.paper}" target="_blank" rel="noopener"><button>Open official paper (PDF) ↗</button></a><button class="p" onclick="go('pyq/${x.pyq}')">${pr && pr.a != null ? 'Review' : 'Start'} Part A answer sheet</button><button onclick="go('b/pyq${x.pyq}')">Part B (from the PDF)</button></div>
+      <div class="sm mut" style="margin-top:8px">${pr && pr.a != null ? `Part A: <b>${pr.a}</b>/${pyq.total}` : ''}${pr && pr.b != null ? ` · Part B: <b>${pr.b}</b>/100` : ''}</div></div>` : ''}
+    <div class="card"><h2>${pyq ? 'Also today: predicted paper (optional)' : 'Full predicted mock'}</h2>
+      <div class="sm">Part A: 44 questions, 150 marks, 60 min (8 numeric, 10 multiple-select, 26 single-correct). Part B: 5 questions × 20 marks, 120 min on paper.</div>
+      <div class="row" style="margin-top:12px"><button class="p" onclick="go('a/${d}/exam')">${r.a != null ? 'Retake' : 'Start'} Part A · exam mode</button><button onclick="go('a/${d}/learn')">Practice mode (instant feedback)</button>${r.a != null ? `<button onclick="go('res/${d}')">Part A results</button>` : ''}</div>
+      <div class="row" style="margin-top:8px"><button class="${r.a != null ? 'p' : ''}" onclick="go('b/${d}')">${r.b != null ? 'Review' : 'Start'} Part B</button>${statusLine(d)}</div>
+      <div class="sm mut" style="margin-top:10px">Real-exam order: Part A, a short break, then Part B. Every question shows a target time; the bar turns amber when you pass it and red at 1.5×, so you learn when to mark it and move on.</div></div></div>`;
+}
+
+/* ---------------- Part A engine ---------------- */
+let EX = null;
+async function examA(d, mode) {
+  const day = await loadDay(d); await loadIndex();
+  const saved = Store.local('prog-' + d + '-' + mode);
+  EX = saved && !saved.done ? saved : {d, mode, i: 0, ans: {}, mark: {}, time: {}, visited: {}, start: Date.now(), left: 3600, done: false, checked: {}};
+  EX.qs = day.partA; EX.d = d; EX.mode = mode;
+  renderA(); let last = Date.now();
+  TIMERS.push(setInterval(() => {
+    const now = Date.now(), dt = (now - last) / 1000; last = now; if (document.hidden) return;
+    const q = EX.qs[EX.i]; EX.time[q.id] = (EX.time[q.id] || 0) + dt; if (EX.mode === 'exam') EX.left -= dt;
+    tickA(); if (EX.mode === 'exam' && EX.left <= 0) { submitA(true); }
+  }, 500));
+  TIMERS.push(setInterval(() => persistA(), 5000));
+}
+function persistA() { if (!EX || EX.done) return; const s = Object.assign({}, EX); delete s.qs; Store.setLocal('prog-' + EX.d + '-' + EX.mode, s); }
+function secOf(i) { return EX.qs[i].sec; }
+function tickA() {
+  const q = EX.qs[EX.i]; const sp = EX.time[q.id] || 0; const r = sp / q.t;
+  const bar = $('#qbar'); if (bar) { bar.className = 'bar' + (r > 1.5 ? ' r' : r > 1 ? ' w' : ''); bar.firstChild.style.width = Math.min(100, r * 66.7) + '%'; }
+  const lab = $('#qlab'); if (lab) lab.textContent = fmt(sp) + ' / target ' + fmt(q.t);
+  const ck = $('#clock'); if (ck) ck.textContent = EX.mode === 'exam' ? fmt(EX.left) : 'Practice';
+  if (Settings.nudge && r > 1.5 && !EX['nudged' + q.id] && EX.mode === 'exam') { EX['nudged' + q.id] = 1; toast('Over 1.5× the target time. Mark it for review and move on.'); }
+  if (Settings.strict && r > 2 && EX.mode === 'exam' && EX.i < EX.qs.length - 1 && !EX['auto' + q.id]) { EX['auto' + q.id] = 1; EX.mark[q.id] = true; toast('2× target reached: marked for review, moving on.'); EX.i++; renderA(); }
+}
+function renderA() {
+  const q = EX.qs[EX.i]; EX.visited[q.id] = 1; const a = EX.ans[q.id]; const learnShown = EX.mode === 'learn' && EX.checked[q.id];
+  const secs = ['NAT', 'MSQ', 'MCQ']; const first = s => EX.qs.findIndex(x => x.sec === s);
+  const rule = {NAT: 'Numeric answer · +4 · no negative', MSQ: 'One or more correct · up to +4 · −1 if any wrong option', MCQ: 'Exactly one correct · +3 · −0.5 if wrong'}[q.sec];
+  let body = '';
+  if (q.sec === 'NAT') body = `<input class="nat" id="nat" inputmode="decimal" placeholder="Type your answer" value="${a ?? ''}" ${learnShown ? 'disabled' : ''}>`;
+  else {
+    const vis = q.opts.some(o => typeof o === 'object'); const wide = q.wide ? ' wide' : '';
+    body = `<div class="opts${vis ? ' img' : ''}${wide}">` + q.opts.map((o, k) => {
+      const sel = q.sec === 'MSQ' ? (a || []).includes(k) : a === k; let cls = sel ? ' sel' : '';
+      if (learnShown) { const corr = q.sec === 'MSQ' ? q.ans.includes(k) : q.ans === k; cls = corr ? ' right' : (sel ? ' wrong' : ''); }
+      const inner = typeof o === 'object' ? `<img src="${o.img}" alt="Option ${LET[k]}"><span class="zo" role="button" aria-label="Zoom option ${LET[k]}" onclick="event.stopPropagation();LB.open(this.previousElementSibling.src)">⤢</span>` : `<span>${o}</span>`;
+      return `<button class="opt ${q.sec === 'MSQ' ? 'msq' : ''}${cls}" onclick="pick(${k})" ${learnShown ? 'disabled' : ''}><span class="k">${LET[k]}</span>${inner}</button>`;
+    }).join('') + '</div>' + (vis ? `<div class="sm mut" style="margin-top:6px">Tap ⤢ on an option to zoom it; pinch or use ± in the viewer.</div>` : '');
+  }
+  let learn = '';
+  if (EX.mode === 'learn') {
+    if (!learnShown) learn = `<div class="row" style="margin-top:12px"><button class="p" onclick="checkQ()">Check answer</button></div>`;
+    else { const sc = scoreQ(q, EX.ans[q.id]); learn = `<div class="exp"><b class="${sc > 0 ? 'ok' : sc < 0 ? 'bad' : 'warn'}">${sc > 0 ? 'Correct' : sc < 0 ? 'Wrong' : answered(q, EX.ans[q.id]) ? 'Partly right' : 'Not answered'} (${sc > 0 ? '+' : ''}${sc})</b> · Answer: ${ansText(q)} · Time ${fmt(EX.time[q.id] || 0)} vs target ${fmt(q.t)}<br>${q.exp}${q.exp_img ? `<div class="fig"><img data-z src="${q.exp_img}"></div>` : ''}</div>`; }
+  }
+  app().innerHTML = `<div class="top"><div class="in"><button class="g" onclick="leaveA()">✕</button><b class="sm">${EX.mode === 'exam' ? 'Exam' : 'Practice'} · Day paper</b><span class="sp"></span><span class="clock" id="clock"></span>${EX.mode === 'exam' ? `<button class="p" onclick="submitA(false)">Submit</button>` : `<button onclick="submitA(false)">Finish</button>`}</div></div>
+  <div class="wrap"><div class="tabs">${secs.map(s => `<button class="${q.sec === s ? 'on' : ''}" onclick="jump(${first(s)})">${s} · ${EX.qs.filter(x => x.sec === s).length}</button>`).join('')}</div>
+  <div class="card"><div class="qhead"><b>Q${EX.i + 1}</b><span class="mut sm">of ${EX.qs.length}</span><span class="pill">${esc(rule)}</span>${EX.mode === 'learn' ? `<span class="pill">${esc(CATN[q.cat] || q.cat)}</span>` : ''}</div>
+    <div class="qt"><span id="qlab" class="mut"></span><div class="bar" id="qbar"><i></i></div></div>
+    <div class="qtext" style="margin-top:10px">${q.q}</div>${figsHTML(q.figs)}${body}${learn}</div>
+  <div class="card"><h3 style="margin-top:0">Questions</h3><div class="pal">${EX.qs.map((x, k) => { const an = answered(x, EX.ans[x.id]), mk = EX.mark[x.id]; return `<button class="${an && mk ? 'am' : mk ? 'm' : an ? 'a' : EX.visited[x.id] ? 'v' : ''} ${k === EX.i ? 'cur' : ''}" onclick="jump(${k})">${k + 1}</button>`; }).join('')}</div>
+    <div class="sm mut" style="margin-top:8px">Green answered · purple marked for review · pink seen, not answered</div>
+    <div class="row sm" style="margin-top:8px"><label><input type="checkbox" ${Settings.nudge ? 'checked' : ''} onchange="Settings.nudge=this.checked;saveSettings()"> Nudge at 1.5× target</label><label><input type="checkbox" ${Settings.strict ? 'checked' : ''} onchange="Settings.strict=this.checked;saveSettings()"> Strict: auto-move at 2× target</label></div></div></div>
+  <div class="bbar"><div class="in"><button onclick="jump(${Math.max(0, EX.i - 1)})">← Back</button><button onclick="clearA()">Clear</button><button onclick="markA()">${EX.mark[q.id] ? 'Unmark' : 'Mark'}</button><button class="p" onclick="nextA()">${EX.i === EX.qs.length - 1 ? 'Last' : 'Save & next →'}</button></div></div>`;
+  const n = $('#nat'); if (n) n.addEventListener('input', () => { EX.ans[q.id] = n.value.trim(); });
+  tickA();
+}
+function ansText(q) { if (q.sec === 'NAT') return q.ans.min != null ? `${q.ans.min} to ${q.ans.max}` : `${q.ans.v}${q.ans.tol ? ' ± ' + q.ans.tol : ''}`; if (q.sec === 'MCQ') return LET[q.ans]; return q.ans.map(k => LET[k]).join(', '); }
+function zoomOpts() { const imgs = [...document.querySelectorAll('.opt img')]; if (imgs.length) LB.open(imgs[0].src); toast('Use Fit/±, or pinch. Close and tap the next option to compare.'); }
+function pick(k) { const q = EX.qs[EX.i]; if (q.sec === 'MCQ') EX.ans[q.id] = EX.ans[q.id] === k ? null : k; else { const s = new Set(EX.ans[q.id] || []); s.has(k) ? s.delete(k) : s.add(k); EX.ans[q.id] = [...s].sort(); } renderA(); }
+function jump(k) { EX.i = k; renderA(); window.scrollTo(0, 0); }
+function nextA() { if (EX.i < EX.qs.length - 1) jump(EX.i + 1); else toast('This is the last question. Use Submit when ready.'); }
+function clearA() { const q = EX.qs[EX.i]; delete EX.ans[q.id]; renderA(); }
+function markA() { const q = EX.qs[EX.i]; EX.mark[q.id] = !EX.mark[q.id]; renderA(); }
+function checkQ() { const q = EX.qs[EX.i]; EX.checked[q.id] = true; renderA(); }
+function leaveA() { persistA(); go('day/' + EX.d); }
+async function submitA(auto) {
+  if (!auto) { const un = EX.qs.filter(q => !answered(q, EX.ans[q.id])).length; if (!confirm(`Submit now?${un ? ` ${un} unanswered.` : ''}`)) return; }
+  clearTimers(); EX.done = true; let tot = 0; const per = {};
+  for (const q of EX.qs) { const s = scoreQ(q, EX.ans[q.id]); tot += s; per[q.id] = s; }
+  tot = Math.round(tot * 100) / 100;
+  const res = {d: EX.d, mode: EX.mode, ans: EX.ans, time: EX.time, per, total: tot, at: Date.now(), used: EX.mode === 'exam' ? Math.round(3600 - Math.max(0, EX.left)) : Math.round(Object.values(EX.time).reduce((a, b) => a + b, 0))};
+  Store.setLocal('prog-' + EX.d + '-' + EX.mode, null);
+  if (EX.mode === 'exam') { INDEX[EX.d] = Object.assign(INDEX[EX.d] || {}, {a: tot, aAt: Date.now()}); await Store.set('ra-' + EX.d, res); saveIndex(); }
+  else { await Store.set('rl-' + EX.d, res); }
+  go('res/' + EX.d + (EX.mode === 'learn' ? '' : ''));
+  if (auto) toast('Time is up. Paper submitted.');
+}
+async function resultsA(d) {
+  const day = await loadDay(d); await loadIndex(); const r = (await Store.get('ra-' + d)) || (await Store.get('rl-' + d));
+  if (!r) { app().innerHTML = `<div class="wrap"><button class="g" onclick="go('day/${d}')">← Back</button><div class="card">No attempt saved yet.</div></div>`; return; }
+  const qs = day.partA; const bySec = {NAT: [0, 0, 32], MSQ: [0, 0, 40], MCQ: [0, 0, 78]}; const cat = {};
+  let over = [], ovSec = 0;
+  qs.forEach((q, k) => { const s = r.per[q.id] ?? scoreQ(q, r.ans[q.id]); bySec[q.sec][0] += s; if (isRight(q, r.ans[q.id])) bySec[q.sec][1]++;
+    const c = cat[q.cat] || (cat[q.cat] = {n: 0, ok: 0, t: 0, tt: 0}); c.n++; if (isRight(q, r.ans[q.id])) c.ok++; c.t += r.time[q.id] || 0; c.tt += q.t;
+    const sp = r.time[q.id] || 0; if (sp > q.t * 1.25) { over.push({k, q, sp, s}); ovSec += sp - q.t; } });
+  over.sort((a, b) => b.sp / b.q.t - a.sp / a.q.t);
+  const tgtTot = qs.reduce((s, q) => s + q.t, 0);
+  app().innerHTML = `<div class="wrap"><button class="g" onclick="go('day/${d}')">← Day</button><h1>Part A · ${r.total}/150</h1><div class="mut">${r.mode === 'exam' ? 'Exam mode' : 'Practice mode (not counted)'} · time used ${fmt(r.used)} · target total ${fmt(tgtTot)}</div>
+  <div class="card"><div class="kv">${Object.entries(bySec).map(([s, v]) => `<div><span class="sm mut">${s}</span><b>${Math.round(v[0] * 10) / 10}</b><span class="sm mut">/${v[2]} · ${v[1]} fully right</span></div>`).join('')}</div>
+    <div class="sm" style="margin-top:10px">Recent General cut-offs: 50.3 (2024), ≈54.0 (2025), 47.8 (2026). Aim for 60+ to qualify comfortably; Part B decides the rank.</div></div>
+  <div class="card"><h2>Pacing</h2><div class="sm">${over.length ? `You went more than 25% over target on <b>${over.length}</b> questions, spending <b>${fmt(ovSec)}</b> extra. ${over.filter(o => o.s <= 0).length} of them still ended with zero or negative marks.` : 'You stayed within 1.25× of every target. Great pacing.'}</div>
+    ${over.length ? `<table style="margin-top:8px"><tr><th>Q</th><th>Type</th><th>Time</th><th>Target</th><th>Marks</th></tr>${over.slice(0, 12).map(o => `<tr><td><a href="javascript:openRev(${o.k})">Q${o.k + 1}</a></td><td>${esc(CATN[o.q.cat] || o.q.cat)}</td><td class="${o.sp > o.q.t * 1.5 ? 'bad' : 'warn'}">${fmt(o.sp)}</td><td>${fmt(o.q.t)}</td><td>${o.s}</td></tr>`).join('')}</table>` : ''}</div>
+  <div class="card"><h2>By topic</h2><table><tr><th>Topic</th><th>Right</th><th>Avg time</th><th>Avg target</th></tr>${Object.entries(cat).sort((a, b) => a[1].ok / a[1].n - b[1].ok / b[1].n).map(([c, v]) => `<tr><td>${esc(CATN[c] || c)}</td><td>${v.ok}/${v.n}</td><td class="${v.t > v.tt * 1.25 ? 'warn' : ''}">${fmt(v.t / v.n)}</td><td>${fmt(v.tt / v.n)}</td></tr>`).join('')}</table></div>
+  <div class="card"><h2>Review every question</h2><div class="pal">${qs.map((q, k) => { const s = r.per[q.id] ?? scoreQ(q, r.ans[q.id]); return `<button style="background:${s > 0 ? (isRight(q, r.ans[q.id]) ? 'var(--okb)' : 'var(--warnb)') : s < 0 ? 'var(--badb)' : '#fff'}" onclick="openRev(${k})">${k + 1}</button>`; }).join('')}</div><div id="rev"></div></div>
+  <div class="row"><button class="p" onclick="go('b/${d}')">Now do Part B</button><button onclick="go('')">Home</button></div></div>`;
+  window.openRev = k => { const q = qs[k]; const a = r.ans[q.id]; const s = r.per[q.id] ?? scoreQ(q, a);
+    const opts = q.sec === 'NAT' ? `<div>Your answer: <b>${a ?? '–'}</b> · Correct: <b>${ansText(q)}</b></div>` :
+      `<div class="opts${q.opts.some(o => typeof o === 'object') ? ' img' : ''}${q.wide ? ' wide' : ''}">${q.opts.map((o, j) => { const sel = q.sec === 'MSQ' ? (a || []).includes(j) : a === j; const corr = q.sec === 'MSQ' ? q.ans.includes(j) : q.ans === j;
+        return `<div class="opt ${corr ? 'right' : sel ? 'wrong' : ''}"><span class="k">${LET[j]}</span>${typeof o === 'object' ? `<img data-z src="${o.img}">` : `<span>${o}</span>`}</div>`; }).join('')}</div>`;
+    $('#rev').innerHTML = `<div style="margin-top:14px"><div class="qhead"><b>Q${k + 1}</b><span class="pill">${q.sec}</span><span class="pill">${esc(CATN[q.cat] || q.cat)}</span><b class="${s > 0 ? 'ok' : s < 0 ? 'bad' : ''}">${s > 0 ? '+' : ''}${s}</b><span class="sm mut">${fmt(r.time[q.id] || 0)} / target ${fmt(q.t)}</span></div><div class="qtext">${q.q}</div>${figsHTML(q.figs)}${opts}<div class="exp">${q.exp}${q.exp_img ? `<div class="fig"><img data-z src="${q.exp_img}"></div>` : ''}</div></div>`;
+    $('#rev').scrollIntoView({behavior: 'smooth'}); };
+}
+
+/* ---------------- Part B ---------------- */
+const PYQB = [{n: 1, type: 'Sketching', minutes: 25, criteria: [['Drawing & perspective', 5], ['Human figures, action, expression', 5], ['Composition & environment', 5], ['Line quality, light & shade', 5]]},
+  {n: 2, type: 'Creativity', minutes: 24, criteria: [['Originality', 5], ['Diversity of ideas', 5], ['Humour / surprise', 5], ['Clarity', 5]]},
+  {n: 3, type: 'Visual Sensitivity', minutes: 22, criteria: [['Consistent visual language', 6], ['Recognisability', 6], ['Simplicity', 4], ['Craft', 4]]},
+  {n: 4, type: 'Form Sensitivity', minutes: 25, criteria: [['Form retained & transformed', 5], ['Form fits function', 5], ['Relevant details & scale', 5], ['Surface rendering', 5]]},
+  {n: 5, type: 'Problem Identification', minutes: 24, criteria: [['Insight & severity', 6], ['Range of problems', 5], ['Visual clarity', 5], ['Reasoning / framing', 4]]}];
+const BANDS = {
+  'Sketching': ['Viewpoint and perspective are convincing. Figures have varied, confident gestures and readable expressions. The setting is complete. Line weight is controlled and shading has a purpose.', 'The scene reads, but proportion or perspective slips, figures are stiff, or the setting is thin.', 'The viewpoint is unclear, figures are stick-like, or the drawing is unfinished.'],
+  'Creativity': ['The idea is surprising and original. Every element is transformed meaningfully. The story has a clear set-up and pay-off.', 'The ideas are sensible but expected, or the elements are used only partly.', 'The ideas are literal or repetitive, or the answer is incomplete.'],
+  'Visual Sensitivity': ['The set has one visual language (stroke, corners, detail, grid). Each meaning is clear at a glance. Execution is clean, in black only.', 'Mostly consistent, but one item is off-style or ambiguous.', 'Styles are mixed, meanings are unclear, or the execution is careless.'],
+  'Form Sensitivity': ['The given form is clearly kept yet becomes a believable, usable product. It has sensible details, correct scale with the user and convincing rendering.', 'The form is used loosely, the function is plausible but thin, and there are few details.', 'The form is ignored or the product is unclear.'],
+  'Problem Identification': ['The problems are non-obvious and come from several angles (user, system, environment). Each is clearly sketched, with sound reasoning about severity or good "How can we…" framing.', 'The problems are obvious or overlap, but the sketches are readable.', 'The problems are vague, few, or turned into solutions when solutions were not asked for.']};
+let PB = null;
+async function partB(key) {
+  await loadManifest(); await loadIndex();
+  const isPyq = key.startsWith('pyq'); const yr = isPyq ? key.slice(3) : null;
+  let qs, back;
+  if (isPyq) { qs = PYQB.map(x => Object.assign({}, x, {prompt: `Answer <b>Q${x.n} (${x.type})</b> exactly as printed in the official CEED ${yr} question paper, including its materials rule. Follow its box or page instructions.`, materials: 'As printed in the paper.'})); back = 'day/' + (MAN.days.find(x => x.pyq === yr) || {}).date; }
+  else { const day = await loadDay(key); qs = day.partB; back = 'day/' + key; }
+  const saved = (await Store.get('rb-' + key)) || {};
+  PB = {key, qs, start: null, left: 7200, cur: null, qt: saved.qt || {}, scores: saved.scores || {}, fb: saved.fb || {}, done: !!saved.total || saved.total === 0, photos: {}};
+  const sample = window.claude && window.claude.use ? await Promise.race([window.claude.use('sample'), new Promise(r => setTimeout(() => r(null), 4000))]).catch(() => null) : null;
+  PB.sample = sample;
+  const render = () => {
+    app().innerHTML = `<div class="top"><div class="in"><button class="g" onclick="go('${back}')">✕</button><b class="sm">Part B · ${isPyq ? 'CEED ' + yr : 'Day paper'}</b><span class="sp"></span><span class="clock" id="bclock">${fmt(PB.left)}</span>${PB.start ? `<button onclick="stopB()">Stop clock</button>` : `<button class="p" onclick="startB()">Start 2 h clock</button>`}</div></div>
+    <div class="wrap"><h1>Part B</h1><div class="mut">5 compulsory questions × 20 marks · 120 minutes · draw on paper (A4 sheets or a sketchbook). Read all five first, start with the one you are surest of, and keep to about 22–25 minutes each.</div>
+    ${isPyq ? `<div class="note" style="margin-top:10px">The questions are in the official PDF: <a href="${MAN.pyq[yr].paper}" target="_blank" rel="noopener">open CEED ${yr} paper ↗</a> (Part B is after Part A).</div>` : ''}
+    ${qs.map(q => `<div class="card pb" id="pb${q.n}"><div class="qhead"><b>Q${q.n} · ${esc(q.type)}</b><span class="pill">20 marks</span><span class="pill">target ${q.minutes} min</span></div>
+      <div class="prompt">${q.prompt}</div>${figsHTML(q.figs)}<div class="sm mut" style="margin-top:6px">Materials: ${esc(q.materials)}</div>
+      <div class="qt" style="margin-top:10px"><button onclick="curB(${q.n})" id="cb${q.n}">${PB.cur === q.n ? '⏸ Working on this' : '▶ Time this question'}</button><span class="mut sm" id="bt${q.n}">${fmt(PB.qt[q.n] || 0)} / ${q.minutes}:00</span><div class="bar" id="bb${q.n}"><i></i></div></div>
+      <details style="margin-top:12px" ${PB.done ? 'open' : ''}><summary><b>Mark it</b> (criteria printed with the question)</summary>
+        <div class="crit" style="margin-top:8px">${q.criteria.map((c, j) => `<span>${esc(c[0])}</span><b id="cv${q.n}_${j}">${(PB.scores[q.n] || [])[j] ?? 0}/${c[1]}</b><input type="range" min="0" max="${c[1]}" step="0.5" value="${(PB.scores[q.n] || [])[j] ?? 0}" oninput="setCrit(${q.n},${j},this.value,${c[1]})">`).join('')}</div>
+        ${BANDS[q.type] ? `<div class="sm" style="margin-top:10px;background:#f7f7f4;border-radius:10px;padding:8px 10px"><b>Scores 5/5 when:</b> ${esc(BANDS[q.type][0])}<br><b>About 3/5:</b> ${esc(BANDS[q.type][1])}<br><b>1/5 or less:</b> ${esc(BANDS[q.type][2])}</div>` : ''}
+        <div class="row" style="margin-top:10px"><label class="sm"><input type="file" accept="image/*" capture="environment" onchange="photoB(${q.n},this)"> Photo of your answer</label>
+        ${PB.sample ? `<button onclick="aiB(${q.n})" id="ai${q.n}">AI feedback on photo</button>` : `<span class="sm mut">AI feedback works when the app is opened inside Claude.</span>`}</div>
+        <div id="fb${q.n}" class="sm" style="margin-top:8px">${PB.fb[q.n] ? fbHTML(PB.fb[q.n]) : ''}</div></details></div>`).join('')}
+    <div class="card"><div class="row"><b>Part B total: <span id="btot">${totB()}</span>/100</b><span class="sp"></span><button class="p" onclick="saveB()">Save Part B score</button></div>
+      <div class="sm mut" style="margin-top:6px">Mark honestly against the criteria, or use the AI feedback as a second opinion. A strong answer is clear, complete and on-brief before it is pretty.</div></div></div>`;
+    tickB();
+  };
+  window.fbHTML = f => `<div class="exp" style="margin-top:0"><b>${esc(f.one_line || 'Feedback')}</b>${f.strengths ? '<br><b class="ok">Strengths:</b> ' + f.strengths.map(esc).join(' · ') : ''}${f.improve ? '<br><b class="warn">Improve:</b> ' + f.improve.map(esc).join(' · ') : ''}</div>`;
+  window.totB = () => Math.round(qs.reduce((s, q) => s + (PB.scores[q.n] || []).reduce((a, b) => a + (+b || 0), 0), 0) * 10) / 10;
+  window.setCrit = (n, j, v, mx) => { (PB.scores[n] = PB.scores[n] || [])[j] = +v; $('#cv' + n + '_' + j).textContent = v + '/' + mx; $('#btot').textContent = totB(); };
+  window.startB = () => { PB.start = Date.now(); render(); };
+  window.stopB = () => { PB.start = null; render(); };
+  window.curB = n => { PB.cur = PB.cur === n ? null : n; if (!PB.start) PB.start = Date.now(); render(); };
+  window.photoB = (n, inp) => { if (inp.files && inp.files[0]) { PB.photos[n] = inp.files[0]; toast('Photo added. Tap "AI feedback" for an evaluation.'); } };
+  window.aiB = async n => {
+    const q = qs.find(x => x.n === n); const ph = PB.photos[n]; if (!ph) return toast('Add a photo of your answer first.');
+    const btn = $('#ai' + n); btn.disabled = true; btn.textContent = 'Evaluating…';
+    try {
+      let img = ph; try { const lim = await PB.sample.limits(); if (!lim || !lim.images) throw 0; } catch (e) { toast('Image input is not available here.'); btn.disabled = false; btn.textContent = 'AI feedback on photo'; return; }
+      const prompt = `You are an experienced CEED (IIT Bombay MDes entrance) Part B evaluator. Evaluate the attached photo of a student's paper answer.\nQuestion ${q.n} (${q.type}, 20 marks): ${q.prompt.replace(/<[^>]+>/g, '')}\nMaterials rule: ${q.materials}\nCriteria and marks: ${q.criteria.map(c => c[0] + ' (' + c[1] + ')').join('; ')}.\nScore strictly but fairly, as the real double-blind evaluation would, judging communication and ideas over polish. Calibrate each criterion with these bands: 5 of 5 = ${(BANDS[q.type] || ['excellent'])[0]} About 3 of 5 = ${(BANDS[q.type] || ['', 'adequate'])[1]} 1 of 5 or less = ${(BANDS[q.type] || ['', '', 'weak'])[2]} (Scale the bands to each criterion's maximum.) If the photo does not show an answer to this question, give zeros and say so.\nReply with JSON only: {"scores":[numbers in criteria order],"strengths":["max 3 short points"],"improve":["max 3 short, concrete points"],"one_line":"one sentence verdict"}`;
+      const out = await PB.sample(prompt, {images: [img], modelTier: 'default'});
+      const t = out.text || ''; const j = JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1));
+      PB.fb[n] = {strengths: (j.strengths || []).slice(0, 3).map(String), improve: (j.improve || []).slice(0, 3).map(String), one_line: String(j.one_line || '')};
+      if (Array.isArray(j.scores)) PB.scores[n] = q.criteria.map((c, i) => Math.max(0, Math.min(c[1], Math.round((+j.scores[i] || 0) * 2) / 2)));
+      render(); $('#pb' + n).scrollIntoView();
+    } catch (e) { toast(e && e.code === 'rate_limited' ? 'Busy right now, try again in a minute.' : 'Could not get feedback this time.'); btn.disabled = false; btn.textContent = 'AI feedback on photo'; }
+  };
+  window.saveB = async () => {
+    const total = totB(); await Store.set('rb-' + key, {qt: PB.qt, scores: PB.scores, fb: PB.fb, total, at: Date.now()});
+    const ik = isPyq ? 'pyq' + yr : key; INDEX[ik] = Object.assign(INDEX[ik] || {}, {b: total}); await saveIndex(); PB.done = true; toast('Part B saved: ' + total + '/100'); render();
+  };
+  render(); let last = Date.now();
+  TIMERS.push(setInterval(() => { const now = Date.now(), dt = (now - last) / 1000; last = now; if (!PB.start || document.hidden) return; PB.left -= dt; if (PB.cur) PB.qt[PB.cur] = (PB.qt[PB.cur] || 0) + dt; tickB(); if (PB.left <= 0) { PB.start = null; toast('Two hours are up. Pens down, then mark your answers.'); render(); } }, 500));
+}
+function tickB() { const c = $('#bclock'); if (c) c.textContent = fmt(PB.left); for (const q of PB.qs) { const t = PB.qt[q.n] || 0, r = t / (q.minutes * 60); const b = $('#bb' + q.n); if (b) { b.className = 'bar' + (r > 1.25 ? ' r' : r > 1 ? ' w' : ''); b.firstChild.style.width = Math.min(100, r * 80) + '%'; } const l = $('#bt' + q.n); if (l) l.textContent = fmt(t) + ' / ' + q.minutes + ':00'; } }
+
+/* ---------------- past-paper answer sheet ---------------- */
+let PY = null;
+function pyScore(P, q, a) {
+  const s = P.secs.find(x => q >= x.from && q <= x.to); const k = P.ans[q]; if (!k) return 0;
+  if (k.drop) return k.award || s.m;
+  if (s.t === 'NAT') { if (a === undefined || a === '' || a === null) return 0; const v = parseFloat(a); if (isNaN(v)) return 0; if (k.acc) return k.acc.some(x => Math.abs(x - v) < 1e-9) ? s.m : 0; return v >= k.min - 1e-9 && v <= k.max + 1e-9 ? s.m : 0; }
+  if (s.t === 'MCQ') { if (a == null) return 0; return a === k.v ? s.m : -s.neg; }
+  if (!a || !a.length) return 0; const sets = k.accm || [k.v]; const sa = a.slice().sort().join('');
+  if (sets.some(x => x.slice().sort().join('') === sa)) return s.m;
+  if (s.partial) { let best = -s.neg; for (const x of sets) { const c = new Set(x); if (a.every(y => c.has(y))) best = Math.max(best, a.length); } return best; }
+  return -s.neg;
+}
+async function pyqA(yr) {
+  await loadManifest(); await loadIndex(); const P = MAN.pyq[yr]; const saved = await Store.get('rp-' + yr);
+  PY = saved && saved.done ? saved : (Store.local('prog-pyq' + yr) || {yr, ans: {}, time: {}, cur: 1, left: P.minutes * 60, done: false});
+  const tgt = t => t === 'NAT' ? 90 : t === 'MSQ' ? 90 : 60;
+  const render = () => {
+    const secOf = q => P.secs.find(x => q >= x.from && q <= x.to);
+    let tot = 0; if (PY.done) for (let q = 1; q <= P.n; q++) tot += pyScore(P, q, PY.ans[q]);
+    app().innerHTML = `<div class="top"><div class="in"><button class="g" onclick="leavePy()">✕</button><b class="sm">CEED ${yr} · Part A</b><span class="sp"></span><span class="clock" id="pclock">${PY.done ? 'Done' : fmt(PY.left)}</span>${PY.done ? '' : `<button class="p" onclick="subPy()">Submit</button>`}</div></div>
+    <div class="wrap"><div class="row"><a href="${P.paper}" target="_blank" rel="noopener"><button>Open question paper (PDF) ↗</button></a>${PY.done ? `<a href="${P.key}" target="_blank" rel="noopener"><button>Official answer key ↗</button></a>` : ''}</div>
+    ${PY.done ? `<div class="card"><h2>Score: ${Math.round(tot * 100) / 100} / ${P.total}</h2><div class="sm mut">Scored with the ${yr} scheme: ${P.secs.map(s => `${s.t} +${s.m}${s.neg ? ' / −' + s.neg : ''}${s.partial ? ' (partial)' : ''}`).join(' · ')}.${P.note ? ' ' + esc(P.note) : ''}</div></div>` :
+      `<div class="note" style="margin-top:10px">Tap a row to make it your current question; the row's timer runs while it is active, so you still get per-question pacing. Targets: NAT 1:30, MSQ 1:30, MCQ 1:00.</div>`}
+    <div class="card sheet">${Array.from({length: P.n}, (_, i) => i + 1).map(q => { const s = secOf(q); const a = PY.ans[q]; const k = P.ans[q] || {}; const sc = PY.done ? pyScore(P, q, a) : null; const t = PY.time[q] || 0;
+      const ctl = s.t === 'NAT' ? `<input inputmode="decimal" value="${a ?? ''}" ${PY.done ? 'disabled' : ''} oninput="PY.ans[${q}]=this.value.trim()" onfocus="curPy(${q})">` :
+        LET.split('').map((L, j) => { const sel = s.t === 'MSQ' ? (a || []).includes(L) : a === L; return `<button class="o ${sel ? 'sel' : ''}" ${PY.done ? 'disabled' : ''} onclick="pickPy(${q},'${L}','${s.t}')">${L}</button>`; }).join('');
+      return `<div class="r ${PY.cur === q && !PY.done ? 'act' : ''}" onclick="curPy(${q})"><span class="n">${q}</span><span class="pill">${s.t}</span>${ctl}<span class="sp"></span><span class="sm ${t > tgt(s.t) * 1.5 ? 'bad' : t > tgt(s.t) ? 'warn' : 'mut'}">${fmt(t)}</span>${PY.done ? `<span class="sm ${sc > 0 ? 'ok' : sc < 0 ? 'bad' : 'mut'}" style="min-width:86px;text-align:right">${sc > 0 ? '+' : ''}${sc} · ${esc(k.text || '')}</span>` : ''}</div>`; }).join('')}</div>
+    ${PY.done ? `<div class="row"><button class="p" onclick="go('b/pyq${yr}')">Part B for ${yr}</button><button onclick="redoPy()">Clear and retake</button></div>` : ''}</div>`;
+  };
+  window.curPy = q => { if (PY.done || PY.cur === q) return; PY.cur = q; document.querySelectorAll('.sheet .r').forEach((r, i) => r.classList.toggle('act', i + 1 === q)); };
+  window.pickPy = (q, L, t) => { if (t === 'MCQ') PY.ans[q] = PY.ans[q] === L ? null : L; else { const s = new Set(PY.ans[q] || []); s.has(L) ? s.delete(L) : s.add(L); PY.ans[q] = [...s].sort(); } PY.cur = q; render(); };
+  window.leavePy = () => { if (!PY.done) Store.setLocal('prog-pyq' + yr, PY); go('day/' + (MAN.days.find(x => x.pyq === yr) || {}).date); };
+  window.subPy = async (auto) => { if (!auto && !confirm('Submit this answer sheet?')) return; PY.done = true; let tot = 0; for (let q = 1; q <= P.n; q++) tot += pyScore(P, q, PY.ans[q]); tot = Math.round(tot * 100) / 100; PY.total = tot;
+    Store.setLocal('prog-pyq' + yr, null); await Store.set('rp-' + yr, PY); INDEX['pyq' + yr] = Object.assign(INDEX['pyq' + yr] || {}, {a: tot}); await saveIndex(); clearTimers(); render(); };
+  window.redoPy = async () => { if (!confirm('Clear this attempt?')) return; PY = {yr, ans: {}, time: {}, cur: 1, left: P.minutes * 60, done: false}; await Store.set('rp-' + yr, {done: false}); pyqA(yr); };
+  render(); let last = Date.now();
+  if (!PY.done) TIMERS.push(setInterval(() => { const now = Date.now(), dt = (now - last) / 1000; last = now; if (document.hidden) return; PY.left -= dt; PY.time[PY.cur] = (PY.time[PY.cur] || 0) + dt; const c = $('#pclock'); if (c) c.textContent = fmt(PY.left); if (PY.left <= 0) subPy(true); }, 500));
+}
+
+/* ---------------- progress, pacing, about ---------------- */
+async function progress() {
+  await loadManifest(); await loadIndex(); const cat = {}; let rows = [];
+  for (const x of MAN.days) { const i = INDEX[x.date]; if (!i || i.a == null) continue; rows.push(x);
+    const r = await Store.get('ra-' + x.date); if (!r) continue; const day = await loadDay(x.date);
+    for (const q of day.partA) { const c = cat[q.cat] || (cat[q.cat] = {n: 0, ok: 0, t: 0, tt: 0}); c.n++; if (isRight(q, r.ans[q.id])) c.ok++; c.t += r.time[q.id] || 0; c.tt += q.t; } }
+  const pts = rows.map(x => INDEX[x.date].a); const W = 640, H = 160; const mx = 150;
+  const path = pts.map((v, i) => `${i ? 'L' : 'M'}${(i / Math.max(1, pts.length - 1)) * (W - 40) + 30},${H - 20 - v / mx * (H - 40)}`).join(' ');
+  app().innerHTML = `<div class="wrap"><button class="g" onclick="go('')">← Home</button><h1>Progress</h1>
+  <div class="card"><h2>Part A scores</h2>${pts.length ? `<svg viewBox="0 0 ${W} ${H}" width="100%"><line x1="30" x2="${W - 10}" y1="${H - 20 - 50 / mx * (H - 40)}" y2="${H - 20 - 50 / mx * (H - 40)}" stroke="#c62828" stroke-dasharray="4 4"/><text x="${W - 12}" y="${H - 24 - 50 / mx * (H - 40)}" font-size="11" text-anchor="end" fill="#c62828">≈ cut-off 50</text><path d="${path}" fill="none" stroke="#2450d6" stroke-width="2.5"/>${pts.map((v, i) => `<circle cx="${(i / Math.max(1, pts.length - 1)) * (W - 40) + 30}" cy="${H - 20 - v / mx * (H - 40)}" r="3.5" fill="#2450d6"/>`).join('')}</svg>` : '<div class="mut">Finish a Part A in exam mode to see your trend.</div>'}</div>
+  <div class="card"><h2>Weak areas first</h2><table><tr><th>Topic</th><th>Accuracy</th><th>Avg time vs target</th></tr>${Object.entries(cat).sort((a, b) => a[1].ok / a[1].n - b[1].ok / b[1].n).map(([c, v]) => `<tr><td>${esc(CATN[c] || c)}</td><td class="${v.ok / v.n < 0.5 ? 'bad' : v.ok / v.n < 0.75 ? 'warn' : 'ok'}">${Math.round(100 * v.ok / v.n)}% <span class="mut sm">(${v.n})</span></td><td class="${v.t > v.tt * 1.2 ? 'warn' : ''}">${fmt(v.t / v.n)} / ${fmt(v.tt / v.n)}</td></tr>`).join('') || '<tr><td colspan=3 class="mut">No data yet.</td></tr>'}</table></div>
+  <div class="card"><h2>History</h2><table><tr><th>Day</th><th>A /150</th><th>B /100</th><th>Final</th></tr>${rows.map(x => { const i = INDEX[x.date]; return `<tr><td><a href="#day/${x.date}">${nice(x.date)}</a></td><td>${i.a}</td><td>${i.b ?? '–'}</td><td>${i.b != null ? (0.25 * i.a + 0.75 * i.b).toFixed(1) : '–'}</td></tr>`; }).join('')}
+  ${Object.keys(MAN.pyq).map(y => INDEX['pyq' + y] ? `<tr><td>CEED ${y} (official)</td><td>${INDEX['pyq' + y].a ?? '–'}/${MAN.pyq[y].total}</td><td>${INDEX['pyq' + y].b ?? '–'}</td><td></td></tr>` : '').join('')}</table></div></div>`;
+}
+async function pacing() {
+  await loadManifest();
+  app().innerHTML = `<div class="wrap"><button class="g" onclick="go('')">← Home</button><h1>Pacing guide</h1><div class="mut">Part A gives 60 minutes for 44 questions. Each day's targets add up to about 45–50 minutes, which leaves 10–15 minutes to return to marked questions. Learn these as a feel, not a stopwatch.</div>
+  <div class="card"><table><tr><th>Question type</th><th>Section</th><th>Target</th><th>Move on at</th></tr>${MAN.pacing.map(p => `<tr><td>${esc(p[0])}</td><td>${esc(p[1])}</td><td>${fmt(p[2])}</td><td>${fmt(p[2] * 1.5)}</td></tr>`).join('')}</table></div>
+  <div class="card"><h2>Rules of thumb</h2><ul><li>First pass: answer everything you can within target. Mark anything that passes 1.5× the target and move on.</li><li>NAT has no negative marking: always enter your best estimate before time runs out.</li><li>MSQ: tick only the options you are sure of. Partial marks are safe; one wrong tick costs −1.</li><li>MCQ: −0.5 per wrong answer. Guess when you can rule out two options.</li><li>Part B: about 24 minutes per question. Get complete line work on paper for all five before adding detail.</li></ul></div></div>`;
+}
+async function about() {
+  await loadManifest();
+  app().innerHTML = `<div class="wrap"><button class="g" onclick="go('')">← Home</button><h1>About these papers</h1>
+  <div class="card"><h2>How the papers are made</h2><div>Each day's Part A follows a 2027 blueprint built from a question-by-question analysis of the 2020–2026 papers. It has roughly 18 visual-spatial questions, 8–9 on observation and design sensitivity, 5 on mechanisms, 4 analytical, 3 patterns, 3 on materials and 2 general-awareness. Spatial, mechanism, fold, count, data and logic questions are generated from 3D models or exact geometry, and every answer is computed and checked by code, not typed by hand. Some figures are drawn in a pencil-sketch style so you get used to hand-drawn figures. General-awareness, materials, ergonomics and media questions come from a fact-checked bank. Part B follows the five-question format used every year since 2020.</div></div>
+  <div class="card"><h2>Limits, honestly</h2><ul>${MAN.limits.map(l => `<li>${esc(l)}</li>`).join('')}</ul></div>
+  <div class="card"><h2>Sources</h2><div class="sm">Official schedule, format and past papers: <a href="https://www.ceed.iitb.ac.in/2027/" target="_blank" rel="noopener">ceed.iitb.ac.in/2027</a>. Icons in Part B: Lucide (ISC licence).</div></div></div>`;
+}
+
+route();
+Store.init().then(() => { if (Store.db) { const h = location.hash.slice(1).split('/')[0]; if (['', 'day', 'progress', 'res'].includes(h)) route(); } });
+</script>
+</body>
+</html>

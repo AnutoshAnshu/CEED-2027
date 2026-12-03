@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "CRAFT",
+ "q": "Match each craft with the state it is most associated with.<br><b>P</b> Phulkari<br><b>Q</b> Chanderi weaving<br><b>R</b> Sujani embroidery<br><b>S</b> Bidriware<br><b>i</b> Punjab<br><b>ii</b> Madhya Pradesh<br><b>iii</b> Bihar<br><b>iv</b> Karnataka",
+ "figs": [],
+ "ans": 0,
+ "exp": "Phulkari: Punjab; Chanderi weaving: Madhya Pradesh; Sujani embroidery: Bihar; Bidriware: Karnataka. Fix the pairs you are surest of first; that usually leaves only one option.",
+ "t": 50,
+ "opts_txt": [
+  "P\u2013i, Q\u2013ii, R\u2013iii, S\u2013iv",
+  "P\u2013i, Q\u2013iv, R\u2013iii, S\u2013ii",
+  "P\u2013ii, Q\u2013iii, R\u2013i, S\u2013iv",
+  "P\u2013iii, Q\u2013ii, R\u2013i, S\u2013iv"
+ ],
+ "id": "MATCH_craft"
+}

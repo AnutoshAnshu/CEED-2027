@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ENV",
+ "q": "Arrange these monuments from <b>north to south</b>.<br><b>P</b> Meenakshi Temple, Madurai<br><b>Q</b> Khajuraho temples<br><b>R</b> Gateway of India, Mumbai<br><b>S</b> Hampi",
+ "figs": [],
+ "ans": 0,
+ "exp": "By latitude (\u00b0N), north to south: Khajuraho temples (24.9), Gateway of India, Mumbai (18.9), Hampi (15.3), Meenakshi Temple, Madurai (9.9).",
+ "t": 45,
+ "opts_txt": [
+  "Q \u2192 R \u2192 S \u2192 P",
+  "Q \u2192 S \u2192 R \u2192 P",
+  "Q \u2192 R \u2192 P \u2192 S",
+  "R \u2192 Q \u2192 S \u2192 P"
+ ],
+ "id": "ORDER_monuments"
+}

@@ -1,0 +1,294 @@
+{
+  "year": 2024,
+  "exam_date": "2024-01-21",
+  "paper_pdf": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2024_Question_Paper.pdf",
+  "key_pdf": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2024_Answer_Key.pdf",
+  "sections": [
+    {
+      "type": "NAT",
+      "from": 1,
+      "to": 8,
+      "marks": 4,
+      "neg": 0
+    },
+    {
+      "type": "MSQ",
+      "from": 9,
+      "to": 18,
+      "marks": 4,
+      "neg": 1,
+      "partial": true,
+      "partial_rule": "+4 if exactly the correct set chosen; if a non-empty subset of the correct options is chosen with NO incorrect option, award 1 mark per chosen option (+3 = 3 of 4 correct chosen, +2 = 2 chosen when >=3 correct, +1 = 1 chosen when >=2 correct); 0 if unanswered; -1 in all other cases"
+    },
+    {
+      "type": "MCQ",
+      "from": 19,
+      "to": 44,
+      "marks": 3,
+      "neg": 0.5
+    }
+  ],
+  "answers": {
+    "1": {
+      "type": "NAT",
+      "value": 25,
+      "min": 25,
+      "max": 25
+    },
+    "2": {
+      "type": "NAT",
+      "value": [
+        7,
+        9
+      ],
+      "accepted": [
+        7,
+        9
+      ],
+      "min": null,
+      "max": null,
+      "note": "Key printed '7 OR 9': each listed value is accepted exactly; values in between are NOT accepted"
+    },
+    "3": {
+      "type": "NAT",
+      "value": 10,
+      "min": 10,
+      "max": 10
+    },
+    "4": {
+      "type": "NAT",
+      "value": 3,
+      "min": 3,
+      "max": 3
+    },
+    "5": {
+      "type": "NAT",
+      "value": 16,
+      "min": 16,
+      "max": 16
+    },
+    "6": {
+      "type": "NAT",
+      "value": 162,
+      "min": 162,
+      "max": 162
+    },
+    "7": {
+      "type": "NAT",
+      "value": 4,
+      "min": 4,
+      "max": 4
+    },
+    "8": {
+      "type": "NAT",
+      "value": [
+        1,
+        2
+      ],
+      "accepted": [
+        1,
+        2
+      ],
+      "min": null,
+      "max": null,
+      "note": "Key printed '1 OR 2': each listed value is accepted exactly; values in between are NOT accepted"
+    },
+    "9": {
+      "type": "MSQ",
+      "value": [
+        "C",
+        "D"
+      ]
+    },
+    "10": {
+      "type": "MSQ",
+      "value": [
+        "A",
+        "C"
+      ]
+    },
+    "11": {
+      "type": "MSQ",
+      "value": [
+        "C",
+        "D"
+      ]
+    },
+    "12": {
+      "type": "MSQ",
+      "value": [
+        "B"
+      ],
+      "accepted": [
+        [
+          "B"
+        ],
+        [
+          "B",
+          "C"
+        ]
+      ],
+      "note": "Key printed 'B OR B, C': any one of the listed option sets is accepted as fully correct"
+    },
+    "13": {
+      "type": "MSQ",
+      "value": [
+        "A",
+        "C"
+      ]
+    },
+    "14": {
+      "type": "MSQ",
+      "value": null,
+      "dropped": true,
+      "award_all": 4,
+      "note": "Printed 'DROPPED (+4 marks awarded to all)'"
+    },
+    "15": {
+      "type": "MSQ",
+      "value": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    "16": {
+      "type": "MSQ",
+      "value": [
+        "B",
+        "C"
+      ]
+    },
+    "17": {
+      "type": "MSQ",
+      "value": [
+        "A",
+        "B"
+      ]
+    },
+    "18": {
+      "type": "MSQ",
+      "value": [
+        "C",
+        "D"
+      ]
+    },
+    "19": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "20": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "21": {
+      "type": "MCQ",
+      "value": "D"
+    },
+    "22": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "23": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "24": {
+      "type": "MCQ",
+      "value": "D"
+    },
+    "25": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "26": {
+      "type": "MCQ",
+      "value": "A"
+    },
+    "27": {
+      "type": "MCQ",
+      "value": "A"
+    },
+    "28": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "29": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "30": {
+      "type": "MCQ",
+      "value": "A"
+    },
+    "31": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "32": {
+      "type": "MCQ",
+      "value": "D"
+    },
+    "33": {
+      "type": "MCQ",
+      "value": "A"
+    },
+    "34": {
+      "type": "MCQ",
+      "value": "A"
+    },
+    "35": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "36": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "37": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "38": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "39": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "40": {
+      "type": "MCQ",
+      "value": "D"
+    },
+    "41": {
+      "type": "MCQ",
+      "value": "D"
+    },
+    "42": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "43": {
+      "type": "MCQ",
+      "value": "A"
+    },
+    "44": {
+      "type": "MCQ",
+      "value": "D"
+    }
+  },
+  "dropped": [
+    14
+  ],
+  "uncertain": [
+    "exam_date: from news reports (Scroll.in quoting the official notice; Careers360), not from a ceed.iitb.ac.in page; the 2024 site is now only a redirect",
+    "2: printed '7 OR 9'; only 7 and 9 are accepted, not a range",
+    "8: printed '1 OR 2'; only 1 and 2 are accepted, not a range",
+    "12: printed 'B OR B, C'; under 2024 partial marking it is not stated how a lone 'C' or other partial picks are scored; suggested rule: take the best score over the two accepted sets",
+    "key_pdf: titled only 'CEED 2024 ANSWER KEY' (not labelled final); its DROPPED and OR notes suggest it is the final post-challenge key, but the draft key URL (/2024/downloads/CEED2024_draftAnswerkey.pdf) no longer loads, so the two could not be compared"
+  ],
+  "part_a_total": 150,
+  "part_a_duration_min": 60,
+  "neg_convention": "neg = marks deducted for a wrong answer, as a positive number (neg 0.5 means -0.5)."
+}

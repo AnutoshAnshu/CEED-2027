@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "CRAFT",
+ "q": "Match each craft with the state it is most associated with.<br><b>P</b> Aranmula mirror<br><b>Q</b> Warli painting<br><b>R</b> Madhubani painting<br><b>S</b> Channapatna toys<br><b>i</b> Karnataka<br><b>ii</b> Maharashtra<br><b>iii</b> Bihar<br><b>iv</b> Kerala",
+ "figs": [],
+ "ans": 1,
+ "exp": "Aranmula mirror: Kerala; Warli painting: Maharashtra; Madhubani painting: Bihar; Channapatna toys: Karnataka. Fix the pairs you are surest of first; that usually leaves only one option.",
+ "t": 50,
+ "opts_txt": [
+  "P\u2013iv, Q\u2013i, R\u2013iii, S\u2013ii",
+  "P\u2013iv, Q\u2013ii, R\u2013iii, S\u2013i",
+  "P\u2013iii, Q\u2013i, R\u2013iv, S\u2013ii",
+  "P\u2013ii, Q\u2013iii, R\u2013iv, S\u2013i"
+ ],
+ "id": "MATCH_craft"
+}

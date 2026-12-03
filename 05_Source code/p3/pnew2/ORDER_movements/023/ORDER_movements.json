@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ART",
+ "q": "Arrange these art and design movements in the order in which they <b>began</b>, earliest first.<br><b>P</b> Abstract Expressionism<br><b>Q</b> Arts and Crafts movement<br><b>R</b> Minimalism<br><b>S</b> Rococo",
+ "figs": [],
+ "ans": 0,
+ "exp": "Approximate start dates: Rococo (1730), Arts and Crafts movement (1860), Abstract Expressionism (1945), Minimalism (1962).",
+ "t": 45,
+ "opts_txt": [
+  "S \u2192 Q \u2192 P \u2192 R",
+  "S \u2192 P \u2192 Q \u2192 R",
+  "S \u2192 Q \u2192 R \u2192 P",
+  "Q \u2192 S \u2192 P \u2192 R"
+ ],
+ "id": "ORDER_movements"
+}

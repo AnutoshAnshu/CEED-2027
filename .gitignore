@@ -1,0 +1,14 @@
+# Zips that duplicate folders already in this repo (rebuild them from the folders when needed)
+02_Netlify zip/*.zip
+03_Research/research.zip
+05_Source code/source.zip
+
+# Tool caches and machine-specific settings
+.netlify/
+__pycache__/
+*.pyc
+.claude/settings.local.json
+.env
+.env.*
+Thumbs.db
+desktop.ini

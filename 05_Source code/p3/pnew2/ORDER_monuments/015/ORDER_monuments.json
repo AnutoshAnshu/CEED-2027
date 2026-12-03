@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ENV",
+ "q": "Arrange these monuments from <b>north to south</b>.<br><b>P</b> Hampi<br><b>Q</b> Rani ki Vav, Patan<br><b>R</b> Taj Mahal, Agra<br><b>S</b> Ajanta Caves",
+ "figs": [],
+ "ans": 3,
+ "exp": "By latitude (\u00b0N), north to south: Taj Mahal, Agra (27.2), Rani ki Vav, Patan (23.9), Ajanta Caves (20.6), Hampi (15.3).",
+ "t": 45,
+ "opts_txt": [
+  "R \u2192 S \u2192 Q \u2192 P",
+  "Q \u2192 R \u2192 S \u2192 P",
+  "R \u2192 Q \u2192 P \u2192 S",
+  "R \u2192 Q \u2192 S \u2192 P"
+ ],
+ "id": "ORDER_monuments"
+}

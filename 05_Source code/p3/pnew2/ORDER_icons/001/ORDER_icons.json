@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "DES",
+ "q": "Arrange these products in the order in which they were <b>first introduced</b>, earliest first.<br><b>P</b> Ambassador car (India)<br><b>Q</b> Panton Chair<br><b>R</b> Juicy Salif lemon squeezer (Starck)<br><b>S</b> Tata Nano",
+ "figs": [],
+ "ans": 3,
+ "exp": "Years of introduction: Ambassador car (India) (1958), Panton Chair (1967), Juicy Salif lemon squeezer (Starck) (1990), Tata Nano (2008).",
+ "t": 45,
+ "opts_txt": [
+  "R \u2192 Q \u2192 P \u2192 S",
+  "P \u2192 R \u2192 Q \u2192 S",
+  "Q \u2192 P \u2192 R \u2192 S",
+  "P \u2192 Q \u2192 R \u2192 S"
+ ],
+ "id": "ORDER_icons"
+}

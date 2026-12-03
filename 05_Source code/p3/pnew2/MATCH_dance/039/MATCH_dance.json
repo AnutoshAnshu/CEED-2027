@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ART",
+ "q": "Match each dance form with the state it is most associated with.<br><b>P</b> Odissi<br><b>Q</b> Ghoomar<br><b>R</b> Bhangra<br><b>S</b> Yakshagana<br><b>i</b> Punjab<br><b>ii</b> Odisha<br><b>iii</b> Karnataka<br><b>iv</b> Rajasthan",
+ "figs": [],
+ "ans": 0,
+ "exp": "Odissi: Odisha; Ghoomar: Rajasthan; Bhangra: Punjab; Yakshagana: Karnataka. Fix the pairs you are surest of first; that usually leaves only one option.",
+ "t": 50,
+ "opts_txt": [
+  "P\u2013ii, Q\u2013iv, R\u2013i, S\u2013iii",
+  "P\u2013ii, Q\u2013i, R\u2013iii, S\u2013iv",
+  "P\u2013i, Q\u2013iv, R\u2013ii, S\u2013iii",
+  "P\u2013ii, Q\u2013iii, R\u2013iv, S\u2013i"
+ ],
+ "id": "MATCH_dance"
+}

@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ART",
+ "q": "Match each dance form with the state it is most associated with.<br><b>P</b> Yakshagana<br><b>Q</b> Garba<br><b>R</b> Ghoomar<br><b>S</b> Kuchipudi<br><b>i</b> Andhra Pradesh<br><b>ii</b> Karnataka<br><b>iii</b> Rajasthan<br><b>iv</b> Gujarat",
+ "figs": [],
+ "ans": 2,
+ "exp": "Yakshagana: Karnataka; Garba: Gujarat; Ghoomar: Rajasthan; Kuchipudi: Andhra Pradesh. Fix the pairs you are surest of first; that usually leaves only one option.",
+ "t": 50,
+ "opts_txt": [
+  "P\u2013ii, Q\u2013i, R\u2013iii, S\u2013iv",
+  "P\u2013iv, Q\u2013ii, R\u2013iii, S\u2013i",
+  "P\u2013ii, Q\u2013iv, R\u2013iii, S\u2013i",
+  "P\u2013iv, Q\u2013i, R\u2013iii, S\u2013ii"
+ ],
+ "id": "MATCH_dance"
+}

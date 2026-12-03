@@ -1,0 +1,782 @@
+[
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "The poster's <b>austere</b> layout, with two colours, one typeface and generous white space, made its message impossible to miss. Here, 'austere' means —",
+  "opts": [
+   "richly ornamented",
+   "plain and without decoration",
+   "carelessly arranged",
+   "brightly coloured"
+  ],
+  "ans": 1,
+  "exp": "Austere can mean markedly simple or unadorned, as in 'an austere office'. In design writing it usually praises restraint.",
+  "t": 25,
+  "src": "https://www.merriam-webster.com/dictionary/austere"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MSQ",
+  "q": "The festival pavilion was <b>ephemeral</b>: built of bamboo and cloth, it stood for only three weeks. Which words are closest in meaning to 'ephemeral'?",
+  "opts": [
+   "permanent",
+   "monumental",
+   "fleeting",
+   "short-lived"
+  ],
+  "ans": [
+   2,
+   3
+  ],
+  "exp": "Ephemeral means lasting a very short time; fleeting means passing swiftly. Permanent and monumental suggest the opposite.",
+  "t": 30,
+  "src": "https://www.merriam-webster.com/dictionary/ephemeral"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "Her studio was furnished in an <b>eclectic</b> way: a Bauhaus steel chair, a carved Chettinad bench and a bright plastic lamp. 'Eclectic' here means —",
+  "opts": [
+   "strictly matched to one period",
+   "mass-produced and cheap",
+   "inherited from one family",
+   "drawn from varied sources and styles"
+  ],
+  "ans": 3,
+  "exp": "Eclectic describes something made up of varied sources or influences, as in 'an eclectic menu'.",
+  "t": 30,
+  "src": "https://www.merriam-webster.com/dictionary/eclectic"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MSQ",
+  "q": "QR codes have become so <b>ubiquitous</b> that menus, posters and parking meters all carry them. Which words are closest in meaning to 'ubiquitous'?",
+  "opts": [
+   "obsolete",
+   "widespread",
+   "omnipresent",
+   "scarce"
+  ],
+  "ans": [
+   1,
+   2
+  ],
+  "exp": "Ubiquitous means existing or present everywhere, constantly encountered or widespread.",
+  "t": 30,
+  "src": "https://www.merriam-webster.com/dictionary/ubiquitous"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "The resort borrowed the <b>vernacular</b> architecture of the region: local laterite, sloping tiled roofs and deep verandahs. 'Vernacular' here refers to —",
+  "opts": [
+   "the common, everyday building style of a particular place",
+   "a style imported from abroad for prestige",
+   "the formal style of royal palaces",
+   "temporary, prefabricated construction"
+  ],
+  "ans": 0,
+  "exp": "Vernacular means characteristic of a particular period, place or group; 'vernacular architecture' is the ordinary building style of a place, as opposed to formal, high-style design.",
+  "t": 30,
+  "src": "https://www.merriam-webster.com/dictionary/vernacular"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "The jury dismissed the logo as <b>derivative</b>, saying it leaned too heavily on a rival brand's mark. 'Derivative' here means —",
+  "opts": [
+   "mathematically precise",
+   "boldly experimental",
+   "lacking originality; imitative",
+   "expensive to reproduce"
+  ],
+  "ans": 2,
+  "exp": "One sense of derivative is 'lacking originality', as in 'his style seems too derivative of Hemingway'. The mathematical sense does not fit this context.",
+  "t": 30,
+  "src": "https://www.merriam-webster.com/dictionary/derivative"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MSQ",
+  "q": "The museum labels were <b>laconic</b>: title, date and medium, nothing more. Which words are closest in meaning to 'laconic'?",
+  "opts": [
+   "ornate",
+   "terse",
+   "verbose",
+   "concise"
+  ],
+  "ans": [
+   1,
+   3
+  ],
+  "exp": "Laconic means using very few words. Terse means expressing something in few words with nothing unnecessary; verbose is the opposite.",
+  "t": 35,
+  "src": "https://www.merriam-webster.com/dictionary/laconic"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "Old Delhi's walls are a <b>palimpsest</b>: Mughal brickwork, colonial plaster and fresh posters all show through one another. 'Palimpsest' here means —",
+  "opts": [
+   "a building that has been completely restored",
+   "a carefully planned grid of streets",
+   "something whose older layers remain visible beneath newer ones",
+   "a single, unified architectural style"
+  ],
+  "ans": 2,
+  "exp": "Literally, a palimpsest is a reused writing surface on which traces of the earlier text remain; figuratively, it is anything with diverse layers showing beneath its surface.",
+  "t": 40,
+  "src": "https://www.merriam-webster.com/dictionary/palimpsest"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "The exhibition captured the <b>zeitgeist</b> of the 1960s: space-age plastics, pop colour and youthful optimism. 'Zeitgeist' means —",
+  "opts": [
+   "the general intellectual and cultural climate of an era",
+   "a ghost said to haunt old buildings",
+   "a German method of keeping time",
+   "the personal style of a single designer"
+  ],
+  "ans": 0,
+  "exp": "Zeitgeist comes from German Zeit (time) and Geist (spirit) and means the general intellectual, moral and cultural climate of an era.",
+  "t": 30,
+  "src": "https://www.merriam-webster.com/dictionary/zeitgeist"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "India's <b>nascent</b> toy-design industry is still finding its own visual language. 'Nascent' means —",
+  "opts": [
+   "declining after a long boom",
+   "fully mature and established",
+   "secretive and unregulated",
+   "just beginning to exist or develop"
+  ],
+  "ans": 3,
+  "exp": "Nascent means coming or having recently come into existence, as in 'a nascent middle class'.",
+  "t": 30,
+  "src": "https://www.merriam-webster.com/dictionary/nascent"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "The cabinet-maker planed the board along the <b>grain</b> so that the surface would not tear. Here, 'grain' means —",
+  "opts": [
+   "a small seed of a cereal crop",
+   "the arrangement of fibres in the wood",
+   "a tiny amount of something",
+   "a unit used to weigh gold"
+  ],
+  "ans": 1,
+  "exp": "Grain has many senses; in woodwork it is the stratification of the wood fibres, which decides how the wood cuts and finishes.",
+  "t": 25,
+  "src": "https://www.merriam-webster.com/dictionary/grain"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MSQ",
+  "q": "Which words are closest in meaning to <b>ornate</b>?",
+  "opts": [
+   "elaborate",
+   "minimal",
+   "austere",
+   "adorned"
+  ],
+  "ans": [
+   0,
+   3
+  ],
+  "exp": "Ornate means elaborately or heavily decorated; adorned and decorated are listed synonyms. Austere and minimal are near-opposites.",
+  "t": 25,
+  "src": "https://www.merriam-webster.com/dictionary/ornate"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "<b>Potter : Kiln :: Baker : ?</b>",
+  "opts": [
+   "Oven",
+   "Flour",
+   "Bread",
+   "Apron"
+  ],
+  "ans": 0,
+  "exp": "A kiln is the oven or furnace in which a potter fires work; the baker's equivalent heated chamber is the oven.",
+  "t": 25,
+  "src": "https://www.merriam-webster.com/dictionary/kiln"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MSQ",
+  "q": "Which pairs show the same relationship as <b>Weaver : Loom</b>?",
+  "opts": [
+   "Author : Novel",
+   "Potter : Wheel",
+   "Painting : Canvas",
+   "Sculptor : Chisel"
+  ],
+  "ans": [
+   1,
+   3
+  ],
+  "exp": "A loom is the weaver's tool, as the chisel and the wheel are the tools of the sculptor and the potter. Painting : Canvas pairs a product with its material, and Author : Novel pairs a maker with what they make.",
+  "t": 35,
+  "src": "original"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "<b>Kerning : Letters :: Leading : ?</b>",
+  "opts": [
+   "Words",
+   "Page margins",
+   "Lines of type",
+   "Paragraph indents"
+  ],
+  "ans": 2,
+  "exp": "Kerning adjusts the space between two specific characters; leading is the space between adjacent lines of type, named after the strips of lead once placed between them.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/Leading"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "<b>Warp : Lengthwise :: Weft : ?</b>",
+  "opts": [
+   "Lengthwise",
+   "Crosswise",
+   "Diagonal",
+   "Circular"
+  ],
+  "ans": 1,
+  "exp": "Warp yarns run lengthwise and are held in tension on the loom; the weft is drawn crosswise through them, over and under.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Warp_and_weft"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "<b>Indigo : Blue :: Madder : ?</b>",
+  "opts": [
+   "Yellow",
+   "Green",
+   "Black",
+   "Red"
+  ],
+  "ans": 3,
+  "exp": "Each pair links a natural dye to its colour. Madder roots give red dyes such as Turkey red; their colouring compound is alizarin.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Rubia_tinctorum"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "<b>Opaque : Transparent :: Matte : ?</b>",
+  "opts": [
+   "Dull",
+   "Textured",
+   "Flat",
+   "Glossy"
+  ],
+  "ans": 3,
+  "exp": "Both pairs are opposites: an opaque material blocks light while a transparent one lets it through, and a matte surface is non-reflective while a glossy one is shiny.",
+  "t": 25,
+  "src": "original"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "<b>Warm : Scorching :: Cool : ?</b>",
+  "opts": [
+   "Tepid",
+   "Freezing",
+   "Mild",
+   "Breezy"
+  ],
+  "ans": 1,
+  "exp": "In each pair the second word is an extreme degree of the first: scorching is extremely warm, freezing is extremely cool.",
+  "t": 30,
+  "src": "original"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "<b>Architect : Blueprint :: Composer : ?</b>",
+  "opts": [
+   "Orchestra",
+   "Melody",
+   "Score",
+   "Concert hall"
+  ],
+  "ans": 2,
+  "exp": "A blueprint is the written plan from which a building is made; a score is the written plan from which music is performed. A melody is part of the music itself, not its plan.",
+  "t": 35,
+  "src": "original"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "Find the odd one out: <b>Johnston, Gill Sans, Univers, Garamond</b>",
+  "opts": [
+   "Garamond",
+   "Johnston",
+   "Gill Sans",
+   "Univers"
+  ],
+  "ans": 0,
+  "exp": "Garamond is a family of old-style serif typefaces. Johnston, Gill Sans and Univers are all sans-serif.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/Garamond"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "Find the odd one out: <b>Kalighat, Phad, Cheriyal, Paithani</b>",
+  "opts": [
+   "Kalighat",
+   "Paithani",
+   "Phad",
+   "Cheriyal"
+  ],
+  "ans": 1,
+  "exp": "Paithani is a woven silk-and-zari sari from Maharashtra; Kalighat, Phad and Cheriyal are painting traditions.",
+  "t": 25,
+  "src": "https://en.wikipedia.org/wiki/Paithani"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "Find the odd one out: <b>Tabla, Mridangam, Dholak, Bansuri</b>",
+  "opts": [
+   "Tabla",
+   "Mridangam",
+   "Dholak",
+   "Bansuri"
+  ],
+  "ans": 3,
+  "exp": "The bansuri is a flute, an aerophone; the tabla, mridangam and dholak are drums, which the Hornbostel–Sachs system calls membranophones.",
+  "t": 25,
+  "src": "https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "Find the odd one out: <b>Cubism, Fauvism, Futurism, Renaissance</b>",
+  "opts": [
+   "Renaissance",
+   "Cubism",
+   "Fauvism",
+   "Futurism"
+  ],
+  "ans": 0,
+  "exp": "Fauvism (1905), Futurism (1909) and Cubism are early 20th-century modern movements; the Renaissance flourished centuries earlier.",
+  "t": 25,
+  "src": "https://en.wikipedia.org/wiki/Futurism"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "Find the odd one out: <b>Kiln, Potter's wheel, Glaze, Shuttle</b>",
+  "opts": [
+   "Kiln",
+   "Potter's wheel",
+   "Shuttle",
+   "Glaze"
+  ],
+  "ans": 2,
+  "exp": "A shuttle carries the weft across a loom in weaving; the kiln, potter's wheel and glaze all belong to pottery.",
+  "t": 25,
+  "src": "https://www.merriam-webster.com/dictionary/kiln"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "Find the odd one out: <b>Weimar, Dessau, Berlin, Ulm</b>",
+  "opts": [
+   "Weimar",
+   "Dessau",
+   "Ulm",
+   "Berlin"
+  ],
+  "ans": 2,
+  "exp": "The Bauhaus was in Weimar (from 1919), Dessau (from 1925) and Berlin (1932–33). Ulm was home to a different school, the Ulm School of Design (1953–68).",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Bauhaus"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "Find the odd one out: <b>Limpid, Pellucid, Lucid, Turbid</b>",
+  "opts": [
+   "Turbid",
+   "Limpid",
+   "Pellucid",
+   "Lucid"
+  ],
+  "ans": 0,
+  "exp": "Limpid and pellucid mean clear or transparent, and lucid means clear or easy to understand; turbid means cloudy or muddy.",
+  "t": 35,
+  "src": "https://www.merriam-webster.com/dictionary/turbid"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "After user testing showed that nobody could find the checkout button, the team went <b>back to the drawing board</b>. This means the team —",
+  "opts": [
+   "made a quick cosmetic fix",
+   "abandoned the project for good",
+   "asked users to draw their own designs",
+   "started the design over"
+  ],
+  "ans": 3,
+  "exp": "To go back to the drawing board means to start over.",
+  "t": 25,
+  "src": "https://www.merriam-webster.com/dictionary/back%20to%20the%20drawing%20board"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "'We don't need to <b>reinvent the wheel</b>; the existing grid system works.' The speaker means —",
+  "opts": [
+   "the old system should be replaced from scratch",
+   "there is no point redoing something that already works well",
+   "every product needs a radical new idea",
+   "wheels are the best example of good design"
+  ],
+  "ans": 1,
+  "exp": "To reinvent the wheel is to waste time doing something that has already been done successfully by someone else.",
+  "t": 25,
+  "src": "https://www.merriam-webster.com/dictionary/reinvent%20the%20wheel"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "The concept car was meant to <b>push the envelope</b> of what an electric vehicle could look like. The idiom means —",
+  "opts": [
+   "to go beyond the usual limits",
+   "to reduce costs to a minimum",
+   "to follow established conventions closely",
+   "to deliver the design on time"
+  ],
+  "ans": 0,
+  "exp": "To push the envelope is to go beyond the usual or normal limits by doing something new or risky.",
+  "t": 30,
+  "src": "https://www.merriam-webster.com/dictionary/push%20the%20envelope"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "'Fixing the low-contrast buttons is <b>low-hanging fruit</b>; let's do that before the full redesign.' Here the idiom refers to —",
+  "opts": [
+   "a minor problem that can safely be ignored",
+   "a risky task with a big payoff",
+   "an easy task that gives a quick result",
+   "a feature aimed at young users"
+  ],
+  "ans": 2,
+  "exp": "Low-hanging fruit are the easiest tasks or opportunities, the ones that can be handled first and fastest.",
+  "t": 30,
+  "src": "https://www.merriam-webster.com/dictionary/low-hanging%20fruit"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "For a heritage brand, a bold new logo is a <b>double-edged sword</b>. The writer means the logo —",
+  "opts": [
+   "will certainly fail",
+   "could bring both benefits and harm",
+   "looks too sharp and aggressive",
+   "will need two separate versions"
+  ],
+  "ans": 1,
+  "exp": "A double-edged sword is something that has or can have both favourable and unfavourable consequences.",
+  "t": 25,
+  "src": "https://www.merriam-webster.com/dictionary/double-edged%20sword"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "Critics called the giant convention centre a <b>white elephant</b>. They meant that it —",
+  "opts": [
+   "is a much-loved city landmark",
+   "is painted entirely white",
+   "was built in record time",
+   "costs a great deal to maintain but gives little return"
+  ],
+  "ans": 3,
+  "exp": "Figuratively, a white elephant is a property that needs heavy upkeep and spending but returns little profit.",
+  "t": 30,
+  "src": "https://www.merriam-webster.com/dictionary/white%20elephant"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MSQ",
+  "q": "Which of these sentences contain a <b>simile</b>?",
+  "opts": [
+   "The courtyard was as quiet as a library at midnight.",
+   "The atrium is the lungs of the building.",
+   "The old city is a palimpsest of empires.",
+   "The skyline looked like a broken comb against the dusk."
+  ],
+  "ans": [
+   0,
+   3
+  ],
+  "exp": "A simile compares two unlike things using 'like' or 'as'. The other two sentences are metaphors, which make the comparison without those words.",
+  "t": 35,
+  "src": "https://www.merriam-webster.com/dictionary/simile"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "The new studio head was expected to <b>hit the ground running</b>. This means she was expected to —",
+  "opts": [
+   "spend her first months only on research",
+   "visit every project site in person",
+   "cut the team's budget",
+   "start work quickly and effectively from day one"
+  ],
+  "ans": 3,
+  "exp": "To hit the ground running is to begin or proceed quickly, energetically and effectively.",
+  "t": 25,
+  "src": "https://www.merriam-webster.com/dictionary/hit%20the%20ground%20running"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "Early workshops encouraged <b>blue-sky thinking</b>; costs and feasibility would be checked later. In this context, 'blue-sky thinking' means —",
+  "opts": [
+   "gloomy, pessimistic forecasting",
+   "imaginative ideas not yet limited by practical constraints",
+   "thinking based strictly on data",
+   "designing only for outdoor use"
+  ],
+  "ans": 1,
+  "exp": "Merriam-Webster defines blue-sky as characterised by unconstrained optimism or imagination, giving the example 'blue-sky thinking early in a project'.",
+  "t": 35,
+  "src": "https://www.merriam-webster.com/dictionary/blue-sky"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "Choose the word that best completes the sentence: A good wayfinding system should be ______, so that a first-time visitor can find the exit without asking for help.",
+  "opts": [
+   "ornamental",
+   "cryptic",
+   "intuitive",
+   "exhaustive"
+  ],
+  "ans": 2,
+  "exp": "Intuitive here means readily learned or understood, as in 'software with an intuitive interface'.",
+  "t": 25,
+  "src": "https://www.merriam-webster.com/dictionary/intuitive"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "Choose the word that best completes the sentence: Because bamboo grows back quickly after harvest, it is often promoted as a ______ material.",
+  "opts": [
+   "renewable",
+   "synthetic",
+   "finite",
+   "petroleum-based"
+  ],
+  "ans": 0,
+  "exp": "A renewable resource can be restored by natural processes or good management; the other options describe materials that cannot regrow.",
+  "t": 25,
+  "src": "https://www.merriam-webster.com/dictionary/renewable"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "Choose the word that best completes the sentence: Craft-revival projects aim to make traditional skills economically ______, so that young artisans can earn a living from them.",
+  "opts": [
+   "obsolete",
+   "viable",
+   "redundant",
+   "invisible"
+  ],
+  "ans": 1,
+  "exp": "Viable means capable of working adequately, or financially sustainable, as in 'a viable enterprise'.",
+  "t": 25,
+  "src": "https://www.merriam-webster.com/dictionary/viable"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MSQ",
+  "q": "Critics called the mall's new façade merely ______: a decorative skin with no relation to the spaces behind it. Which words fit the blank?",
+  "opts": [
+   "superficial",
+   "cosmetic",
+   "structural",
+   "load-bearing"
+  ],
+  "ans": [
+   0,
+   1
+  ],
+  "exp": "Cosmetic can mean done for the sake of appearance, changing looks without altering substance; superficial can mean presenting only an appearance without substance. Structural and load-bearing describe what holds a building up.",
+  "t": 35,
+  "src": "https://www.merriam-webster.com/dictionary/cosmetic"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "Choose the pair that best completes the sentence: Rather than ______ the old textile mill, the architects chose to ______ it into a design school.",
+  "opts": [
+   "convert … demolish",
+   "preserve … demolish",
+   "restore … abandon",
+   "demolish … convert"
+  ],
+  "ans": 3,
+  "exp": "The sentence contrasts two fates for the building. Converting an existing building to a new use is called adaptive reuse, which is often cheaper than demolition and new construction.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Adaptive_reuse"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "Choose the word that best completes the sentence: Body text in a long report must above all be ______; showy display faces belong in headings, if anywhere.",
+  "opts": [
+   "legible",
+   "ostentatious",
+   "illegible",
+   "decorative"
+  ],
+  "ans": 0,
+  "exp": "Legible means capable of being read easily. Ostentatious means drawing attention through showy display, which is what the sentence warns against.",
+  "t": 30,
+  "src": "https://www.merriam-webster.com/dictionary/legible"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MSQ",
+  "q": "The new bus stop works equally well for commuters, street vendors and wheelchair users. Which words could describe its design?",
+  "opts": [
+   "accessible",
+   "elitist",
+   "exclusive",
+   "inclusive"
+  ],
+  "ans": [
+   0,
+   3
+  ],
+  "exp": "Inclusive means accommodating people who have historically been excluded, for example because of disability; accessible means easily used by people with disabilities.",
+  "t": 30,
+  "src": "https://www.merriam-webster.com/dictionary/accessible"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "Read the passage and answer the question. 'Walk across almost any campus lawn and you will find a strip of bare earth cutting the corner between two buildings. Planners call these unofficial tracks desire paths: they are made by nothing more than repeated footsteps taking the shortest route. Some designers treat them as damage and put up fences. Others read them as free user research, leaving new ground unpaved until paths appear and then paving the routes people actually chose. In Finland, planners are known to visit parks right after the first snowfall, when footprints show those routes most clearly.' <b>The second group of designers sees desire paths as —</b>",
+  "opts": [
+   "damage that fences should prevent",
+   "a sign of poor maintenance",
+   "evidence of how people actually want to move",
+   "a result of overcrowded campuses"
+  ],
+  "ans": 2,
+  "exp": "The passage says these designers 'read them as free user research' and pave the routes people chose. Treating the paths as damage is the first group's view.",
+  "t": 75,
+  "src": "https://en.wikipedia.org/wiki/Desire_path"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MSQ",
+  "q": "Read the passage and answer the question. 'When a ceramic bowl breaks, the usual instinct is to hide the damage or throw the pieces away. Kintsugi, a Japanese way of mending pottery, does the opposite. The broken edges are joined with lacquer that is dusted or mixed with powdered gold, so the cracks become bright seams that draw the eye. The mended bowl does not pretend to be new; its history is written on its surface. For designers worried about waste, the idea is quietly radical: repair can add value rather than merely restore it.' <b>Which of the following can be inferred from the passage?</b>",
+  "opts": [
+   "The author sees repair as a possible way of adding value",
+   "In kintsugi, the repair is meant to be seen",
+   "Kintsugi uses clear glue so that the cracks disappear",
+   "The author thinks broken objects should usually be discarded"
+  ],
+  "ans": [
+   0,
+   1
+  ],
+  "exp": "The gold seams 'draw the eye', so the repair is visible, and the author calls repair a way to 'add value'. Kintsugi treats breakage and repair as part of an object's history rather than something to disguise.",
+  "t": 80,
+  "src": "https://en.wikipedia.org/wiki/Kintsugi"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "Read the passage and answer the question. 'A flat metal plate on a door tells your hand to push; a vertical handle invites you to pull. The psychologist James J. Gibson coined the word affordance in 1966 for the possibilities for action that an environment offers. Don Norman later carried the idea into design, and in a 2013 revision of The Design of Everyday Things he added a second term, signifier, for the perceivable cue that shows where an action should take place. A door with a pull handle on the side that must be pushed sends a signal that contradicts what the door requires.' <b>As used in the passage, a 'signifier' is —</b>",
+  "opts": [
+   "the full range of actions an object makes possible",
+   "the material from which a handle is made",
+   "a perceivable cue that shows where and how to act",
+   "the user's memory of how a similar door worked"
+  ],
+  "ans": 2,
+  "exp": "The passage defines a signifier as the perceivable cue showing where an action should take place. The full range of possible actions is what Gibson called an affordance, the trap option.",
+  "t": 85,
+  "src": "https://en.wikipedia.org/wiki/Affordance"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "Read the passage and answer the question. 'Earlier maps of the London Underground followed the real geography of the city, so central stations crowded together while outer lines trailed across empty space. Harry Beck, an engineering draughtsman, reasoned that a passenger below ground cares about the order of stations and where to change trains, not about true distances. His 1931 design used only straight lines, 45-degree angles and evenly spaced stations, an idea that came to him while drawing an electrical circuit diagram.' <b>Which assumption underlies Beck's design?</b>",
+  "opts": [
+   "Passengers need the sequence of stations and interchanges more than accurate distances",
+   "Passengers prefer maps that show every street above ground",
+   "Only engineers can design useful public maps",
+   "Accurate geography always makes a map easier to read"
+  ],
+  "ans": 0,
+  "exp": "Beck's reasoning, as the passage puts it, is that passengers care about the order of stations and changes, not true distances; the diagram follows directly from that assumption.",
+  "t": 80,
+  "src": "https://en.wikipedia.org/wiki/Harry_Beck"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "Read the passage and answer the question. 'Visitors to craft fairs often praise handwoven textiles for their charming imperfections, as if irregularity were the whole point. Weavers tend to talk about something else: the weeks a single sari takes, the rising price of yarn, and whether their children will want to continue. Admiration, however sincere, does not pay for a loom. If designers want crafts to survive, they will need to care as much about fair prices and steady orders as about beautiful surfaces.' <b>The author's attitude towards the visitors' praise is best described as —</b>",
+  "opts": [
+   "enthusiastic: the praise is exactly what crafts need",
+   "hostile: the visitors are deliberately exploiting weavers",
+   "indifferent: the author takes no position",
+   "sceptical: the praise may be sincere but does not meet weavers' real needs"
+  ],
+  "ans": 3,
+  "exp": "'Admiration, however sincere, does not pay for a loom' grants the visitors' sincerity while doubting that praise helps; the tone is sceptical, not hostile.",
+  "t": 80,
+  "src": "original"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MCQ",
+  "q": "Read the passage and answer the question. 'Colour rarely means the same thing everywhere. In Western cultures and in Japan, white is the most common colour for wedding dresses, yet in China, Korea and some other Asian countries it is the colour of mourning and funerals. In China and India, red is associated with happiness and good fortune. A palette that feels fresh and celebratory to one audience may feel sombre to another. For a designer working across cultures, the safest working assumption is that no colour is neutral.' <b>Which conclusion is best supported by the passage?</b>",
+  "opts": [
+   "White should never be used in designs for Asian audiences",
+   "A designer should check what colours mean to the particular audience being designed for",
+   "Red carries the same meaning in every culture",
+   "Colour meanings are fixed by human biology"
+  ],
+  "ans": 1,
+  "exp": "The passage shows that colour meanings vary between cultures and ends by saying no colour is neutral. The 'never use white' option overgeneralises from the examples.",
+  "t": 80,
+  "src": "https://en.wikipedia.org/wiki/White"
+ },
+ {
+  "cat": "LANG",
+  "sec": "MSQ",
+  "q": "Read the passage and answer the question. 'A cardboard model built in an afternoon can teach a team more than a month of meetings. Holding even a crude version of a product exposes problems that drawings hide: the handle that pinches, the lid that will not stay open, the button the thumb cannot reach. Early prototypes are meant to fail cheaply. The danger comes later, when a team has spent so much on a polished model that it no longer wants to hear what is wrong with it.' <b>Which statements would the author agree with?</b>",
+  "opts": [
+   "Prototypes should be built only after every design debate is settled",
+   "An expensive, polished model can make a team resistant to criticism",
+   "Drawings reveal problems of grip and reach better than physical models",
+   "Rough early prototypes are valuable because they reveal problems quickly"
+  ],
+  "ans": [
+   1,
+   3
+  ],
+  "exp": "The author praises cheap early models for exposing problems drawings hide, and warns that a costly polished model makes a team reluctant to hear what is wrong.",
+  "t": 80,
+  "src": "original"
+ }
+]

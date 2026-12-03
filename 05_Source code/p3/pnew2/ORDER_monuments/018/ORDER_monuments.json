@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ENV",
+ "q": "Arrange these monuments from <b>north to south</b>.<br><b>P</b> Rani ki Vav, Patan<br><b>Q</b> Brihadisvara Temple, Thanjavur<br><b>R</b> Hampi<br><b>S</b> Golden Temple, Amritsar",
+ "figs": [],
+ "ans": 0,
+ "exp": "By latitude (\u00b0N), north to south: Golden Temple, Amritsar (31.6), Rani ki Vav, Patan (23.9), Hampi (15.3), Brihadisvara Temple, Thanjavur (10.8).",
+ "t": 45,
+ "opts_txt": [
+  "S \u2192 P \u2192 R \u2192 Q",
+  "R \u2192 P \u2192 S \u2192 Q",
+  "S \u2192 R \u2192 P \u2192 Q",
+  "P \u2192 S \u2192 R \u2192 Q"
+ ],
+ "id": "ORDER_monuments"
+}

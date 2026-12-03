@@ -1,0 +1,108 @@
+{
+  "exam_date": "2027-01-17",
+  "exam_time": "09:00-12:00 IST (Sunday); Part A 09:00-10:00, Part B 10:00-12:00, same 3-hour session",
+  "exam_start_iso": "2027-01-17T09:00:00+05:30",
+  "source": "https://www.ceed.iitb.ac.in/2027/downloads/CEED2027_Brochure.pdf",
+  "source_homepage": "https://www.ceed.iitb.ac.in/2027/",
+  "official": true,
+  "dates": {
+    "registration_start": "2026-10-01T13:00:00+05:30",
+    "registration_regular_end": "2026-11-05 (extended from 2026-10-31 per homepage notice of 2026-10-31)",
+    "registration_late_end": "2026-11-10T17:00:00+05:30 (extended from 2026-11-06 17:00; 'No further extension will be made')",
+    "admit_card_from": "2027-01-01T13:00:00+05:30",
+    "admit_card_discrepancy_deadline": "2027-01-08T17:00:00+05:30",
+    "draft_key_partA": "2027-01-19",
+    "draft_key_comments_deadline": "2027-01-21T17:00:00+05:30",
+    "final_key_partA": "2027-01-26T17:00:00+05:30",
+    "partA_cutoff_announcement": "2027-02-04",
+    "result": "2027-03-03",
+    "scorecard_from": "2027-03-10",
+    "scorecard_last_download": "2027-07-31"
+  },
+  "partA": {
+    "mode": "computer-based test",
+    "duration_min": 60,
+    "total_questions": 44,
+    "total_marks": 150,
+    "sections": [
+      {
+        "type": "NAT",
+        "from": 1,
+        "to": 8,
+        "count": 8,
+        "marks": 4,
+        "neg": 0,
+        "section_total": 32
+      },
+      {
+        "type": "MSQ",
+        "from": 9,
+        "to": 18,
+        "count": 10,
+        "marks": 4,
+        "neg": -1,
+        "partial": true,
+        "marking_rule": "+4 if only all correct options chosen and no incorrect; +3 if all four options correct but only three chosen; +2 if three or more correct but only two chosen, both correct, no incorrect; +1 if two or more correct but only one chosen and it is correct, no incorrect; 0 if unanswered; -1 in all other cases",
+        "section_total": 40
+      },
+      {
+        "type": "MCQ",
+        "from": 19,
+        "to": 44,
+        "count": 26,
+        "marks": 3,
+        "neg": -0.5,
+        "section_total": 78
+      }
+    ]
+  },
+  "partB": {
+    "mode": "questions on screen; answers drawn/written in paper answer booklet; own drawing materials; water colours not allowed",
+    "duration_min": 120,
+    "total_questions": 5,
+    "total_marks": 100,
+    "compulsory": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "optional": [],
+    "questions": [
+      {
+        "no": 1,
+        "section": "Sketching",
+        "marks": 20
+      },
+      {
+        "no": 2,
+        "section": "Creativity",
+        "marks": 20
+      },
+      {
+        "no": 3,
+        "section": "Form Sensitivity",
+        "marks": 20
+      },
+      {
+        "no": 4,
+        "section": "Visual Sensitivity",
+        "marks": 20
+      },
+      {
+        "no": 5,
+        "section": "Problem Identification",
+        "marks": 20
+      }
+    ],
+    "partial_marks": true,
+    "negative_marks": false,
+    "evaluated_only_if_shortlisted_in_partA": true
+  },
+  "score_formula": "Final score = 0.25 x Part-A marks + 0.75 x Part-B marks (max 112.5, derived)",
+  "qualifying_rule": "Part-A marks used to shortlist. GEN cut-off delta = mu + sigma/2 (mean and SD of Part-A marks of all candidates, each rounded to 2 decimals); OBC-NCL/EWS 0.9*delta; SC/ST/PwD 0.5*delta. Part-B evaluated only for shortlisted candidates; all shortlisted candidates get a rank.",
+  "score_validity": "One year from date of declaration of result",
+  "exam_cities": 30,
+  "changes_from_2026": "No change to exam format, marking, Part B composition, score formula or cut-off rule (brochure states no changes; 2026 brochure has identical structure). Administrative changes only: exam date 2026-01-18 -> 2027-01-17 (both Sunday 09:00-12:00); exam cities 27 -> 30; result 2026-03-04 -> 2027-03-03; registration deadlines (2026 cycle: regular 2025-10-31, late 2025-11-07 17:00; 2027 cycle: regular extended to 2026-11-05, late to 2026-11-10 17:00)."
+}

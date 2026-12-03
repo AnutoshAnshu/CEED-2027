@@ -1,0 +1,1885 @@
+[
+ {
+  "cat": "ART",
+  "sec": "MCQ",
+  "q": "At Mahatma Gandhi's request, Nandalal Bose painted a celebrated set of posters for which event in 1938?",
+  "opts": [
+   "The Dandi Salt March",
+   "The Haripura session of the Indian National Congress",
+   "The launch of the Quit India Movement",
+   "The first Republic Day parade"
+  ],
+  "ans": 1,
+  "exp": "Bose, principal of Kala Bhavana at Santiniketan from 1921, made the Haripura posters for the 1938 Congress session. Nehru later asked him to sketch the emblems for the government's civilian awards.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/Nandalal_Bose"
+ },
+ {
+  "cat": "ART",
+  "sec": "MSQ",
+  "q": "Which statements about the sculpture <b>Santhal Family</b> (1938) are correct?",
+  "opts": [
+   "It was made by Ramkinkar Baij",
+   "It stands in the Kala Bhavana compound at Santiniketan",
+   "It was commissioned for the entrance of Parliament House",
+   "It was cast in bronze by the lost-wax process"
+  ],
+  "ans": [
+   0,
+   1
+  ],
+  "exp": "Ramkinkar Baij made Santhal Family in cement and laterite mortar. It stands at Kala Bhavana, Santiniketan, and is regarded as the first public modernist sculpture in India.",
+  "t": 45,
+  "src": "https://en.wikipedia.org/wiki/Santhal_Family"
+ },
+ {
+  "cat": "ART",
+  "sec": "MCQ",
+  "q": "Jamini Roy, born in Beliatore in Bankura district, developed a flat, bold-outlined style. Which tradition shaped that style most strongly?",
+  "opts": [
+   "Mughal miniature painting",
+   "Rajput painting of Kishangarh",
+   "Persian manuscript illumination",
+   "Kalighat painting and Bengal folk art"
+  ],
+  "ans": 3,
+  "exp": "Roy trained at the art school in Calcutta but turned to a simplified, flattened style influenced by Kalighat painting and bazaar pictures. He received the Padma Bhushan in 1954.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/Jamini_Roy"
+ },
+ {
+  "cat": "ART",
+  "sec": "MCQ",
+  "q": "Which 19th-century photographer became court photographer to the sixth Nizam of Hyderabad and was appointed photographer to Queen Victoria in 1897?",
+  "opts": [
+   "Lala Deen Dayal",
+   "Samuel Bourne",
+   "Felice Beato",
+   "John Burke"
+  ],
+  "ans": 0,
+  "exp": "Lala Deen Dayal set up studios in Indore, Secunderabad and Bombay. The Nizam Mahbub Ali Khan gave him the title Raja Bahadur Musavvir Jung, and Queen Victoria gave him a Royal Warrant in 1897.",
+  "t": 40,
+  "src": "https://en.wikipedia.org/wiki/Lala_Deen_Dayal"
+ },
+ {
+  "cat": "ART",
+  "sec": "MCQ",
+  "q": "Marcel Duchamp's <b>Fountain</b> (1917), a porcelain urinal signed 'R. Mutt', is the best-known example of which kind of artwork?",
+  "opts": [
+   "The papier collé",
+   "The trompe-l'œil",
+   "The readymade",
+   "The frottage"
+  ],
+  "ans": 2,
+  "exp": "Duchamp called readymades everyday objects raised to the dignity of art by the artist's act of choice. Fountain is closely tied to the anti-art spirit of Dada.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Fountain_(Duchamp)"
+ },
+ {
+  "cat": "ART",
+  "sec": "MCQ",
+  "q": "The Manifesto of Futurism (1909), which glorified speed, machines and the motor car, was written by —",
+  "opts": [
+   "André Breton",
+   "Tristan Tzara",
+   "Filippo Tommaso Marinetti",
+   "Kazimir Malevich"
+  ],
+  "ans": 2,
+  "exp": "Marinetti founded Futurism in Milan, and the manifesto appeared in Le Figaro on 20 February 1909. Painters such as Boccioni, Balla, Carrà and Severini joined the movement.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Futurism"
+ },
+ {
+  "cat": "ART",
+  "sec": "MCQ",
+  "q": "In 1905 the critic Louis Vauxcelles called Henri Matisse, André Derain and their circle <b>les Fauves</b>. What does the word mean?",
+  "opts": [
+   "The wild beasts",
+   "The little cubes",
+   "The dreamers",
+   "The new realists"
+  ],
+  "ans": 0,
+  "exp": "Fauvism took its name from Vauxcelles' jibe after the 1905 Salon d'Automne. The group put strong, non-naturalistic colour ahead of realistic representation.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Fauvism"
+ },
+ {
+  "cat": "ART",
+  "sec": "MCQ",
+  "q": "Picasso's <b>Guernica</b> (1937), painted only in grey, black and white, was a response to —",
+  "opts": [
+   "the outbreak of the First World War",
+   "the German occupation of Paris in 1940",
+   "the Russian Revolution of 1917",
+   "the bombing of a Basque town during the Spanish Civil War"
+  ],
+  "ans": 3,
+  "exp": "German and Italian aircraft bombed Guernica on 26 April 1937. The painting was first shown in the Spanish pavilion of the 1937 Paris Exposition and now hangs in the Museo Reina Sofía, Madrid.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Guernica_(Picasso)"
+ },
+ {
+  "cat": "ART",
+  "sec": "MSQ",
+  "q": "Which of these artists are associated with <b>Op Art</b>?",
+  "opts": [
+   "Auguste Rodin",
+   "Victor Vasarely",
+   "Henri Matisse",
+   "Bridget Riley"
+  ],
+  "ans": [
+   1,
+   3
+  ],
+  "exp": "Op Art uses precise geometric patterns to create optical illusions, as in Vasarely's Zebras (1938) and Riley's Current (1964). MoMA's 1965 exhibition The Responsive Eye brought the style wide attention.",
+  "t": 40,
+  "src": "https://en.wikipedia.org/wiki/Op_art"
+ },
+ {
+  "cat": "ART",
+  "sec": "MCQ",
+  "q": "The <b>daguerreotype</b>, the first publicly available photographic process (1839), fixed its image on —",
+  "opts": [
+   "paper coated with light-sensitive silver salts",
+   "a polished, silver-plated copper sheet",
+   "a glass plate coated with wet collodion",
+   "flexible celluloid roll film"
+  ],
+  "ans": 1,
+  "exp": "Louis Daguerre's process, introduced worldwide in 1839, began with a sheet of silver-plated copper polished to a mirror finish. It was widely used from the 1830s to the 1850s.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/Daguerreotype"
+ },
+ {
+  "cat": "ART",
+  "sec": "MCQ",
+  "q": "Eadweard Muybridge's photo sequence <b>The Horse in Motion</b> (1878), made for Leland Stanford, showed that —",
+  "opts": [
+   "a galloping horse has all four hooves off the ground at moments",
+   "a galloping horse always keeps one hoof on the ground",
+   "a horse is airborne only when its legs are stretched fully forward and back",
+   "horses use the same leg sequence for the trot and the gallop"
+  ],
+  "ans": 0,
+  "exp": "The airborne moment comes when the legs are gathered under the body, not stretched out as painters used to show. Muybridge later projected his studies with his zoopraxiscope, an ancestor of cinema.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/Eadweard_Muybridge"
+ },
+ {
+  "cat": "ART",
+  "sec": "MCQ",
+  "q": "<b>Cloud Gate</b> ('The Bean') in Chicago's Millennium Park, made of 168 welded stainless-steel plates, is the work of —",
+  "opts": [
+   "Subodh Gupta",
+   "Jeff Koons",
+   "Anish Kapoor",
+   "Antony Gormley"
+  ],
+  "ans": 2,
+  "exp": "Anish Kapoor's Cloud Gate is nicknamed 'The Bean' for its shape; its mirror-like form was inspired by liquid mercury.",
+  "t": 25,
+  "src": "https://en.wikipedia.org/wiki/Cloud_Gate"
+ },
+ {
+  "cat": "ART",
+  "sec": "MCQ",
+  "q": "The illustrated <b>Hamzanama</b>, about the legendary adventures of Amir Hamza, was commissioned around 1562 by which Mughal emperor?",
+  "opts": [
+   "Babur",
+   "Akbar",
+   "Jahangir",
+   "Shah Jahan"
+  ],
+  "ans": 1,
+  "exp": "Akbar commissioned the Hamzanama around 1562. It narrated the exploits of Hamza ibn Abdul-Muttalib, an uncle of the Prophet Muhammad, in twelve volumes.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Hamzanama"
+ },
+ {
+  "cat": "ART",
+  "sec": "MCQ",
+  "q": "Which Russian painter, credited as a pioneer of abstract art, wrote <b>Concerning the Spiritual in Art</b> (1911) and taught at the Bauhaus until it closed?",
+  "opts": [
+   "Kazimir Malevich",
+   "Piet Mondrian",
+   "Marc Chagall",
+   "Wassily Kandinsky"
+  ],
+  "ans": 3,
+  "exp": "Kandinsky formed Der Blaue Reiter (The Blue Rider) with artists including Franz Marc, and taught at the Bauhaus from 1922 until the Nazis closed it in 1933.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/Wassily_Kandinsky"
+ },
+ {
+  "cat": "ART",
+  "sec": "MCQ",
+  "q": "Chola bronze images of Nataraja, Shiva dancing the Ananda Tandava inside a ring of flames, were usually made by —",
+  "opts": [
+   "hammering sheet metal over a wooden core",
+   "carving solid blocks of bronze",
+   "pouring metal into two-part sand moulds",
+   "lost-wax (cire perdue) casting"
+  ],
+  "ans": 3,
+  "exp": "Chola bronzes were typically cast by the lost-wax process. Nataraja stands on the dwarf Apasmara, who stands for ignorance, inside an arch of flames called the prabha mandala.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Nataraja"
+ },
+ {
+  "cat": "ART",
+  "sec": "MCQ",
+  "q": "Auguste Rodin's bronze <b>The Thinker</b> began as part of which larger commission?",
+  "opts": [
+   "The Gates of Paradise",
+   "The Gates of Hell",
+   "The Burghers of Calais",
+   "The Monument to Balzac"
+  ],
+  "ans": 1,
+  "exp": "Rodin began The Gates of Hell, a doorway commission, in 1880; some critics think the seated figure first stood for Dante pondering his poem. The original is in the Musée Rodin, Paris.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/The_Thinker"
+ },
+ {
+  "cat": "DES",
+  "sec": "MSQ",
+  "q": "Which of these people served as <b>directors</b> of the Bauhaus?",
+  "opts": [
+   "Walter Gropius",
+   "Ludwig Mies van der Rohe",
+   "Max Bill",
+   "Hannes Meyer"
+  ],
+  "ans": [
+   0,
+   1,
+   3
+  ],
+  "exp": "The Bauhaus had three architect-directors: Gropius (1919–28), Meyer (1928–30) and Mies (1930–33). Max Bill studied there and later became the first rector of the Ulm School of Design.",
+  "t": 40,
+  "src": "https://en.wikipedia.org/wiki/Bauhaus"
+ },
+ {
+  "cat": "DES",
+  "sec": "MCQ",
+  "q": "The Bauhaus <b>Vorkurs</b>, the preliminary course that introduced students to the school's ideas, was taught in the early years by —",
+  "opts": [
+   "Marcel Breuer",
+   "Hannes Meyer",
+   "Johannes Itten",
+   "Ludwig Mies van der Rohe"
+  ],
+  "ans": 2,
+  "exp": "Johannes Itten taught the Vorkurs at Weimar. The school moved to Dessau in 1925 and to Berlin in 1932, and closed in 1933 under pressure from the Nazi regime.",
+  "t": 40,
+  "src": "https://en.wikipedia.org/wiki/Bauhaus"
+ },
+ {
+  "cat": "DES",
+  "sec": "MCQ",
+  "q": "After the Bauhaus closed, which of its teachers went to Chicago and founded the <b>New Bauhaus</b>?",
+  "opts": [
+   "László Moholy-Nagy",
+   "Hannes Meyer",
+   "Johannes Itten",
+   "Wassily Kandinsky"
+  ],
+  "ans": 0,
+  "exp": "Moholy-Nagy founded the New Bauhaus in Chicago with the sponsorship of the businessman Walter Paepcke.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/Bauhaus"
+ },
+ {
+  "cat": "DES",
+  "sec": "MCQ",
+  "q": "The Ulm School of Design (HfG Ulm, 1953–1968) was founded by Inge Aicher-Scholl, Otl Aicher and which former Bauhaus student, its first rector?",
+  "opts": [
+   "Josef Albers",
+   "Max Bill",
+   "Tomás Maldonado",
+   "Hans Gugelot"
+  ],
+  "ans": 1,
+  "exp": "Max Bill was HfG Ulm's first rector; the school closed amid protests in 1968. Tomás Maldonado later shaped its view of design as a systematic process.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/Ulm_School_of_Design"
+ },
+ {
+  "cat": "DES",
+  "sec": "MCQ",
+  "q": "In the 1950s, which German company asked Otl Aicher, Hans Gugelot and students of the Ulm School of Design to work on its new product designs?",
+  "opts": [
+   "Porsche",
+   "Leica",
+   "Volkswagen",
+   "Braun"
+  ],
+  "ans": 3,
+  "exp": "Braun's work with Ulm's Aicher and Gugelot tied the school's systematic design teaching to mass-produced consumer goods.",
+  "t": 40,
+  "src": "https://en.wikipedia.org/wiki/Ulm_School_of_Design"
+ },
+ {
+  "cat": "DES",
+  "sec": "MSQ",
+  "q": "Which of these were designed by the Dutch designer-architect <b>Gerrit Rietveld</b>?",
+  "opts": [
+   "The Barcelona Chair (1929)",
+   "The Schröder House in Utrecht (1924)",
+   "The Zig-Zag Chair (1934)",
+   "The Egg chair"
+  ],
+  "ans": [
+   1,
+   2
+  ],
+  "exp": "Rietveld, a De Stijl member from 1919, built the Schröder House in 1924 (a UNESCO site since 2000) and designed the Zig-Zag Chair in 1934. The Barcelona Chair is by Mies van der Rohe and Lilly Reich; the Egg is by Arne Jacobsen.",
+  "t": 40,
+  "src": "https://en.wikipedia.org/wiki/Gerrit_Rietveld"
+ },
+ {
+  "cat": "DES",
+  "sec": "MCQ",
+  "q": "The Eames Lounge Chair (1956), made of moulded plywood and leather, was produced by which company?",
+  "opts": [
+   "Herman Miller",
+   "Knoll",
+   "Fritz Hansen",
+   "Thonet"
+  ],
+  "ans": 0,
+  "exp": "Charles and Ray Eames based it on the English club chair; Charles wanted 'the warm, receptive look of a well-used first baseman's mitt'.",
+  "t": 25,
+  "src": "https://en.wikipedia.org/wiki/Eames_Lounge_Chair"
+ },
+ {
+  "cat": "DES",
+  "sec": "MCQ",
+  "q": "The Japanese-American woodworker George Nakashima, famous for 'free-edge' tables, made his first furniture while working on which building in India?",
+  "opts": [
+   "The Gandhi Smarak Sangrahalaya, Ahmedabad",
+   "Kala Bhavana, Santiniketan",
+   "The Golconde dormitory of an ashram in Pondicherry",
+   "Bharat Bhavan, Bhopal"
+  ],
+  "ans": 2,
+  "exp": "Working for the architect Antonin Raymond, Nakashima was project architect for the Golconde dormitory in Pondicherry. He later developed his free-edge furniture at his workshop in New Hope, Pennsylvania.",
+  "t": 40,
+  "src": "https://en.wikipedia.org/wiki/George_Nakashima"
+ },
+ {
+  "cat": "DES",
+  "sec": "MCQ",
+  "q": "While working as a commercial artist, Satyajit Ray designed the cover and illustrations for <b>Aam Aantir Bhepu</b>, the children's edition of a novel he later filmed. Which novel?",
+  "opts": [
+   "Devdas",
+   "Chokher Bali",
+   "Pather Panchali",
+   "Gora"
+  ],
+  "ans": 2,
+  "exp": "Ray joined the agency D. J. Keymer as a junior visualiser in 1943 and designed book jackets for Signet Press. His Pather Panchali illustrations later became shots in his first film (1955).",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/Satyajit_Ray"
+ },
+ {
+  "cat": "DES",
+  "sec": "MCQ",
+  "q": "Sudhir Sharma, founder of IndiDesign, is also founder and president of which community of Indian design professionals, whose magazine was formerly called <b>POOL</b>?",
+  "opts": [
+   "Design India",
+   "Kyoorius",
+   "India Design Forum",
+   "Association of Designers of India"
+  ],
+  "ans": 0,
+  "exp": "Sudhir Sharma founded Design India, which calls itself India's largest social community of professional designers, and is chief editor of its magazine, formerly POOL. He sat on the first design jury at the Cannes Lions festival.",
+  "t": 40,
+  "src": "https://design-india.com/tds/sudhir-sharma/"
+ },
+ {
+  "cat": "DES",
+  "sec": "MCQ",
+  "q": "M. P. Ranjan of NID, a champion of bamboo as a sustainable material, co-authored which book with Aditi Ranjan (2009)?",
+  "opts": [
+   "Design for the Real World",
+   "Designing for People",
+   "The Design of Everyday Things",
+   "Handmade in India: A Geographic Encyclopedia of Indian Handicrafts"
+  ],
+  "ans": 3,
+  "exp": "Ranjan joined NID in 1969 and also co-wrote Bamboo and Cane Crafts of Northeast India (1986). Design for the Real World is Victor Papanek's; Designing for People is Henry Dreyfuss's.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/M._P._Ranjan"
+ },
+ {
+  "cat": "DES",
+  "sec": "MSQ",
+  "q": "Paul Rand designed the logos of which of these companies?",
+  "opts": [
+   "Nike",
+   "ABC",
+   "UPS",
+   "IBM"
+  ],
+  "ans": [
+   1,
+   2,
+   3
+  ],
+  "exp": "Rand created identities for IBM (including the striped logo), UPS, ABC, Westinghouse and NeXT. The Nike Swoosh was drawn by Carolyn Davidson in 1971.",
+  "t": 40,
+  "src": "https://en.wikipedia.org/wiki/Paul_Rand"
+ },
+ {
+  "cat": "DES",
+  "sec": "MCQ",
+  "q": "The <b>I ♥ NY</b> logo, sketched in red crayon in the back of a taxi and given to New York State pro bono, was designed by —",
+  "opts": [
+   "Paul Rand",
+   "Milton Glaser",
+   "Saul Bass",
+   "Massimo Vignelli"
+  ],
+  "ans": 1,
+  "exp": "Glaser drew it in 1976; the campaign has run since 1977, with the letters N and Y set in the slab-serif typeface American Typewriter.",
+  "t": 25,
+  "src": "https://en.wikipedia.org/wiki/I_Love_New_York"
+ },
+ {
+  "cat": "DES",
+  "sec": "MCQ",
+  "q": "The Nike Swoosh was designed in 1971 by Carolyn Davidson, then a student at Portland State University. How much was she paid for it?",
+  "opts": [
+   "$35",
+   "$350",
+   "$3,500",
+   "Nothing: she designed it for free"
+  ],
+  "ans": 0,
+  "exp": "Phil Knight, who taught accounting at the university, hired Davidson for freelance work and paid her $35 for about 17.5 hours.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Swoosh"
+ },
+ {
+  "cat": "DES",
+  "sec": "MCQ",
+  "q": "Who created the <b>Amul girl</b>, the mascot of Amul butter's long-running topical ads?",
+  "opts": [
+   "Piyush Pandey's team at Ogilvy",
+   "The cartoonist R. K. Laxman",
+   "Sylvester daCunha and his art director Eustace Fernandes",
+   "Alyque Padamsee of Lintas"
+  ],
+  "ans": 2,
+  "exp": "Amul gave its account to daCunha's agency, Advertising and Sales Promotion (ASP), in 1966; daCunha and Fernandes created the campaign and its mascot.",
+  "t": 40,
+  "src": "https://en.wikipedia.org/wiki/Amul_girl"
+ },
+ {
+  "cat": "DES",
+  "sec": "MCQ",
+  "q": "The <b>Barcelona Chair</b> (1929) by Ludwig Mies van der Rohe and Lilly Reich was designed for —",
+  "opts": [
+   "the canteen of the Bauhaus at Dessau",
+   "the German Pavilion at the 1929 International Exposition in Barcelona",
+   "the lobby of the Seagram Building, New York",
+   "the Spanish royal palace in Madrid"
+  ],
+  "ans": 1,
+  "exp": "It was made for the German Pavilion at the 1929 Barcelona exposition and has been manufactured by Knoll since 1964.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Barcelona_chair"
+ },
+ {
+  "cat": "DES",
+  "sec": "MCQ",
+  "q": "Arne Jacobsen designed the <b>Egg</b> chair for —",
+  "opts": [
+   "Copenhagen Airport",
+   "the Danish Parliament",
+   "the Tivoli Gardens concert hall",
+   "the SAS Royal Hotel in Copenhagen"
+  ],
+  "ans": 3,
+  "exp": "The Egg was designed for the SAS Royal Hotel in Copenhagen and is made by Fritz Hansen.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Egg_(chair)"
+ },
+ {
+  "cat": "DES",
+  "sec": "MCQ",
+  "q": "Henry Dreyfuss's figures 'Joe' and 'Josephine', and his book <b>The Measure of Man</b> (1960), were tools for —",
+  "opts": [
+   "choosing harmonious colour schemes",
+   "setting type on a modular grid",
+   "drawing accurate two-point perspective",
+   "fitting products to the dimensions of the human body"
+  ],
+  "ans": 3,
+  "exp": "Dreyfuss introduced Joe and Josephine in Designing for People (1955); The Measure of Man is a set of ergonomic reference charts. He also designed the Western Electric Model 500 telephone.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Henry_Dreyfuss"
+ },
+ {
+  "cat": "DES",
+  "sec": "MCQ",
+  "q": "Charles Correa planned the <b>Jawahar Kala Kendra</b> in Jaipur (1986–92) as —",
+  "opts": [
+   "a triangle echoing three national symbols",
+   "nine squares based on the Navagraha mandala, each standing for a planet",
+   "a chariot with 24 carved stone wheels",
+   "a spiral of galleries like a nautilus shell"
+  ],
+  "ans": 1,
+  "exp": "Two of the nine squares stand for the 'imaginary' planets Rahu and Ketu. Correa was also chief architect for New Bombay (Navi Mumbai) from 1970 to 1975.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/Jawahar_Kala_Kendra"
+ },
+ {
+  "cat": "DES",
+  "sec": "MSQ",
+  "q": "B. V. Doshi worked with Le Corbusier in Paris and was founding dean of CEPT. Which of these buildings are his work?",
+  "opts": [
+   "Jawahar Kala Kendra, Jaipur",
+   "Aranya Low Cost Housing, Indore",
+   "Gandhi Smarak Sangrahalaya, Ahmedabad",
+   "IIM Bangalore"
+  ],
+  "ans": [
+   1,
+   3
+  ],
+  "exp": "Doshi designed IIM Bangalore and the Aranya housing in Indore, which won an Aga Khan Award; his office is Sangath in Ahmedabad. The other two buildings are by Charles Correa.",
+  "t": 40,
+  "src": "https://en.wikipedia.org/wiki/Balkrishna_Vithaldas_Doshi"
+ },
+ {
+  "cat": "ENV",
+  "sec": "MSQ",
+  "q": "Which statements about the <b>Konark Sun Temple</b> in Odisha are correct?",
+  "opts": [
+   "It is designed as a chariot with 24 carved stone wheels drawn by seven horses",
+   "It was built by the Chola king Rajaraja I",
+   "It is attributed to King Narasimhadeva I of the Eastern Ganga dynasty",
+   "It is dedicated to Shiva as Nataraja"
+  ],
+  "ans": [
+   0,
+   2
+  ],
+  "exp": "Built around 1250 CE for the sun god Surya, Konark has been a UNESCO World Heritage Site since 1984. European sailors called it the 'Black Pagoda', and it appears on the ₹10 note.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/Konark_Sun_Temple"
+ },
+ {
+  "cat": "ENV",
+  "sec": "MCQ",
+  "q": "The <b>Statue of Unity</b> (182 m) near Kevadia in Gujarat, the world's tallest statue, depicts Sardar Vallabhbhai Patel. Who designed it?",
+  "opts": [
+   "Ramkinkar Baij",
+   "Anish Kapoor",
+   "Ram V. Sutar",
+   "Sudarsan Pattnaik"
+  ],
+  "ans": 2,
+  "exp": "Ram V. Sutar's statue was inaugurated on 31 October 2018, Patel's 143rd birth anniversary. It is 54 m taller than the previous record holder, the Spring Temple Buddha in China.",
+  "t": 25,
+  "src": "https://en.wikipedia.org/wiki/Statue_of_Unity"
+ },
+ {
+  "cat": "ENV",
+  "sec": "MCQ",
+  "q": "The triangular <b>new Parliament House</b> in New Delhi, inaugurated on 28 May 2023, was designed by —",
+  "opts": [
+   "Bimal Patel of HCP Design, Planning and Management",
+   "Hafeez Contractor",
+   "Raj Rewal",
+   "Charles Correa"
+  ],
+  "ans": 0,
+  "exp": "The building is part of the Central Vista Redevelopment Project. Its three sections are based on national symbols: the banyan tree, the peacock and the lotus.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/New_Parliament_House,_New_Delhi"
+ },
+ {
+  "cat": "ENV",
+  "sec": "MCQ",
+  "q": "<b>Fallingwater</b>, a house built partly over a waterfall on Bear Run stream in Pennsylvania, was designed by —",
+  "opts": [
+   "Ludwig Mies van der Rohe",
+   "Frank Lloyd Wright",
+   "Le Corbusier",
+   "Walter Gropius"
+  ],
+  "ans": 1,
+  "exp": "Built in 1936–37 as a weekend retreat for the Kaufmann family, its terraces are supported only at one end, extending from the chimney core. It is often cited as an example of Wright's organic architecture.",
+  "t": 25,
+  "src": "https://en.wikipedia.org/wiki/Fallingwater"
+ },
+ {
+  "cat": "ENV",
+  "sec": "MCQ",
+  "q": "Who was the first woman to receive the Pritzker Architecture Prize, in 2004?",
+  "opts": [
+   "Kazuyo Sejima",
+   "Anne Lacaton",
+   "Denise Scott Brown",
+   "Zaha Hadid"
+  ],
+  "ans": 3,
+  "exp": "The Iraqi-British architect also became, in 2016, the first woman to receive the RIBA Royal Gold Medal in her own right. Her buildings include MAXXI in Rome and the Heydar Aliyev Center in Baku.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Zaha_Hadid"
+ },
+ {
+  "cat": "ENV",
+  "sec": "MCQ",
+  "q": "Victor Papanek's book <b>Design for the Real World</b> (1971) is a founding text for —",
+  "opts": [
+   "socially and ecologically responsible design",
+   "the International Typographic Style",
+   "streamlined styling to boost sales",
+   "luxury brand identity"
+  ],
+  "ans": 0,
+  "exp": "Papanek argued that much of what was manufactured was frivolous or unsafe. One of his examples was a cheap radio made from a food can and powered by a burning candle, meant for developing countries.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Victor_Papanek"
+ },
+ {
+  "cat": "ENV",
+  "sec": "MCQ",
+  "q": "The recycling symbol, three chasing arrows folded into a Möbius loop, was created for a 1970 contest linked to the first Earth Day by —",
+  "opts": [
+   "Milton Glaser",
+   "Paul Rand",
+   "Gary Anderson, then a 23-year-old student",
+   "Otl Aicher"
+  ],
+  "ans": 2,
+  "exp": "The Container Corporation of America ran the contest for art and design students; Anderson's entry became the universal recycling symbol.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Recycling_symbol"
+ },
+ {
+  "cat": "ENV",
+  "sec": "MSQ",
+  "q": "Under the safety-sign standard <b>ISO 7010</b>, which sign types are paired with the correct shape and colour?",
+  "opts": [
+   "Warning: yellow triangle",
+   "Safe condition, such as an emergency exit: red square",
+   "Mandatory action: blue circle",
+   "Prohibition: red circle with a diagonal line"
+  ],
+  "ans": [
+   0,
+   2,
+   3
+  ],
+  "exp": "ISO 7010 uses five shape-and-colour combinations. Safe-condition signs are green squares or rectangles; red squares are reserved for fire-fighting equipment.",
+  "t": 40,
+  "src": "https://en.wikipedia.org/wiki/ISO_7010"
+ },
+ {
+  "cat": "ENV",
+  "sec": "MCQ",
+  "q": "Who won the <b>2026 Pritzker Architecture Prize</b>?",
+  "opts": [
+   "Liu Jiakun of China",
+   "Alejandro Aravena of Chile",
+   "Smiljan Radić Clarke of Chile",
+   "Riken Yamamoto of Japan"
+  ],
+  "ans": 2,
+  "exp": "Radić, who practises in Santiago, designed the 2014 Serpentine Pavilion in London. He is the second Chilean laureate after Alejandro Aravena (2016); Liu Jiakun won in 2025.",
+  "t": 30,
+  "src": "https://www.designboom.com/architecture/pritzker-prize-award-chilean-architect-smiljan-radic-clarke/"
+ },
+ {
+  "cat": "ENV",
+  "sec": "MCQ",
+  "q": "The 19th International Architecture Exhibition of the Venice Biennale (May–November 2025), titled <b>Intelligens. Natural. Artificial. Collective.</b>, was curated by —",
+  "opts": [
+   "Carlo Ratti",
+   "Lesley Lokko",
+   "Hashim Sarkis",
+   "Alejandro Aravena"
+  ],
+  "ans": 0,
+  "exp": "Carlo Ratti's exhibition ran from 10 May to 23 November 2025.",
+  "t": 30,
+  "src": "https://www.labiennale.org/en/news/biennale-architettura-2025-intelligens-natural-artificial-collective"
+ },
+ {
+  "cat": "ENV",
+  "sec": "MCQ",
+  "q": "The sixth <b>Kochi-Muziris Biennale</b> (December 2025 – March 2026), titled 'For the Time Being', was curated by —",
+  "opts": [
+   "Bose Krishnamachari",
+   "Anita Dube",
+   "Shubigi Rao",
+   "Nikhil Chopra"
+  ],
+  "ans": 3,
+  "exp": "The artist Nikhil Chopra curated the 110-day sixth edition, which ran from 12 December 2025 to 31 March 2026.",
+  "t": 40,
+  "src": "https://www.onmanorama.com/news/kerala/2025/07/16/kochi-muziris-biennale-nikhil-chopra.html"
+ },
+ {
+  "cat": "ENV",
+  "sec": "MCQ",
+  "q": "The <b>Sydney Opera House</b> was designed by —",
+  "opts": [
+   "Frank Gehry",
+   "Jørn Utzon",
+   "Renzo Piano",
+   "Oscar Niemeyer"
+  ],
+  "ans": 1,
+  "exp": "The Danish architect's design was completed by an Australian team under Peter Hall. Queen Elizabeth II opened it in 1973, it became a UNESCO site in 2007, and Utzon won the Pritzker Prize in 2003.",
+  "t": 25,
+  "src": "https://en.wikipedia.org/wiki/Sydney_Opera_House"
+ },
+ {
+  "cat": "ENV",
+  "sec": "MCQ",
+  "q": "Frank Gehry's Guggenheim Museum Bilbao (1997), whose effect on the city gave rise to the phrase 'the Bilbao effect', is clad in —",
+  "opts": [
+   "titanium",
+   "copper",
+   "glass bricks",
+   "terracotta tiles"
+  ],
+  "ans": 0,
+  "exp": "Its curving walls are covered in titanium plates arranged like scales on a galvanised steel frame. It is often cited as a landmark of Deconstructivism.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Guggenheim_Museum_Bilbao"
+ },
+ {
+  "cat": "ENV",
+  "sec": "MCQ",
+  "q": "Who popularised the <b>geodesic dome</b> in the United States and received a US patent for it in 1954?",
+  "opts": [
+   "Walther Bauersfeld",
+   "Frei Otto",
+   "R. Buckminster Fuller",
+   "Eero Saarinen"
+  ],
+  "ans": 2,
+  "exp": "A geodesic dome is a thin shell of triangles that spreads stress across the whole structure. The first one was designed after the First World War by Walther Bauersfeld of Zeiss for a planetarium.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/Geodesic_dome"
+ },
+ {
+  "cat": "ENV",
+  "sec": "MCQ",
+  "q": "The <b>International Symbol of Access</b> (the wheelchair symbol), maintained as ISO 7001, was first designed in 1968 by —",
+  "opts": [
+   "Otl Aicher",
+   "Susanne Koefoed, a Danish design student",
+   "Gary Anderson",
+   "Henry Dreyfuss"
+  ],
+  "ans": 1,
+  "exp": "A circle for the head was added to Koefoed's design later. The symbol is maintained by a committee of Rehabilitation International; the Accessible Icon Project (2010) proposed a more active figure.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/International_Symbol_of_Access"
+ },
+ {
+  "cat": "ENV",
+  "sec": "MCQ",
+  "q": "<b>Hawa Mahal</b> in Jaipur (1799) has 953 small windows called jharokhas. What were they designed to do?",
+  "opts": [
+   "Serve as sighting slits for astronomical observation",
+   "Display the royal armoury to the public",
+   "Act as firing positions for the palace guard",
+   "Let royal women watch street life and festivals without being seen"
+  ],
+  "ans": 3,
+  "exp": "Built by Maharaja Sawai Pratap Singh and designed by Lal Chand Ustad in red and pink sandstone, its honeycomb façade let the royal ladies observe the street below unseen.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Hawa_Mahal"
+ },
+ {
+  "cat": "ENV",
+  "sec": "MCQ",
+  "q": "Which region is <b>World Design Capital 2026</b>, the first in Germany to hold the title from the World Design Organization?",
+  "opts": [
+   "Berlin",
+   "Munich",
+   "Hamburg",
+   "Frankfurt RheinMain"
+  ],
+  "ans": 3,
+  "exp": "Frankfurt RheinMain's programme theme is 'Design for Democracy. Atmospheres for a Better Life.'",
+  "t": 25,
+  "src": "https://wdo.org/frankfurt-rheinmain-celebrates-start-of-world-design-capital-year/"
+ },
+ {
+  "cat": "ENV",
+  "sec": "MCQ",
+  "q": "Otl Aicher designed a celebrated system of grid-based pictograms, with a bright colour palette, for —",
+  "opts": [
+   "the 1964 Tokyo Olympics",
+   "the 1972 Munich Olympics",
+   "the 1968 Mexico City Olympics",
+   "the 1984 Los Angeles Olympics"
+  ],
+  "ans": 1,
+  "exp": "Aicher, a co-founder of the Ulm School of Design, also shaped the corporate identities of Braun and Lufthansa and created the Rotis type family in 1988.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Otl_Aicher"
+ },
+ {
+  "cat": "GEN",
+  "sec": "MCQ",
+  "q": "Satyajit Ray's <b>Apu Trilogy</b> (1955–59) consists of Pather Panchali, Aparajito and —",
+  "opts": [
+   "Charulata",
+   "Jalsaghar",
+   "Apur Sansar",
+   "Nayak"
+  ],
+  "ans": 2,
+  "exp": "Pather Panchali won the Best Human Document award at Cannes in 1956. Ray received an honorary Academy Award and the Bharat Ratna in 1992.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Satyajit_Ray"
+ },
+ {
+  "cat": "GEN",
+  "sec": "MCQ",
+  "q": "Which was the first entirely computer-animated feature film?",
+  "opts": [
+   "Toy Story",
+   "Shrek",
+   "Antz",
+   "Finding Nemo"
+  ],
+  "ans": 0,
+  "exp": "Toy Story (1995), directed by John Lasseter, was also the first feature film from Pixar Animation Studios, made for Walt Disney Pictures.",
+  "t": 25,
+  "src": "https://en.wikipedia.org/wiki/Toy_Story"
+ },
+ {
+  "cat": "GEN",
+  "sec": "MCQ",
+  "q": "Which 1937 film was the first cel-animated feature film?",
+  "opts": [
+   "Fantasia",
+   "Snow White and the Seven Dwarfs",
+   "Pinocchio",
+   "Steamboat Willie"
+  ],
+  "ans": 1,
+  "exp": "Walt Disney began planning his first feature-length film in 1933. Snow White was also the first animated feature produced in the United States.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)"
+ },
+ {
+  "cat": "GEN",
+  "sec": "MSQ",
+  "q": "Which of these are among the twelve basic principles of animation set out by Frank Thomas and Ollie Johnston in <b>The Illusion of Life</b> (1981)?",
+  "opts": [
+   "Kerning",
+   "Anticipation",
+   "Squash and stretch",
+   "Rule of thirds"
+  ],
+  "ans": [
+   1,
+   2
+  ],
+  "exp": "The twelve include squash and stretch, anticipation, staging, straight-ahead and pose-to-pose, follow-through, slow in and slow out, arcs, secondary action, timing, exaggeration, solid drawing and appeal.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation"
+ },
+ {
+  "cat": "GEN",
+  "sec": "MCQ",
+  "q": "An animator draws more frames near the start and end of a movement and fewer in the middle, so the object seems to speed up and slow down naturally. Which principle is this?",
+  "opts": [
+   "Anticipation",
+   "Follow-through",
+   "Staging",
+   "Slow in and slow out"
+  ],
+  "ans": 3,
+  "exp": "Real objects take time to accelerate and decelerate, so extra drawings at the ends of an action make it look natural. Anticipation, by contrast, prepares the audience for an action.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation"
+ },
+ {
+  "cat": "GEN",
+  "sec": "MCQ",
+  "q": "Hayao Miyazaki's <b>Spirited Away</b> (2001), the first hand-drawn, non-English-language film to win the Oscar for Best Animated Feature, was made by which studio?",
+  "opts": [
+   "Studio Ghibli",
+   "Toei Animation",
+   "Madhouse",
+   "Kyoto Animation"
+  ],
+  "ans": 0,
+  "exp": "Spirited Away won the Academy Award at the 75th ceremony and shared the Golden Bear at the 2002 Berlin International Film Festival.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Spirited_Away"
+ },
+ {
+  "cat": "GEN",
+  "sec": "MCQ",
+  "q": "Known as the 'father of Indian animation', who co-directed the 1992 Indo-Japanese film <b>Ramayana: The Legend of Prince Rama</b> with Yugo Sako?",
+  "opts": [
+   "Anant Pai",
+   "Bhimsain Khurana",
+   "Ram Mohan",
+   "Satyajit Ray"
+  ],
+  "ans": 2,
+  "exp": "Ram Mohan began his career in 1956 at the government's Cartoon Films Unit under the Films Division and founded Ram Mohan Biographics in 1972.",
+  "t": 35,
+  "src": "https://animationmagazine.net/2019/10/ram-mohan-father-of-indian-animation-dies-at-88"
+ },
+ {
+  "cat": "GEN",
+  "sec": "MSQ",
+  "q": "In the Hornbostel–Sachs classification of musical instruments, which of these are <b>membranophones</b>?",
+  "opts": [
+   "Mridangam",
+   "Saraswati veena",
+   "Tabla",
+   "Bansuri"
+  ],
+  "ans": [
+   0,
+   2
+  ],
+  "exp": "Membranophones sound through a vibrating stretched membrane, like a drumhead. The bansuri, a flute, is an aerophone; the veena, with strings, is a chordophone. Hornbostel and Sachs published the system in 1914.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs"
+ },
+ {
+  "cat": "GEN",
+  "sec": "MSQ",
+  "q": "Which statements about the <b>Chhau</b> dance are correct?",
+  "opts": [
+   "Chhau was inscribed on UNESCO's Representative List of intangible heritage in 2010",
+   "Purulia and Seraikela Chhau are performed with masks",
+   "Mayurbhanj Chhau is performed without masks",
+   "Chhau is a classical dance form of Kerala"
+  ],
+  "ans": [
+   0,
+   1,
+   2
+  ],
+  "exp": "Chhau is a semi-classical dance with martial and folk roots. Its three styles are named after where they are performed: Purulia (West Bengal), Seraikela (Jharkhand) and Mayurbhanj (Odisha).",
+  "t": 45,
+  "src": "https://en.wikipedia.org/wiki/Chhau_dance"
+ },
+ {
+  "cat": "GEN",
+  "sec": "MCQ",
+  "q": "<b>Theyyam</b>, a ritual form in which the elaborately face-painted performer is believed to become the deity, belongs mainly to —",
+  "opts": [
+   "Bastar in Chhattisgarh",
+   "Majuli in Assam",
+   "North Malabar in Kerala",
+   "Saurashtra in Gujarat"
+  ],
+  "ans": 2,
+  "exp": "Theyyam is practised mainly in Kannur and Kasaragod districts. Its season begins in the Malayalam month of Thulam (October) and runs to about May.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Theyyam"
+ },
+ {
+  "cat": "GEN",
+  "sec": "MCQ",
+  "q": "<b>Yakshagana</b>, a theatre form combining dance, music, dialogue, costume and make-up, led by a singer-narrator called the bhagavata, belongs mainly to —",
+  "opts": [
+   "coastal Karnataka",
+   "Tamil Nadu",
+   "Assam",
+   "Punjab"
+  ],
+  "ans": 0,
+  "exp": "Yakshagana is performed in Dakshina Kannada, Udupi and Uttara Kannada (and Kasaragod in Kerala). Its northern style is called Badagu thittu and its southern style Thenku thittu.",
+  "t": 25,
+  "src": "https://en.wikipedia.org/wiki/Yakshagana"
+ },
+ {
+  "cat": "GEN",
+  "sec": "MCQ",
+  "q": "The Lumière brothers, whose Cinématographe could record, develop and project film, gave their first paid public screening on 28 December 1895 in —",
+  "opts": [
+   "Lyon",
+   "London",
+   "New York",
+   "Paris"
+  ],
+  "ans": 3,
+  "exp": "The screening was held at the Salon Indien du Grand Café in Paris. The brothers later launched the Autochrome colour photography process in 1907.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Auguste_and_Louis_Lumi%C3%A8re"
+ },
+ {
+  "cat": "GEN",
+  "sec": "MCQ",
+  "q": "<b>Naatu Naatu</b> from RRR, composed by M. M. Keeravani with lyrics by Chandrabose, won which award at the 95th Academy Awards (2023)?",
+  "opts": [
+   "Best Original Score",
+   "Best Original Song",
+   "Best Sound",
+   "Best Visual Effects"
+  ],
+  "ans": 1,
+  "exp": "It was the first Indian and first Asian song to win the Academy Award for Best Original Song, and the first Indian song to win the Golden Globe in that category.",
+  "t": 25,
+  "src": "https://en.wikipedia.org/wiki/Naatu_Naatu"
+ },
+ {
+  "cat": "GEN",
+  "sec": "MCQ",
+  "q": "Which dance tradition became the 15th element from India on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in December 2023?",
+  "opts": [
+   "Garba of Gujarat",
+   "Bihu of Assam",
+   "Lavani of Maharashtra",
+   "Ghoomar of Rajasthan"
+  ],
+  "ans": 0,
+  "exp": "Garba was inscribed at the 18th session of UNESCO's intergovernmental committee, held in Kasane, Botswana, in December 2023.",
+  "t": 30,
+  "src": "https://deshgujarat.com/2023/12/06/garba-of-gujarat-inscribed-in-unescos-intangible-cultural-heritage-list/"
+ },
+ {
+  "cat": "CRAFT",
+  "sec": "MSQ",
+  "q": "Madhubani (Mithila) painting has five recognised styles. Which of these are among them?",
+  "opts": [
+   "Kachni",
+   "Kalamkari",
+   "Bharni",
+   "Kohbar"
+  ],
+  "ans": [
+   0,
+   2,
+   3
+  ],
+  "exp": "The five styles are Bharni, Kachni, Tantrik, Godna and Kohbar. Artists use fingers, twigs, brushes, nib-pens and matchsticks with natural pigments. Kalamkari is a textile art of Andhra Pradesh.",
+  "t": 40,
+  "src": "https://en.wikipedia.org/wiki/Madhubani_art"
+ },
+ {
+  "cat": "CRAFT",
+  "sec": "MCQ",
+  "q": "Kalamkari has two main styles. How is the <b>Machilipatnam (Pedana)</b> style made?",
+  "opts": [
+   "By drawing freehand with a bamboo pen",
+   "By tying and dyeing the yarn before weaving",
+   "By block-printing the fabric with vegetable dyes",
+   "By embroidering over a painted outline"
+  ],
+  "ans": 2,
+  "exp": "Machilipatnam Kalamkari is vegetable-dyed block printing, while the Srikalahasti style is drawn freehand with a kalam (pen). Only natural dyes are used, with myrobalan and buffalo milk, and both styles are registered GIs.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/Kalamkari"
+ },
+ {
+  "cat": "CRAFT",
+  "sec": "MCQ",
+  "q": "Bidri artisans blacken the zinc-copper alloy so that its silver inlay stands out. What do they rub onto the heated surface?",
+  "opts": [
+   "Soot from oil lamps mixed with linseed oil",
+   "A paste of soil from the old Bidar fort mixed with ammonium chloride",
+   "Black lacquer made from tree resin",
+   "Charcoal dust mixed with egg white"
+  ],
+  "ans": 1,
+  "exp": "The soil comes from a 15th-century fort in Bidar and is mixed with ammonium chloride and water. The craft is usually traced to the Bahmani sultans and received GI registration in 2006.",
+  "t": 40,
+  "src": "https://en.wikipedia.org/wiki/Bidriware"
+ },
+ {
+  "cat": "CRAFT",
+  "sec": "MCQ",
+  "q": "In the <b>Kani</b> shawls of Kashmir, woven from pashmina on a handloom, the word 'kani' refers to —",
+  "opts": [
+   "the colour-coded pattern script that weavers follow",
+   "the fine wool of the Changthangi goat",
+   "the embroidery added after weaving",
+   "the small wooden spools that carry the coloured yarns"
+  ],
+  "ans": 3,
+  "exp": "Each kani carries one colour; weavers follow a colour code called the talim. The shawls come from the Kanihama area of the Kashmir Valley and hold a GI.",
+  "t": 40,
+  "src": "https://en.wikipedia.org/wiki/Kani_Shawl"
+ },
+ {
+  "cat": "CRAFT",
+  "sec": "MCQ",
+  "q": "<b>Paithani</b> silk-and-zari saris, known for peacock motifs on the pallu, take their name from Paithan. Which town in the same state is now their largest producer?",
+  "opts": [
+   "Ilkal",
+   "Chanderi",
+   "Maheshwar",
+   "Yeola"
+  ],
+  "ans": 3,
+  "exp": "Paithan is in Chhatrapati Sambhajinagar district of Maharashtra, and Yeola in Nashik district is now the largest maker. Paithani uses tapestry-style weft figuring and holds a GI.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/Paithani"
+ },
+ {
+  "cat": "CRAFT",
+  "sec": "MSQ",
+  "q": "Which of these handloom saris come from <b>Madhya Pradesh</b>?",
+  "opts": [
+   "Maheshwari",
+   "Paithani",
+   "Banarasi",
+   "Chanderi"
+  ],
+  "ans": [
+   0,
+   3
+  ],
+  "exp": "Chanderi saris use silk, cotton or silk-cotton with motifs such as coins; Maheshwari saris, from Maheshwar, developed under Ahilyabai Holkar and got a GI in 2010. Paithani is from Maharashtra and Banarasi from Varanasi.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/Maheshwari_saree"
+ },
+ {
+  "cat": "CRAFT",
+  "sec": "MSQ",
+  "q": "Which of these are recognised varieties of the <b>Banarasi</b> sari?",
+  "opts": [
+   "Katan (pure silk)",
+   "Shattir",
+   "Organza (Kora)",
+   "Kasavu"
+  ],
+  "ans": [
+   0,
+   1,
+   2
+  ],
+  "exp": "The four main Banarasi varieties are Katan, Organza (Kora), Georgette and Shattir; Banaras brocades and saris got GI protection in 2009. Kasavu is a Kerala handloom.",
+  "t": 40,
+  "src": "https://en.wikipedia.org/wiki/Banarasi_sari"
+ },
+ {
+  "cat": "CRAFT",
+  "sec": "MCQ",
+  "q": "<b>Kalighat painting</b> grew up in 19th-century Calcutta near the Kali temple. Besides gods and goddesses, its painters often satirised —",
+  "opts": [
+   "Rajput hunting parties",
+   "the westernised, newly rich 'babu'",
+   "Mughal court ceremonies",
+   "Maratha cavalry battles"
+  ],
+  "ans": 1,
+  "exp": "The patuas, scroll painters from rural Bengal, painted on imported mill-made paper; their caricatures mocked pretentious, westernised Bengali men.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/Kalighat_painting"
+ },
+ {
+  "cat": "CRAFT",
+  "sec": "MCQ",
+  "q": "<b>Pichwai</b> paintings of Nathdwara, Rajasthan, are hung behind the image of —",
+  "opts": [
+   "Jagannath",
+   "Vithoba",
+   "Shrinathji, a form of Krishna",
+   "Ganesha"
+  ],
+  "ans": 2,
+  "exp": "'Pichh' means back and 'wai' means hanging. The paintings belong to the Pushtimarg tradition founded by Vallabhacharya and also teach Krishna's stories to people who cannot read.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Pichhwai"
+ },
+ {
+  "cat": "CRAFT",
+  "sec": "MCQ",
+  "q": "<b>Phad</b>, a long painted cloth scroll of Rajasthan, is carried by Bhopa priest-singers as a mobile temple. Whose stories does it mostly tell?",
+  "opts": [
+   "The folk deities Pabuji and Devnarayan",
+   "Rama and Sita",
+   "Lord Jagannath",
+   "Radha and Krishna"
+  ],
+  "ans": 0,
+  "exp": "Phad painting was traditionally the work of the Joshi community; Shree Lal Joshi revitalised it and founded the Joshi Kala Kendra in 1960.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/Phad_painting"
+ },
+ {
+  "cat": "CRAFT",
+  "sec": "MCQ",
+  "q": "<b>Cheriyal</b> scroll paintings, made by Nakashi artists for the balladeers of the Kaki Padagollu community, come from which present-day state?",
+  "opts": [
+   "Odisha",
+   "Telangana",
+   "Karnataka",
+   "Maharashtra"
+  ],
+  "ans": 1,
+  "exp": "The scrolls unroll panel by panel 'like a film roll' as the story is sung. The tradition, now confined to Cheriyal, received GI status in 2008.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/Cheriyal_scroll_painting"
+ },
+ {
+  "cat": "CRAFT",
+  "sec": "MCQ",
+  "q": "The <b>Aranmula kannadi</b> of Kerala is —",
+  "opts": [
+   "a silvered glass mirror in a carved rosewood frame",
+   "a brass oil lamp used in temple festivals",
+   "a painted wooden mask used in ritual dance",
+   "a mirror cast from a metal alloy that reflects from its front surface"
+  ],
+  "ans": 3,
+  "exp": "The bronze (copper-tin) mirror avoids the double reflection of a glass mirror. Its origins are linked to the Aranmula Parthasarathy Temple, and it received a GI tag in 2005.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/Aranmula_kannadi"
+ },
+ {
+  "cat": "CRAFT",
+  "sec": "MCQ",
+  "q": "Toda embroidery (<b>pukhoor</b>), made by Toda women of the Nilgiris, typically uses which thread colours on white cotton?",
+  "opts": [
+   "Red and black",
+   "Gold and silver",
+   "Blue and yellow",
+   "White on white"
+  ],
+  "ans": 0,
+  "exp": "The embroidery is worked on Toda cloaks called pootkhuly and was registered as a GI product in 2013.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Toda_Embroidery"
+ },
+ {
+  "cat": "CRAFT",
+  "sec": "MCQ",
+  "q": "The terracotta <b>Bankura horse</b>, the logo of All India Handicrafts, is made in Panchmura village in —",
+  "opts": [
+   "Odisha",
+   "Jharkhand",
+   "West Bengal",
+   "Bihar"
+  ],
+  "ans": 2,
+  "exp": "'Bankura Panchmura Terracotta Craft' was registered as a Geographical Indication on 28 March 2018.",
+  "t": 25,
+  "src": "https://en.wikipedia.org/wiki/Bankura_horse"
+ },
+ {
+  "cat": "CRAFT",
+  "sec": "MCQ",
+  "q": "<b>Parchin kari</b>, the inlay of cut and polished coloured stones in marble seen on the Taj Mahal, is the Indian form of —",
+  "opts": [
+   "filigree",
+   "damascening",
+   "pietra dura",
+   "cloisonné enamel"
+  ],
+  "ans": 2,
+  "exp": "The technique first appeared in 16th-century Rome and matured in Florence; a pietra dura industry still flourishes in Agra.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Pietra_dura"
+ },
+ {
+  "cat": "ART",
+  "sec": "MCQ",
+  "q": "Which UNESCO World Heritage Site in Madhya Pradesh has prehistoric rock paintings, some dated to about 10,000 BCE?",
+  "opts": [
+   "Bhimbetka rock shelters",
+   "Udayagiri Caves",
+   "Badami cave temples",
+   "Elephanta Caves"
+  ],
+  "ans": 0,
+  "exp": "Bhimbetka, in Raisen district, became a World Heritage Site in 2003. The archaeologist V. S. Wakankar recognised its prehistoric importance and documented it in 1957.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Bhimbetka_rock_shelters"
+ },
+ {
+  "cat": "ART",
+  "sec": "MCQ",
+  "q": "The State Emblem of India, adopted on 26 January 1950, is adapted from —",
+  "opts": [
+   "the Didarganj Yakshi",
+   "the gateways of the Sanchi Stupa",
+   "the Konark Sun Temple",
+   "the Lion Capital of Ashoka at Sarnath"
+  ],
+  "ans": 3,
+  "exp": "The Mauryan capital (c. 250 BCE) has four lions back to back; the emblem shows three, with a wheel, a bull and a galloping horse on the abacus, and the motto Satyameva Jayate from the Mundaka Upanishad.",
+  "t": 25,
+  "src": "https://en.wikipedia.org/wiki/State_Emblem_of_India"
+ },
+ {
+  "cat": "ART",
+  "sec": "MCQ",
+  "q": "The Mathura school of sculpture, which flourished under the Kushans alongside the Greco-Buddhist art of Gandhara, is best known for its use of —",
+  "opts": [
+   "white marble",
+   "mottled red sandstone",
+   "black basalt",
+   "cast bronze"
+  ],
+  "ans": 1,
+  "exp": "Mathura's red sandstone statues, cut from stone quarried in the Mathura district, were admired and exported all over India.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Mathura_art"
+ },
+ {
+  "cat": "ART",
+  "sec": "MSQ",
+  "q": "Which statements about the <b>Kailasa temple</b> (Cave 16) at Ellora are correct?",
+  "opts": [
+   "It is a Buddhist prayer hall (chaitya)",
+   "It is dedicated to Shiva",
+   "It is generally attributed to the Rashtrakuta king Krishna I",
+   "It was carved out of a single rock"
+  ],
+  "ans": [
+   1,
+   2,
+   3
+  ],
+  "exp": "Kailasa, dating from the 8th century, is the largest of the 34 Hindu, Buddhist and Jain cave temples at Ellora, in Chhatrapati Sambhajinagar district of Maharashtra.",
+  "t": 40,
+  "src": "https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora"
+ },
+ {
+  "cat": "ART",
+  "sec": "MCQ",
+  "q": "<b>Bani Thani</b>, the painting often called the 'Indian Mona Lisa', belongs to which school of painting?",
+  "opts": [
+   "Kishangarh",
+   "Kangra",
+   "Basohli",
+   "Mewar"
+  ],
+  "ans": 0,
+  "exp": "It is attributed to Nihal Chand (c. 1750), working for the patron-king Sawant Singh. The Kishangarh school is known for its elongated figures, and Bani Thani appeared on an Indian stamp in 1973.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Bani_Thani"
+ },
+ {
+  "cat": "ART",
+  "sec": "MCQ",
+  "q": "<b>The Great Wave off Kanagawa</b> (c. 1831), the first print in the series Thirty-six Views of Mount Fuji, is by —",
+  "opts": [
+   "Hiroshige",
+   "Utamaro",
+   "Hokusai",
+   "Sesshū"
+  ],
+  "ans": 2,
+  "exp": "It is a ukiyo-e woodblock print. Its use of Prussian blue was new to Japanese prints, and such prints fed the Western craze known as Japonisme.",
+  "t": 25,
+  "src": "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa"
+ },
+ {
+  "cat": "ART",
+  "sec": "MSQ",
+  "q": "The Dada movement was born in 1916 at the Cabaret Voltaire in Zurich. Which of these artists were among its founding members?",
+  "opts": [
+   "Jean Arp",
+   "Pablo Picasso",
+   "Tristan Tzara",
+   "Hugo Ball"
+  ],
+  "ans": [
+   0,
+   2,
+   3
+  ],
+  "exp": "Hugo Ball and Emmy Hennings founded the Cabaret Voltaire; the other founding members included Tzara, Arp, Marcel Janco, Richard Huelsenbeck and Sophie Taeuber-Arp.",
+  "t": 40,
+  "src": "https://en.wikipedia.org/wiki/Cabaret_Voltaire_(Zurich)"
+ },
+ {
+  "cat": "ART",
+  "sec": "MCQ",
+  "q": "<b>The Scream</b> (1893), a key influence on Expressionism, was made by —",
+  "opts": [
+   "Egon Schiele",
+   "Edvard Munch",
+   "Ernst Ludwig Kirchner",
+   "Vincent van Gogh"
+  ],
+  "ans": 1,
+  "exp": "The Norwegian artist made two painted and two pastel versions as well as a lithograph. The first painted version is in the National Museum of Norway, Oslo.",
+  "t": 25,
+  "src": "https://en.wikipedia.org/wiki/The_Scream"
+ },
+ {
+  "cat": "ART",
+  "sec": "MCQ",
+  "q": "<b>Migrant Mother</b> (1936), a photograph that became a symbol of the Great Depression, was taken by —",
+  "opts": [
+   "Margaret Bourke-White",
+   "Walker Evans",
+   "Diane Arbus",
+   "Dorothea Lange"
+  ],
+  "ans": 3,
+  "exp": "Lange took it at a camp of pea pickers in Nipomo, California, while working for the Resettlement Administration (later the Farm Security Administration). The mother was identified in 1978 as Florence Owens Thompson.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Migrant_Mother"
+ },
+ {
+  "cat": "ART",
+  "sec": "MCQ",
+  "q": "Which Mexican painter, known for her many self-portraits and her use of Mexican folk culture, was married to the muralist Diego Rivera?",
+  "opts": [
+   "Georgia O'Keeffe",
+   "Tamara de Lempicka",
+   "Leonora Carrington",
+   "Frida Kahlo"
+  ],
+  "ans": 3,
+  "exp": "Kahlo married Rivera in 1929 and spent most of her life at La Casa Azul, her family home in Coyoacán, which is now a museum.",
+  "t": 25,
+  "src": "https://en.wikipedia.org/wiki/Frida_Kahlo"
+ },
+ {
+  "cat": "DES",
+  "sec": "MCQ",
+  "q": "Harry Beck's 1931 map of the London Underground changed transit mapping because it —",
+  "opts": [
+   "was the first transit map printed in full colour",
+   "showed the network as a diagram of straight lines, 45° angles and evenly spaced stations",
+   "showed every street above ground to scale",
+   "used a photograph of each station entrance"
+  ],
+  "ans": 1,
+  "exp": "Beck, an engineering draughtsman, reasoned that passengers cared about routes and changes, not true distances; the idea came to him while drawing an electrical circuit diagram. The map was published in 1933.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Harry_Beck"
+ },
+ {
+  "cat": "DES",
+  "sec": "MCQ",
+  "q": "The WWF panda logo (1961) was drawn by Sir Peter Scott, inspired by Chi-Chi at London Zoo. Why did the founders want an animal that worked in black and white?",
+  "opts": [
+   "Because black and white were the colours of the founders' flag",
+   "Because pandas were then the only endangered species",
+   "To make an impact in black and white and save money on printing",
+   "Because colour logos could not be trademarked"
+  ],
+  "ans": 2,
+  "exp": "WWF wanted a strong, recognisable symbol that would overcome language barriers: a beautiful, endangered, widely loved animal that also worked cheaply in black and white.",
+  "t": 30,
+  "src": "https://www.worldwildlife.org/about/history-of-wwfs-panda-logo/"
+ },
+ {
+  "cat": "DES",
+  "sec": "MCQ",
+  "q": "The FedEx wordmark (1994) by Lindon Leader of Landor Associates is famous for —",
+  "opts": [
+   "a right-pointing arrow in the negative space between the E and the x",
+   "a rainbow gradient across the letters",
+   "a globe formed by interlocking letters",
+   "letters drawn with a single continuous line"
+  ],
+  "ans": 0,
+  "exp": "The logo was designed in 1994, the year the company shortened its name from Federal Express to FedEx; the arrow is formed by the white space, not drawn.",
+  "t": 25,
+  "src": "https://en.wikipedia.org/wiki/FedEx"
+ },
+ {
+  "cat": "DES",
+  "sec": "MSQ",
+  "q": "Saul Bass, famous for the title sequences of Hitchcock's <b>Vertigo</b> and <b>Psycho</b>, also designed corporate logos. Which of these came from Bass's firm?",
+  "opts": [
+   "IBM",
+   "United Airlines",
+   "Nike",
+   "AT&T"
+  ],
+  "ans": [
+   1,
+   3
+  ],
+  "exp": "Bass's firm created logos for AT&T, United Airlines, Minolta and Kleenex. IBM's logo is by Paul Rand and Nike's Swoosh by Carolyn Davidson.",
+  "t": 40,
+  "src": "https://en.wikipedia.org/wiki/Saul_Bass"
+ },
+ {
+  "cat": "DES",
+  "sec": "MSQ",
+  "q": "From 1907 Peter Behrens designed AEG's emblem, products and Turbine Factory, often called the first corporate identity. Which future modernists worked in his office?",
+  "opts": [
+   "Walter Gropius",
+   "Ludwig Mies van der Rohe",
+   "Frank Lloyd Wright",
+   "Le Corbusier"
+  ],
+  "ans": [
+   0,
+   1,
+   3
+  ],
+  "exp": "Behrens' office trained Gropius, Mies and Le Corbusier. He was also a founding member of the Deutscher Werkbund (1907), which sought to unite craft with industrial mass production.",
+  "t": 40,
+  "src": "https://en.wikipedia.org/wiki/Peter_Behrens"
+ },
+ {
+  "cat": "DES",
+  "sec": "MCQ",
+  "q": "Edward Johnston's typeface for the London Underground (1916), commissioned by Frank Pick, is credited with originating which genre of type?",
+  "opts": [
+   "Geometric sans-serif",
+   "Humanist sans-serif",
+   "Slab serif",
+   "Blackletter"
+  ],
+  "ans": 1,
+  "exp": "Johnston's student Eric Gill worked on the typeface and later used it as a model for Gill Sans, released from 1928.",
+  "t": 40,
+  "src": "https://en.wikipedia.org/wiki/Johnston_(typeface)"
+ },
+ {
+  "cat": "DES",
+  "sec": "MCQ",
+  "q": "The Coca-Cola contour bottle (patented 1915) was designed by Earl R. Dean of the Root Glass Company. What was the brief?",
+  "opts": [
+   "The cheapest bottle to mass-produce",
+   "A bottle that could be refilled at home",
+   "A bottle shaped like the letter C",
+   "A bottle people could recognise even by touch in the dark"
+  ],
+  "ans": 3,
+  "exp": "The company wanted a bottle unlike any other drink bottle; Dean is said to have been inspired by a picture of a gourd-shaped cocoa pod in an encyclopedia.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/Contour_bottle"
+ },
+ {
+  "cat": "DES",
+  "sec": "MCQ",
+  "q": "Air India's <b>Maharajah</b> mascot, which first appeared in 1946, was the brainchild of —",
+  "opts": [
+   "Bobby Kooka, the airline's commercial director",
+   "the cartoonist R. K. Laxman",
+   "the adman Sylvester daCunha",
+   "Satyajit Ray at D. J. Keymer"
+  ],
+  "ans": 0,
+  "exp": "Kooka worked with the artist Umesh Rao of the agency J. Walter Thompson to develop the round-faced, moustached mascot.",
+  "t": 35,
+  "src": "https://airindia.com/in/en/newsroom/articles/air-india-maharaja-legacy.html"
+ },
+ {
+  "cat": "DES",
+  "sec": "MCQ",
+  "q": "The <b>Calico Museum of Textiles</b> in Ahmedabad (1949) was founded by —",
+  "opts": [
+   "Kamaladevi Chattopadhyay",
+   "Pupul Jayakar",
+   "Gira and Gautam Sarabhai",
+   "Charles and Ray Eames"
+  ],
+  "ans": 2,
+  "exp": "The Sarabhai siblings first housed the museum at the Calico Mills; Jawaharlal Nehru inaugurated it, and it is managed by the Sarabhai Foundation.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/Calico_Museum_of_Textiles"
+ },
+ {
+  "cat": "DES",
+  "sec": "MCQ",
+  "q": "The <b>Vespa</b> scooter (1946), whose name means 'wasp' in Italian, was designed for Piaggio by —",
+  "opts": [
+   "the car designer Giorgetto Giugiaro",
+   "the architect Gio Ponti",
+   "the aeronautical engineer Corradino D'Ascanio",
+   "the designer Ettore Sottsass"
+  ],
+  "ans": 2,
+  "exp": "D'Ascanio gave it a step-through frame instead of a tall centre section, and it was one of the first vehicles to use monocoque construction.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Vespa"
+ },
+ {
+  "cat": "CRAFT",
+  "sec": "MSQ",
+  "q": "Which statements about <b>Kasuti</b> embroidery are correct?",
+  "opts": [
+   "It is decorated with small mirrors stitched onto the cloth",
+   "It is stitched without knots so that both sides look alike",
+   "It is worked by counting each thread of the cloth",
+   "It is a folk embroidery of Karnataka"
+  ],
+  "ans": [
+   1,
+   2,
+   3
+  ],
+  "exp": "Kasuti uses four stitches, gavanthi, murgi, negi and menthi, and has GI protection.",
+  "t": 40,
+  "src": "https://en.wikipedia.org/wiki/Kasuti"
+ },
+ {
+  "cat": "CRAFT",
+  "sec": "MCQ",
+  "q": "<b>Jamdani</b>, a fine muslin whose motifs are added by hand on the loom with a supplementary weft, was recognised by UNESCO in 2013 as intangible heritage of which country?",
+  "opts": [
+   "Bangladesh",
+   "India",
+   "Pakistan",
+   "Sri Lanka"
+  ],
+  "ans": 0,
+  "exp": "Jamdani has long been woven around Dhaka, notably in Narayanganj district; weavers in West Bengal and Odisha also make it. In 2016 the Jamdani sari became Bangladesh's first GI product.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/Jamdani"
+ },
+ {
+  "cat": "CRAFT",
+  "sec": "MSQ",
+  "q": "Which statements about the <b>Baluchari</b> sari, made today in and around Bishnupur, are correct?",
+  "opts": [
+   "Its anchal (pallu) often shows scenes from the Mahabharata and Ramayana",
+   "It is tie-dyed after weaving",
+   "It is a registered GI of West Bengal",
+   "It is woven mainly in silk"
+  ],
+  "ans": [
+   0,
+   2,
+   3
+  ],
+  "exp": "Bishnupur, in Bankura district, is now the only home of authentic Baluchari; the artist Subho Thakur worked to revive the craft, and it became a GI in 2011.",
+  "t": 40,
+  "src": "https://en.wikipedia.org/wiki/Baluchari_sari"
+ },
+ {
+  "cat": "CRAFT",
+  "sec": "MCQ",
+  "q": "<b>Kota Doria</b> of Rajasthan, a light fabric of cotton and silk, is recognised by —",
+  "opts": [
+   "a diamond pattern dyed into the yarn before weaving",
+   "borders studded with small mirrors",
+   "diagonal tie-dyed wave stripes",
+   "a chequered pattern of tiny woven squares called khat"
+  ],
+  "ans": 3,
+  "exp": "Kota Doria is handwoven on pit looms in Kaithoon near Kota, and a genuine sari carries the GI mark woven into one corner.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Kota_Doria"
+ },
+ {
+  "cat": "CRAFT",
+  "sec": "MSQ",
+  "q": "Which statements about <b>Bagh print</b> are correct?",
+  "opts": [
+   "It is painted freehand with a bamboo pen",
+   "It comes from Bagh in Dhar district, Madhya Pradesh",
+   "It is hand-block printed in mainly red and black on a white ground",
+   "It is made by tying the cloth before dyeing"
+  ],
+  "ans": [
+   1,
+   2
+  ],
+  "exp": "Bagh print uses carved wooden blocks and natural dyes; the nearby Bagh River supplies water for washing and dyeing. The Chhipa printers of the Khatri community practise it, and it got a GI tag in 2008.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/Bagh_print"
+ },
+ {
+  "cat": "CRAFT",
+  "sec": "MCQ",
+  "q": "<b>Tarakasi</b>, a craft of Cuttack in Odisha, is —",
+  "opts": [
+   "bell-metal casting",
+   "silver filigree work",
+   "lacquered wood turning",
+   "coloured stone inlay in marble"
+  ],
+  "ans": 1,
+  "exp": "Tarakasi is fine silver filigree, in which thin silver wire is shaped into delicate patterns; Cuttack is its centre.",
+  "t": 25,
+  "src": "https://en.wikipedia.org/wiki/Tarakasi"
+ },
+ {
+  "cat": "CRAFT",
+  "sec": "MCQ",
+  "q": "The <b>Chamba Rumal</b> of Himachal Pradesh, an embroidered square often given at weddings, is worked in a double satin stitch (dohara tanka) so that —",
+  "opts": [
+   "the design looks the same on both faces of the cloth",
+   "the threads shine under lamplight",
+   "the cloth can be washed without fading",
+   "small mirrors can be held in place"
+  ],
+  "ans": 0,
+  "exp": "Its themes draw on Chamba miniature painting, part of the Pahari tradition. The Chamba Rumal was registered as a GI in 2007.",
+  "t": 40,
+  "src": "https://en.wikipedia.org/wiki/Chamba_Rumal"
+ },
+ {
+  "cat": "CRAFT",
+  "sec": "MCQ",
+  "q": "<b>Manjusha</b> art of Bhagalpur, Bihar, sometimes called 'snake painting', is based on the folk tale of —",
+  "opts": [
+   "Pabuji and his mare",
+   "Heer and Ranjha",
+   "Bihula and the snake goddess Bishahari",
+   "Radha and Krishna"
+  ],
+  "ans": 2,
+  "exp": "Manjusha comes from the old Anga region, especially Bhagalpur, and is painted in just three colours.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/Manjusha_Art"
+ },
+ {
+  "cat": "CRAFT",
+  "sec": "MCQ",
+  "q": "<b>Kolhapuri chappals</b>, which have had a GI tag since 2019, drew worldwide attention in 2025 when —",
+  "opts": [
+   "UNESCO listed them as intangible heritage",
+   "Prada showed similar sandals without crediting their Indian origin",
+   "they became the official footwear of Parliament staff",
+   "a sportswear brand bought rights to the GI name"
+  ],
+  "ans": 1,
+  "exp": "The GI covers districts such as Kolhapur, Sangli, Satara and Solapur. After the backlash, Prada acknowledged the Indian inspiration; the chappals are traditionally hand-made from buffalo hide tanned with vegetable dyes, without nails.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Kolhapuri_chappal"
+ },
+ {
+  "cat": "CRAFT",
+  "sec": "MCQ",
+  "q": "The <b>Thanjavur doll</b>, a terracotta roly-poly toy from Tamil Nadu, keeps rocking without toppling over because —",
+  "opts": [
+   "a spring is hidden in its neck",
+   "its head is filled with sand",
+   "it rests on a curved bamboo stand",
+   "its weight and centre of gravity are concentrated at its base"
+  ],
+  "ans": 3,
+  "exp": "With the centre of gravity at the bottom-most point, the doll rocks slowly and steadily. It was recognised as a Geographical Indication in 2008–09.",
+  "t": 25,
+  "src": "https://en.wikipedia.org/wiki/Thanjavur_doll"
+ },
+ {
+  "cat": "CRAFT",
+  "sec": "MCQ",
+  "q": "<b>Thewa</b> jewellery of Pratapgarh, Rajasthan, is made by —",
+  "opts": [
+   "setting uncut diamonds in gold foil",
+   "inlaying mother-of-pearl in lacquer",
+   "twisting silver wire into lace-like patterns",
+   "fusing finely worked sheet gold onto molten glass"
+  ],
+  "ans": 3,
+  "exp": "Thewa was developed in 1767 by Nathu ji Soni, and the technique has stayed within his descendants, who call themselves Raj-Sonis.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/Thewa"
+ },
+ {
+  "cat": "CRAFT",
+  "sec": "MSQ",
+  "q": "Which statements about the black pottery of <b>Nizamabad</b> (Azamgarh, Uttar Pradesh) are correct?",
+  "opts": [
+   "It is coloured with a cobalt-blue glaze",
+   "It is shaped from black serpentine stone without a wheel",
+   "Grooves in the pots are filled with a silvery powder of zinc and mercury",
+   "Its shiny black surface comes from smoke-firing with rice husks in closed kilns"
+  ],
+  "ans": [
+   2,
+   3
+  ],
+  "exp": "Lead or tin amalgams are also used for the silvery patterns. Nizamabad black pottery was registered for a GI tag in December 2015.",
+  "t": 40,
+  "src": "https://en.wikipedia.org/wiki/Nizamabad_black_clay_pottery"
+ },
+ {
+  "cat": "CRAFT",
+  "sec": "MCQ",
+  "q": "The name <b>zardozi</b>, for heavy metal-thread embroidery on silk, satin or velvet, comes from Persian words meaning —",
+  "opts": [
+   "mirror and thread",
+   "gold and sewing",
+   "silk and dye",
+   "flower and leaf"
+  ],
+  "ans": 1,
+  "exp": "'Zar' means gold and 'dozi' means sewing. Zardozi centres include Lucknow, Hyderabad, Bhopal and Agra, and Lucknow zardozi received GI registration in 2013.",
+  "t": 25,
+  "src": "https://en.wikipedia.org/wiki/Zardozi"
+ },
+ {
+  "cat": "CRAFT",
+  "sec": "MCQ",
+  "q": "In the <b>Ilkal</b> sari of Karnataka, the body warp is joined to the pallu warp by a technique known locally as —",
+  "opts": [
+   "kondi",
+   "korvai",
+   "tope teni",
+   "jala"
+  ],
+  "ans": 2,
+  "exp": "Ilkal is a town in Bagalkot district. The separate kondi technique inserts the weft with three shuttles, and the pallu is usually red silk with white patterns.",
+  "t": 40,
+  "src": "https://en.wikipedia.org/wiki/Ilkal_saree"
+ },
+ {
+  "cat": "CRAFT",
+  "sec": "MCQ",
+  "q": "<b>Sankheda</b> furniture of Gujarat is —",
+  "opts": [
+   "teak furniture decorated with tinfoil patterns under clear lacquer",
+   "walnut furniture carved with chinar leaves",
+   "rosewood furniture inlaid with ivory",
+   "bamboo furniture woven with cane"
+  ],
+  "ans": 0,
+  "exp": "It is named after Sankheda village, about 45 km from Vadodara, and was registered as a Geographical Indication in 2007.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Sankheda_furniture"
+ },
+ {
+  "cat": "ENV",
+  "sec": "MSQ",
+  "q": "The <b>Eastgate Centre</b> (1996), designed by Mick Pearce, is a classic case of biomimicry in architecture. Which statements about it are correct?",
+  "opts": [
+   "It was designed by Norman Foster",
+   "Its passive cooling was inspired by the way termite mounds keep a steady temperature",
+   "It is in Harare, Zimbabwe",
+   "It is cooled by a large central air-conditioning plant"
+  ],
+  "ans": [
+   1,
+   2
+  ],
+  "exp": "Passively cooled, Eastgate uses about 10% of the energy of a conventionally cooled building of similar size; skipping imported air conditioning saved $3.5 million.",
+  "t": 40,
+  "src": "https://en.wikipedia.org/wiki/Eastgate_Centre,_Harare"
+ },
+ {
+  "cat": "GEN",
+  "sec": "MSQ",
+  "q": "Which statements about <b>The Elephant Whisperers</b> are correct?",
+  "opts": [
+   "It was directed by Kartiki Gonsalves",
+   "It is set in Kaziranga National Park, Assam",
+   "It won the Academy Award for Best Documentary Short Film at the 95th Oscars",
+   "It won the Oscar for Best Documentary Feature"
+  ],
+  "ans": [
+   0,
+   2
+  ],
+  "exp": "Produced by Guneet Monga and Achin Jain, it follows a Kattunayakan couple caring for an orphaned elephant in Mudumalai National Park, and was the first Indian film to win in its category.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/The_Elephant_Whisperers"
+ }
+]

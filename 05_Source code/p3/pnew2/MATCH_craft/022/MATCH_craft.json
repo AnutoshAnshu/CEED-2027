@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "CRAFT",
+ "q": "Match each craft with the state it is most associated with.<br><b>P</b> Phad painting<br><b>Q</b> Kondapalli toys<br><b>R</b> Pithora painting<br><b>S</b> Phulkari<br><b>i</b> Rajasthan<br><b>ii</b> Gujarat<br><b>iii</b> Punjab<br><b>iv</b> Andhra Pradesh",
+ "figs": [],
+ "ans": 0,
+ "exp": "Phad painting: Rajasthan; Kondapalli toys: Andhra Pradesh; Pithora painting: Gujarat; Phulkari: Punjab. Fix the pairs you are surest of first; that usually leaves only one option.",
+ "t": 50,
+ "opts_txt": [
+  "P\u2013i, Q\u2013iv, R\u2013ii, S\u2013iii",
+  "P\u2013iv, Q\u2013i, R\u2013ii, S\u2013iii",
+  "P\u2013iv, Q\u2013iii, R\u2013ii, S\u2013i",
+  "P\u2013iv, Q\u2013ii, R\u2013i, S\u2013iii"
+ ],
+ "id": "MATCH_craft"
+}

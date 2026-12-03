@@ -1,0 +1,3807 @@
+[
+ {
+  "cat": "MAT",
+  "sec": "MSQ",
+  "q": "Which of these products are commonly made by <b>rotational moulding</b>?",
+  "opts": [
+   "Playground slides",
+   "LEGO bricks",
+   "PET bottle preforms",
+   "Kayak hulls"
+  ],
+  "ans": [
+   0,
+   3
+  ],
+  "exp": "Rotomoulding suits large, hollow, low-to-medium volume parts such as tanks, kayaks and slides. Small precise parts like LEGO bricks and preforms are injection moulded.",
+  "t": 40,
+  "src": "https://en.wikipedia.org/wiki/Rotational_molding"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "LEGO bricks must be made in huge numbers with very consistent dimensions so they clutch reliably. The process used is:",
+  "opts": [
+   "Injection moulding of ABS",
+   "Slip casting",
+   "Rotational moulding of PE",
+   "Vacuum forming of ABS sheet"
+  ],
+  "ans": 0,
+  "exp": "Injection moulding forces molten thermoplastic into precision steel moulds at high pressure, giving repeatable, tight-tolerance parts at very low cost per piece once the expensive tool is made.",
+  "t": 30,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "The ubiquitous one-piece 'monobloc' plastic garden chair is made by:",
+  "opts": [
+   "Welding together extruded PVC tubes",
+   "Thermoforming a polystyrene sheet",
+   "Rotational moulding polyethylene",
+   "Injection moulding polypropylene in a single shot"
+  ],
+  "ans": 3,
+  "exp": "Monobloc chairs are injection moulded as one piece from polypropylene, usually with the gate in the seat so the melt can flow to the legs; one tool makes the whole chair with no assembly.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Monobloc_(chair)"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "An aluminium sliding-window section has hollow chambers and grooves running along its whole length, with an identical cross-section throughout. It was made by:",
+  "opts": [
+   "Deep drawing",
+   "Closed-die forging",
+   "Hot extrusion of an aluminium billet through a shaped die",
+   "Sand casting"
+  ],
+  "ans": 2,
+  "exp": "Aluminium extrudes well: a heated billet is pushed through a die (with mandrels for hollow chambers) to make long profiles of any constant section, which suits window frames, rails and heat sinks.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Thin polyethylene carry bags and cling film are produced by which process?",
+  "opts": [
+   "Blown film extrusion",
+   "Injection moulding",
+   "Dip moulding",
+   "Rotational moulding"
+  ],
+  "ans": 0,
+  "exp": "Molten PE is extruded through a ring-shaped die and inflated into a large thin-walled bubble, which is cooled, flattened and slit or sealed into film and bags.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MSQ",
+  "q": "Compared with casting, which are genuine advantages of <b>forging</b> a crankshaft?",
+  "opts": [
+   "Continuous grain flow that follows the part's contour",
+   "Higher toughness and fatigue resistance",
+   "Easy production of intricate internal cavities",
+   "Lower die cost for one-off parts"
+  ],
+  "ans": [
+   0,
+   1
+  ],
+  "exp": "Forging deforms solid metal, improving grain structure and strength. It cannot make internal cavities (casting can), and forging dies are expensive, so it pays off only at volume.",
+  "t": 50,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "The seamless body of an aluminium drinks can (base and wall in one piece) is formed by:",
+  "opts": [
+   "Metal spinning on a lathe",
+   "Rolling a sheet into a tube and seam-welding it",
+   "Deep drawing a cup, then wall ironing to thin and lengthen it",
+   "Pressure die casting"
+  ],
+  "ans": 2,
+  "exp": "A disc is drawn into a shallow cup, then forced through ironing rings that thin the wall and make it taller; the lid is a separate end seamed on later. Rolled and welded tubes are used for three-piece food tins.",
+  "t": 45,
+  "src": "https://patents.google.com/patent/US10807140"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MSQ",
+  "q": "Which are inherent limitations of <b>vacuum forming</b>?",
+  "opts": [
+   "It cannot make closed hollow forms such as bottles",
+   "It needs hardened steel tools costlier than injection moulds",
+   "Only the surface in contact with the mould is accurately defined",
+   "The sheet thins at deep corners and draws"
+  ],
+  "ans": [
+   0,
+   2,
+   3
+  ],
+  "exp": "Vacuum forming stretches a sheet over one mould face, so wall thickness varies and only one side is controlled; it makes open shells, not closed hollows. Its tooling is cheap, which is its main appeal.",
+  "t": 55,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Apple's 'unibody' aluminium laptop enclosure is made by:",
+  "opts": [
+   "Deep drawing aluminium sheet",
+   "Pressure die casting",
+   "Sand casting",
+   "CNC machining a single block of aluminium"
+  ],
+  "ans": 3,
+  "exp": "Machining the shell from one solid piece gives a rigid, precise housing with no joints; it costs more per part, and the swarf (chips) is recycled.",
+  "t": 35,
+  "src": "https://www.apple.com/newsroom/2008/10/14New-MacBook-Family-Redefines-Notebook-Design/"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "A dental lab must make a different, patient-specific mould every fortnight for clear aligners. The most practical way to make each unique mould is:",
+  "opts": [
+   "3D printing (additive manufacturing)",
+   "Pressure die casting",
+   "Injection moulding with steel tools",
+   "Drop forging"
+  ],
+  "ans": 0,
+  "exp": "When every part is different, 3D printing needs no tooling and builds directly from a CAD file; the aligner sheet is then thermoformed over the printed model.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Which 3D printing process fuses nylon powder with a laser and needs no separate support structures, because the unfused powder supports the part as it builds?",
+  "opts": [
+   "Stereolithography (SLA)",
+   "Fused deposition modelling (FDM)",
+   "Selective laser sintering (SLS)",
+   "Laminated object manufacturing"
+  ],
+  "ans": 2,
+  "exp": "In SLS each layer of powder is sintered by a laser and the loose powder around the part acts as support. FDM and SLA usually need printed supports for overhangs.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Michael Thonet's No. 14 café chair (1859) is known for curved frame members made by:",
+  "opts": [
+   "Moulding plywood veneers",
+   "Pressure die casting aluminium",
+   "Steam bending solid beechwood in moulds",
+   "Lathe turning"
+  ],
+  "ans": 2,
+  "exp": "Steam softens the wood's lignin so solid rods can be bent around forms and dried to hold their shape. Few parts and few joints made the chair cheap to make and ship flat.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/No._14_chair"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "A bell-shaped aluminium pendant lamp shade can be formed cheaply in small batches by pressing a rotating metal disc over a form on a lathe. This process is:",
+  "opts": [
+   "Pressure die casting",
+   "Profile extrusion",
+   "Drop forging",
+   "Metal spinning"
+  ],
+  "ans": 3,
+  "exp": "Metal spinning uses a simple wooden or steel mandrel, so tooling is cheap, but it is limited to axially symmetric shapes such as shades, bowls and bells.",
+  "t": 35,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "A boatyard makes a few large fibreglass boat hulls each month. The usual process is:",
+  "opts": [
+   "Hand lay-up of glass-fibre mat with polyester resin in an open mould",
+   "Extrusion blow moulding",
+   "Pressure die casting",
+   "Injection moulding"
+  ],
+  "ans": 0,
+  "exp": "Open-mould hand lay-up (contact moulding) needs only one cheap mould, which suits large parts in small numbers; layers of glass fibre are wetted with resin and left to cure.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Grey egg trays and protective inserts for electronics are often made from recycled paper by:",
+  "opts": [
+   "Moulded pulp: fibre slurry is drawn onto a mesh mould by vacuum and then dried",
+   "Foaming expanded polystyrene beads with steam",
+   "Injection moulding polypropylene",
+   "Rotational moulding polyethylene"
+  ],
+  "ans": 0,
+  "exp": "Moulded pulp turns waste paper into cushioning packaging that is recyclable and compostable, a common replacement for EPS foam.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "A start-up needs only 200 sealed, hollow 60-litre polyethylene floats for a floating jetty. Which process gives the lowest tooling cost for this part?",
+  "opts": [
+   "Injection moulding",
+   "Pressure die casting",
+   "Rotational moulding",
+   "CNC milling from solid"
+  ],
+  "ans": 2,
+  "exp": "Rotomoulding makes closed hollow parts in one piece with cheap, low-pressure moulds, which suits low volumes. Injection moulding cannot make a closed hollow in one piece, and its tools are very expensive.",
+  "t": 60,
+  "src": "https://en.wikipedia.org/wiki/Rotational_molding"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Small circular marks on the hidden inner face of an injection-moulded part are usually:",
+  "opts": [
+   "Sink marks",
+   "Weld lines",
+   "Flash",
+   "Ejector pin marks"
+  ],
+  "ans": 3,
+  "exp": "Ejector pins push the cooled part out of the mould. Designers place them on non-visible faces because they leave small round witness marks.",
+  "t": 35,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Long-span overhead power lines usually use aluminium conductors (often steel-reinforced) rather than copper because:",
+  "opts": [
+   "Aluminium conducts better than copper for the same cross-section",
+   "Aluminium is magnetic, which reduces losses",
+   "Aluminium carries more current per kilogram, so spans and towers can be lighter",
+   "Aluminium never forms an oxide layer"
+  ],
+  "ans": 2,
+  "exp": "Copper conducts better by volume, but aluminium is about a third as dense, so it gives more conductance per unit weight; a steel core adds tensile strength.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "A glass baking dish must go straight from the fridge into a hot oven without cracking. The most suitable glass is:",
+  "opts": [
+   "Borosilicate glass, because of its low coefficient of thermal expansion",
+   "Ordinary soda-lime window glass",
+   "Acrylic (PMMA)",
+   "Lead crystal glass"
+  ],
+  "ans": 0,
+  "exp": "Thermal shock cracks glass when one region expands more than another. Borosilicate expands little with temperature, so the stresses stay low.",
+  "t": 35,
+  "src": "https://en.wikipedia.org/wiki/Borosilicate_glass"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "The cover glass of many smartphones (e.g., Gorilla Glass) is strengthened by:",
+  "opts": [
+   "Anodising the glass",
+   "Sandblasting the surface",
+   "Annealing slowly to remove all stresses",
+   "Ion exchange: a molten potassium-salt bath swaps smaller sodium ions for larger potassium ions, putting the surface in compression"
+  ],
+  "ans": 3,
+  "exp": "The larger potassium ions crowd into the surface and create a compressive layer that cracks must overcome before they can grow. This is called chemical strengthening.",
+  "t": 50,
+  "src": "https://csmedia.corning.com/worldwide/en/innovation/the-glass-age/science-of-glass/how-it-works-strengthening-glass.html"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MSQ",
+  "q": "Why is cork a good material for wine stoppers?",
+  "opts": [
+   "Its cells contain suberin, making it largely impermeable to liquids",
+   "It is harvested from the bark of the cork oak without felling the tree",
+   "It is the best heat conductor among natural materials",
+   "It is compressible and springs back to seal the bottle neck"
+  ],
+  "ans": [
+   0,
+   1,
+   3
+  ],
+  "exp": "Cork's gas-filled honeycomb cells make it light, compressible and resilient, and suberin makes it water-resistant. The bark is stripped about every nine years and regrows.",
+  "t": 50,
+  "src": "https://www.amorim.com/en/cork/what-is-it/"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Titanium alloys are preferred for bone screws and hip implants mainly because they are:",
+  "opts": [
+   "Biocompatible, corrosion-resistant and strong for their weight",
+   "The best electrical conductors",
+   "Strongly magnetic, which helps imaging",
+   "The cheapest structural metals"
+  ],
+  "ans": 0,
+  "exp": "Titanium forms a stable oxide layer, so the body tolerates it and it does not corrode. It is also strong and fairly light, and it is not ferromagnetic.",
+  "t": 35,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "A municipality wants outdoor benches for a seaside promenade that need minimal maintenance and are recyclable at end of life. The best frame material among these is:",
+  "opts": [
+   "Unpainted mild steel",
+   "MDF board",
+   "Untreated pine",
+   "Marine-grade (316) stainless steel"
+  ],
+  "ans": 3,
+  "exp": "Grade 316 contains molybdenum, which improves resistance to chloride (salt) corrosion, and stainless steel is fully recyclable. Mild steel rusts quickly by the sea, and pine and MDF rot or swell.",
+  "t": 55,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Which polymer among these is best suited to an injection-moulded electric kettle body that must tolerate boiling water and be food-safe and low-cost?",
+  "opts": [
+   "Low-density polyethylene (LDPE)",
+   "PVC",
+   "Polypropylene (PP)",
+   "Polystyrene (PS)"
+  ],
+  "ans": 2,
+  "exp": "PP keeps its shape at around 100 °C, resists chemicals and is cheap. PS and LDPE soften near boiling temperatures, and PVC is unsuitable for hot food contact.",
+  "t": 50,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Why should the grain of a wooden chair leg run along the length of the leg?",
+  "opts": [
+   "Grain direction affects only colour, not strength",
+   "Wood is much stronger along the grain; short grain across a thin section snaps easily",
+   "It makes the leg lighter",
+   "Cross-grain parts glue better"
+  ],
+  "ans": 1,
+  "exp": "Wood is anisotropic: its fibres carry load along their length. Where the grain runs across a slender part ('short grain'), it can split under load.",
+  "t": 35,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Which engineered board has a uniform, grain-free core that routs into clean profiles and paints smoothly, but swells if it gets wet and holds screws poorly in its edges?",
+  "opts": [
+   "OSB (oriented strand board)",
+   "Marine plywood",
+   "Blockboard",
+   "MDF (medium-density fibreboard)"
+  ],
+  "ans": 3,
+  "exp": "MDF is made of fine wood fibres bonded with resin, so it has no grain or voids. The same structure makes it weak in its edges and sensitive to moisture.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Recycling aluminium needs roughly what share <b>less</b> energy than making primary aluminium from ore?",
+  "opts": [
+   "About 10% less",
+   "About 25% less",
+   "About 50% less",
+   "About 95% less"
+  ],
+  "ans": 3,
+  "exp": "Remelting scrap avoids the very energy-intensive electrolytic smelting of alumina, saving about 95% of the energy. That is why recycled aluminium is so valuable.",
+  "t": 30,
+  "src": "https://international-aluminium.org/landing/aluminium-recycling-saves-95-of-the-energy-needed-for-primary-aluminium-production/"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "A plastic food container has the number <b>5</b> inside the chasing-arrows triangle. It is made of:",
+  "opts": [
+   "PVC",
+   "Polypropylene (PP)",
+   "HDPE",
+   "PET"
+  ],
+  "ans": 1,
+  "exp": "Resin identification codes: 1 PET, 2 HDPE, 3 PVC, 4 LDPE, 5 PP, 6 PS, 7 other.",
+  "t": 25,
+  "src": "https://orf.od.nih.gov/EnvironmentalProtection/WasteDisposal/Pages/PlasticResinCodes.aspx"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "A juice carton is hard to recycle in an ordinary paper mill mainly because:",
+  "opts": [
+   "It contains no paper fibre",
+   "It is made entirely of PVC",
+   "It bonds paperboard with thin layers of polyethylene and aluminium foil that must be separated",
+   "It is a cured thermoset"
+  ],
+  "ans": 2,
+  "exp": "Aseptic cartons are mostly paperboard (around 70%) laminated with polymer and a thin foil barrier. These multi-material laminates need special facilities to separate.",
+  "t": 40,
+  "src": "https://www.tetrapak.com/en-in/solutions/packaging/packaging-material"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "A café switches to PLA cups labelled 'compostable'. What is generally true of PLA?",
+  "opts": [
+   "It needs industrial composting conditions and breaks down very slowly in home compost or the sea",
+   "It is identical to PET and can be recycled with it without problems",
+   "It is a metal-based bioplastic",
+   "It dissolves in rainwater within days"
+  ],
+  "ans": 0,
+  "exp": "PLA is made from plant sugars but degrades reliably only at the high, controlled temperatures of industrial composting. In PET recycling streams it is a contaminant.",
+  "t": 45,
+  "src": "https://www.rsc.org/globalassets/22-new-perspectives/sustainability/progressive-plastics/explainers/rsc-explainer-2---compostable-and-biodegradable-plastics.pdf"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MSQ",
+  "q": "Which choices make a product easier to <b>disassemble and recycle</b>?",
+  "opts": [
+   "Using mono-material parts where possible",
+   "Using snap-fits or screws instead of permanent adhesives",
+   "Permanently over-moulding two incompatible plastics together",
+   "Marking plastic parts with their resin codes"
+  ],
+  "ans": [
+   0,
+   1,
+   3
+  ],
+  "exp": "Reversible joints, labelled materials and fewer material types make sorting simpler. Bonding incompatible materials together creates mixed waste that is hard to separate.",
+  "t": 50,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "A designer wants to replace expanded-polystyrene protective inserts with a material grown into shape that can be composted at end of life. The best option is:",
+  "opts": [
+   "Mycelium-bound agricultural waste",
+   "ABS foam",
+   "PVC foam board",
+   "Rigid polyurethane foam"
+  ],
+  "ans": 0,
+  "exp": "Fungal mycelium grown on crop waste such as husks binds it into a moulded, lightweight cushioning part that can biodegrade, unlike petroleum-based foams.",
+  "t": 40,
+  "src": "https://ellenmacarthurfoundation.org/circular-examples/packaging-from-mushroom-plastic-ecovative"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Per kilogram, which of these materials typically has the <b>highest embodied energy</b>?",
+  "opts": [
+   "Recycled glass cullet",
+   "Sawn timber",
+   "Primary aluminium",
+   "Concrete"
+  ],
+  "ans": 2,
+  "exp": "Smelting aluminium from bauxite takes huge amounts of electricity, so primary aluminium's embodied energy is many times that of timber, glass or concrete. Recycling it cuts this sharply.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MSQ",
+  "q": "Which strategies reduce the environmental impact of an injection-moulded plastic product?",
+  "opts": [
+   "Adding a metallic spray paint to a polypropylene part",
+   "Designing it so worn parts can be replaced or repaired",
+   "Using post-consumer recycled resin",
+   "Lightweighting with thinner walls stiffened by ribs"
+  ],
+  "ans": [
+   1,
+   2,
+   3
+  ],
+  "exp": "Using less material, recycled feedstock and longer life all cut impact. Paint coatings contaminate the plastic and make recycling harder.",
+  "t": 50,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "A projecting tongue on the end of a chair rail fits snugly into a rectangular hole cut into the leg. This joint is a:",
+  "opts": [
+   "Dovetail",
+   "Mortise and tenon",
+   "Finger (box) joint",
+   "Biscuit joint"
+  ],
+  "ans": 1,
+  "exp": "The tenon (tongue) fits into the mortise (hole); the large gluing area and mechanical fit make it a strong frame joint for chairs and tables.",
+  "t": 30,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "The thousands of small circular weld spots joining overlapping steel sheets of a car body are made by:",
+  "opts": [
+   "Riveting",
+   "Resistance spot welding",
+   "Brazing",
+   "Soldering"
+  ],
+  "ans": 1,
+  "exp": "Copper electrodes clamp the sheets and pass a high current; resistance heating melts a small nugget where the sheets touch. It is fast and easy to automate with robots.",
+  "t": 35,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Two halves of a thermoplastic toy housing are joined in about a second by high-frequency vibration that melts the plastic at the contact ridges. This is:",
+  "opts": [
+   "Resistance spot welding",
+   "Ultrasonic welding",
+   "TIG welding",
+   "Brazing"
+  ],
+  "ans": 1,
+  "exp": "Ultrasonic welding turns vibration into frictional heat at an 'energy director' ridge, fusing the thermoplastic halves without screws or adhesives.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MSQ",
+  "q": "Which of these joints can normally be taken apart <b>without damaging</b> the parts?",
+  "opts": [
+   "Solid rivet",
+   "Cam lock fitting in flat-pack furniture",
+   "Weld",
+   "Nut and bolt"
+  ],
+  "ans": [
+   1,
+   3
+  ],
+  "exp": "Threaded fasteners and knock-down fittings are non-permanent. Rivets must be drilled out and welds cut, so they count as permanent joints.",
+  "t": 30,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Lettering on curved computer keys, golf balls and pen barrels is commonly applied by:",
+  "opts": [
+   "Screen printing on flat sheets",
+   "Pad printing",
+   "Anodising",
+   "Offset lithography"
+  ],
+  "ans": 1,
+  "exp": "In pad printing a soft silicone pad picks up ink from an etched plate and deforms around curved or textured surfaces to transfer the image.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "The diamond-pattern grip texture on a metal torch body or a screwdriver knob is usually made by:",
+  "opts": [
+   "Knurling on a lathe",
+   "Anodising",
+   "Powder coating",
+   "Electroplating"
+  ],
+  "ans": 0,
+  "exp": "Hardened knurling wheels are pressed against the rotating part, displacing the metal into a raised pattern that improves grip.",
+  "t": 35,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "The printed graphics on a washing machine's control panel are fused permanently into the plastic surface, because a printed film is placed in the mould before the plastic is injected. This technique is:",
+  "opts": [
+   "In-mould decoration (in-mould labelling)",
+   "Hydro-dipping",
+   "Pad printing",
+   "Hot-dip galvanising"
+  ],
+  "ans": 0,
+  "exp": "Because the film becomes part of the moulding, the graphics are wear-resistant and need no separate printing step afterwards. A related method, in-mould labelling, decorates yoghurt tubs.",
+  "t": 50,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "In flat-pack furniture, a 'cam lock' (e.g., Minifix) joins two panels by:",
+  "opts": [
+   "Gluing a dowel permanently",
+   "Melting a plastic insert with heat",
+   "Turning a round cam housing so its eccentric edge grips the head of a dowel screw in the other panel and draws the panels together",
+   "Welding a steel pin"
+  ],
+  "ans": 2,
+  "exp": "The connecting bolt is screwed into one panel and its head passes into the cam in the other. Turning the cam pulls the joint tight, and it can be undone later.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Guitar tuning pegs use a worm gear mainly because:",
+  "opts": [
+   "Worm gears are the only gears that can be made of brass",
+   "String tension cannot back-drive the worm, so the tuning holds, and the high ratio allows fine adjustment",
+   "Worm gears allow the string to spin freely",
+   "Worm gears convert rotation into linear motion"
+  ],
+  "ans": 1,
+  "exp": "A worm-and-wheel drive (often around 14:1) is self-locking: the knob can turn the gear, but the gear cannot turn the knob.",
+  "t": 45,
+  "src": "https://en.wikipedia.org/wiki/Machine_head"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Kitchen cabinet doors often use a hinge that is hidden when the door is closed, is set into a round recess drilled into the back of the door, and can be adjusted in several directions. This is a:",
+  "opts": [
+   "Piano (continuous) hinge",
+   "Butt hinge",
+   "Concealed (European cup) hinge",
+   "Strap hinge"
+  ],
+  "ans": 2,
+  "exp": "Cup hinges fit a drilled recess and a mounting plate on the cabinet; screws let fitters adjust the door's height, depth and side gap, and many include soft-close dampers.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "In which product is the <b>load located between the fulcrum and the effort</b> (a class 2 lever)?",
+  "opts": [
+   "Tweezers",
+   "Nutcracker",
+   "Seesaw",
+   "Scissors"
+  ],
+  "ans": 1,
+  "exp": "In a nutcracker the hinge is the fulcrum, the nut sits in the middle and the hand pushes at the far end, which gives mechanical advantage. Scissors and seesaws are class 1, and tweezers are class 3.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "In a hand-cranked egg beater, the crank wheel turns the beater shafts at right angles to it and at a higher speed. Which gearing does this?",
+  "opts": [
+   "Rack and pinion",
+   "Geneva drive",
+   "Belt and pulley",
+   "Bevel (crown) gears"
+  ],
+  "ans": 3,
+  "exp": "Bevel gears transmit rotation between intersecting shafts, here at 90°. A large driving wheel and a small pinion step up the speed.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "An office chair's seat height can be raised or lowered by a lever and stays at the chosen height. This uses a:",
+  "opts": [
+   "Cam lock",
+   "Gas spring (pneumatic cylinder) with a release valve",
+   "Ratchet strap",
+   "Worm gear"
+  ],
+  "ans": 1,
+  "exp": "Pressing the lever opens a valve inside a pressurised gas cylinder; releasing it locks the piston at the new height.",
+  "t": 35,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "A glass storage jar's wire-bail lid clamps tightly and stays shut once the lever is pushed down just past the line through its pivots. The mechanism is:",
+  "opts": [
+   "Living hinge",
+   "Over-centre (toggle) mechanism",
+   "Ratchet and pawl",
+   "Worm gear"
+  ],
+  "ans": 1,
+  "exp": "Once the linkage passes dead centre, the spring force of the seal pushes it further closed instead of open, so it locks. Toggle clamps and many latches work this way.",
+  "t": 50,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Which mechanism converts continuous rotation into intermittent, step-by-step rotation and was historically used to advance film one frame at a time in projectors?",
+  "opts": [
+   "Worm gear",
+   "Rack and pinion",
+   "Bevel gears",
+   "Geneva drive"
+  ],
+  "ans": 3,
+  "exp": "A pin on a continuously rotating wheel enters a slot of the Geneva wheel and indexes it a fixed angle, then a locking surface holds it still until the next slot.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MSQ",
+  "q": "Which statements about <b>welding, brazing and soldering</b> are correct?",
+  "opts": [
+   "Soldered electronic joints are generally stronger than welded steel joints",
+   "Solders melt below 450 °C",
+   "In fusion welding, the parent metal itself melts at the joint",
+   "In brazing, the filler melts but the base metals do not"
+  ],
+  "ans": [
+   1,
+   2,
+   3
+  ],
+  "exp": "The 450 °C filler melting point separates soldering from brazing, and in both the parts stay solid. Welding fuses the parent metal, so it gives the strongest joints; solder is relatively weak.",
+  "t": 50,
+  "src": "https://www.twi-global.com/technical-knowledge/faqs/faq-brazing-and-soldering-whats-the-difference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MSQ",
+  "q": "Which mechanisms convert <b>rotary motion into linear (straight-line) motion</b>?",
+  "opts": [
+   "Cam and follower",
+   "Lead screw (car scissor jack)",
+   "Rack and pinion (car steering)",
+   "Bevel gear pair (hand drill)"
+  ],
+  "ans": [
+   0,
+   1,
+   2
+  ],
+  "exp": "A rack and pinion and a lead screw turn rotation into straight-line travel, and a rotating cam pushes a follower back and forth. Bevel gears only change the axis of rotation.",
+  "t": 50,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MSQ",
+  "q": "Which claims about recycling are correct?",
+  "opts": [
+   "Mixing PLA cups into PET bottle recycling improves the recycled PET",
+   "Glass containers can be remelted repeatedly into new containers",
+   "A number inside a chasing-arrows triangle guarantees the item is recyclable locally",
+   "Used aluminium cans can be recycled back into new cans"
+  ],
+  "ans": [
+   1,
+   3
+  ],
+  "exp": "Glass and aluminium can be recycled in closed loops. The resin code only identifies the polymer, and PLA contaminates PET recycling.",
+  "t": 50,
+  "src": "https://international-aluminium.org/landing/aluminium-recycling-saves-95-of-the-energy-needed-for-primary-aluminium-production/"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MSQ",
+  "q": "Which properties make <b>copper</b> the standard choice for household wiring?",
+  "opts": [
+   "High ductility, so it can be drawn into fine flexible wire",
+   "Strong magnetism",
+   "Very high electrical conductivity",
+   "Lower density than aluminium"
+  ],
+  "ans": [
+   0,
+   2
+  ],
+  "exp": "After silver, copper is the best common conductor, and it draws easily into wire. It is not magnetic, and it is about three times denser than aluminium.",
+  "t": 35,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Mixed, hard-to-sort plastic packaging is shredded and pressed into 'plastic lumber' for park benches, which cannot practically be recycled again. This is an example of:",
+  "opts": [
+   "Downcycling",
+   "Upcycling",
+   "Industrial composting",
+   "Closed-loop recycling"
+  ],
+  "ans": 0,
+  "exp": "Downcycling turns waste into a lower-grade product that has limited further recyclability. Closed-loop recycling would make the same product again, such as cans into cans.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "On a glossy moulded cover, a thick screw boss on the back has caused a shallow dimple on the visible front face. Which defect is this, and what is the usual fix?",
+  "opts": [
+   "Weld line: move the gate",
+   "Flash: increase the clamping force",
+   "Sink mark: core out the boss so its walls are thinner",
+   "Short shot: raise the injection pressure"
+  ],
+  "ans": 2,
+  "exp": "Thick sections cool and shrink last, pulling the opposite surface inward. Coring out the boss reduces the local mass of plastic, so the surface stays flat.",
+  "t": 60,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MSQ",
+  "q": "Which processes can make a <b>closed, hollow</b> plastic part in a single piece, with no welding of halves?",
+  "opts": [
+   "Standard injection moulding",
+   "Rotational moulding",
+   "Extrusion blow moulding",
+   "Vacuum forming"
+  ],
+  "ans": [
+   1,
+   2
+  ],
+  "exp": "Rotomoulding coats the inside of a closed mould, and blow moulding inflates a tube inside one. Injection moulding needs a core that must be withdrawn, and vacuum forming makes only open shells.",
+  "t": 50,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Household rubber gloves and party balloons are made by:",
+  "opts": [
+   "Rotational moulding",
+   "Calendering",
+   "Dip moulding: dipping shaped formers into liquid latex and letting it set",
+   "Injection moulding"
+  ],
+  "ans": 2,
+  "exp": "A hand-shaped or balloon-shaped former is dipped into latex (often after a coagulant). A thin skin forms, is dried or cured and then stripped off, which suits thin, flexible, seamless shapes.",
+  "t": 35,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "A toothbrush has a rigid polypropylene core and soft, rubbery grip zones that are bonded to it during moulding, with no glue. This is made by:",
+  "opts": [
+   "Ultrasonic welding of separate parts",
+   "Two-shot (multi-material) injection moulding, also called overmoulding",
+   "Vacuum forming",
+   "Dip moulding"
+  ],
+  "ans": 1,
+  "exp": "A second, soft thermoplastic elastomer is injected onto or around the first rigid part in the same tool or a second cavity, and the two bond as they are moulded.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Acrylic shop-sign letters come off the cutting machine with glossy, smooth, almost polished edges. Which cutting method gives this?",
+  "opts": [
+   "Die cutting with a steel-rule die",
+   "CO₂ laser cutting",
+   "Abrasive waterjet cutting",
+   "Band sawing"
+  ],
+  "ans": 1,
+  "exp": "The laser melts and vaporises the acrylic, and the molten edge re-solidifies smoothly, which looks flame-polished. Waterjet and saw cuts leave matte or rough edges.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "A designer needs intricate inlay shapes cut from marble and thick glass without heat damage. The best method is:",
+  "opts": [
+   "Oxy-fuel flame cutting",
+   "Plasma cutting",
+   "CO₂ laser cutting",
+   "Abrasive waterjet cutting"
+  ],
+  "ans": 3,
+  "exp": "A high-pressure jet of water carrying abrasive grit erodes almost any material cold, so there is no heat-affected zone or thermal cracking, which matters for stone and glass.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Corrugated metal roofing sheets and steel C-section purlins are made from coiled strip passed through a long line of shaped roller pairs. This process is:",
+  "opts": [
+   "Extrusion",
+   "Drop forging",
+   "Roll forming",
+   "Deep drawing"
+  ],
+  "ans": 2,
+  "exp": "Each roller station bends the strip a little more until the full profile forms. It is a continuous, fast process for long parts with a constant profile made from sheet.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Self-lubricating bronze bushes in fans and small motors are made porous on purpose and soaked in oil. They are produced by:",
+  "opts": [
+   "Deep drawing",
+   "Powder metallurgy: pressing metal powder in a die and sintering it",
+   "Lost-wax casting",
+   "Sand casting"
+  ],
+  "ans": 1,
+  "exp": "Sintering bonds the powder particles below the melting point and leaves controlled pores. The pores hold oil, which seeps out to lubricate the shaft as the bush warms.",
+  "t": 50,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MSQ",
+  "q": "Which statements about <b>wood</b> are correct?",
+  "opts": [
+   "'Hardwood' always means a denser wood than any softwood",
+   "Pine and deodar are softwoods (conifers)",
+   "Teak's natural oils help it resist moisture and termites",
+   "Balsa is botanically a hardwood even though it is very soft and light"
+  ],
+  "ans": [
+   1,
+   2,
+   3
+  ],
+  "exp": "Hardwood and softwood are botanical groups (broadleaf trees versus conifers), not measures of hardness. Teak's oily heartwood makes it durable outdoors and on boat decks.",
+  "t": 55,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Fine porcelain differs from earthenware mainly because it is:",
+  "opts": [
+   "Made by casting molten glass",
+   "Fired at a low temperature, leaving it porous",
+   "Always left unglazed",
+   "Fired at a much higher temperature until it vitrifies, so it is dense, non-porous and can be translucent"
+  ],
+  "ans": 3,
+  "exp": "Vitrification fuses the clay body into a glassy, waterproof material. Low-fired earthenware stays porous unless it is glazed.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "A glazed ceramic mug can safely hold coffee for years mainly because the glaze:",
+  "opts": [
+   "Makes the clay magnetic",
+   "Is a plastic film sprayed on after firing",
+   "Conducts heat away to keep the coffee warm",
+   "Forms a glassy, impermeable layer fused to the clay surface"
+  ],
+  "ans": 3,
+  "exp": "Glaze is a thin layer of glass-forming material melted onto the body in the kiln. It seals pores, is easy to clean and adds colour.",
+  "t": 30,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "A life-jacket and a camping mattress use closed-cell foam rather than open-cell foam because closed cells:",
+  "opts": [
+   "Trap gas in sealed bubbles, so the foam does not soak up water and stays buoyant and insulating",
+   "Let air flow freely, making them breathable",
+   "Are heavier, so they sink less",
+   "Are fully biodegradable"
+  ],
+  "ans": 0,
+  "exp": "Open-cell foams (like kitchen sponges) absorb water. Closed-cell foams such as EVA, PE or neoprene keep their trapped gas, so they float and insulate even when wet.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Steel screws used to fix aluminium fittings on a boat corrode the aluminium around them much faster than expected. The cause is:",
+  "opts": [
+   "Thermal expansion of the screws",
+   "UV degradation of the aluminium",
+   "Work hardening of the screws",
+   "Galvanic corrosion between dissimilar metals in contact in salt water"
+  ],
+  "ans": 3,
+  "exp": "When two different metals touch in an electrolyte such as seawater, the more reactive one (aluminium) becomes the anode and corrodes. Insulating washers or matched metals prevent it.",
+  "t": 55,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Which pair of alloys is correctly described?",
+  "opts": [
+   "Brass is copper and tin; bronze is copper and zinc",
+   "Both are iron alloys",
+   "Brass is mainly copper and zinc; bronze is mainly copper and tin",
+   "Brass is aluminium and copper; bronze is aluminium and tin"
+  ],
+  "ans": 2,
+  "exp": "Brass (Cu–Zn) machines easily and is used for fittings and musical instruments. Bronze (Cu–Sn) resists corrosion and wear and is used for bells, bearings and statues.",
+  "t": 35,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Bending a steel paper clip back and forth makes the bend stiffer and then it snaps. This is because of:",
+  "opts": [
+   "Thermal shock",
+   "Work hardening (strain hardening) followed by fatigue cracking",
+   "Annealing",
+   "Galvanic corrosion"
+  ],
+  "ans": 1,
+  "exp": "Plastic deformation multiplies defects in the metal's crystal structure, making it harder but less ductile. Repeated bending then starts cracks that grow until it breaks.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MSQ",
+  "q": "Which statements about the <b>heat treatment of steel</b> are correct?",
+  "opts": [
+   "Tempering after quenching trades some hardness for toughness",
+   "Annealing softens the metal and relieves internal stresses",
+   "Annealing is used to make chisel edges glass-hard",
+   "Quenching red-hot carbon steel in water makes it harder but more brittle"
+  ],
+  "ans": [
+   0,
+   1,
+   3
+  ],
+  "exp": "Tools are hardened by quenching, then tempered so they do not chip. Annealing (slow cooling) does the opposite, softening the metal so it can be worked.",
+  "t": 55,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Why is the <b>left</b> pedal of a bicycle fitted with a left-hand (reverse) thread?",
+  "opts": [
+   "To make it cheaper to manufacture",
+   "Because left-hand threads are stronger",
+   "To stop riders fitting the pedals the wrong way round",
+   "So that the pedalling motion tends to tighten it rather than unscrew it"
+  ],
+  "ans": 3,
+  "exp": "As the crank turns, the bearing friction makes a pedal spindle 'walk' around its hole. On the left side this would undo a normal thread, so a reverse thread is used to keep it tight.",
+  "t": 55,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Wristwatch cases and premium taps often have very thin, hard decorative coatings in black, gold or rose-gold, deposited atom by atom in a vacuum chamber. This finish is:",
+  "opts": [
+   "Hot-dip galvanising",
+   "Physical vapour deposition (PVD)",
+   "Powder coating",
+   "Vitreous enamelling"
+  ],
+  "ans": 1,
+  "exp": "In PVD, metal is vaporised in a vacuum and condenses with reactive gases on the part as a hard nitride or carbide film. It is very wear-resistant and needs no liquid chemicals.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Enamelled steel mugs, cast-iron bathtubs and old railway signboards have a hard, glossy, glass-like coating fused onto the metal at high temperature. This is:",
+  "opts": [
+   "Anodising",
+   "Powder coating",
+   "Vitreous (porcelain) enamel",
+   "French polish"
+  ],
+  "ans": 2,
+  "exp": "Powdered glass is applied to the metal and fired at roughly 750–850 °C so it melts into a continuous glassy layer. It resists heat, scratches and chemicals but can chip on impact.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "A traditional high-gloss finish on wooden furniture, built up by rubbing many thin coats of shellac dissolved in spirit with a cloth pad, is called:",
+  "opts": [
+   "French polish",
+   "Electroplating",
+   "Vitreous enamel",
+   "Powder coating"
+  ],
+  "ans": 0,
+  "exp": "Shellac is a natural resin secreted by the lac insect, much of it produced in India. French polish gives a deep gloss but is damaged by heat and water.",
+  "t": 35,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Brazil-made 'green' polyethylene is produced from sugarcane ethanol but is chemically identical to fossil-based PE. Which statement is correct?",
+  "opts": [
+   "It is bio-based but not biodegradable; it can be recycled with ordinary PE",
+   "It must be composted industrially like PLA",
+   "It is fully biodegradable in home compost",
+   "It is a thermoset and cannot be recycled"
+  ],
+  "ans": 0,
+  "exp": "'Bio-based' describes where the carbon comes from; 'biodegradable' describes how the material breaks down. Bio-PE behaves exactly like normal PE.",
+  "t": 50,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Compact fluorescent and LED bulbs sold in India commonly use the B22 cap, which is pushed in and twisted so two side pins lock into L-shaped slots. This type of connection is a:",
+  "opts": [
+   "Snap-fit",
+   "Bayonet fitting",
+   "Press (interference) fit",
+   "Screw (Edison) thread"
+  ],
+  "ans": 1,
+  "exp": "Bayonet fittings lock with a short push-and-twist and resist loosening from vibration. Camera lenses and some bottle caps use the same idea.",
+  "t": 35,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Turning an oven's control knob gives distinct 'clicks' at each setting, and the knob stays where it is left. This feel usually comes from:",
+  "opts": [
+   "A worm gear",
+   "A gas spring",
+   "A ratchet that allows only one direction",
+   "A detent: a spring-loaded ball or leaf dropping into evenly spaced notches"
+  ],
+  "ans": 3,
+  "exp": "Detents give tactile feedback and hold a control in discrete positions, but they allow movement in both directions, unlike a ratchet.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MSQ",
+  "q": "Which kitchen material choices are correctly explained?",
+  "opts": [
+   "Silicone spatula: stays flexible and heat-resistant",
+   "Glass lid: chosen because glass conducts heat better than metal",
+   "PTFE pan coating: its very low friction stops food sticking",
+   "Aluminium pan body: chosen because it is a poor conductor of heat"
+  ],
+  "ans": [
+   0,
+   2
+  ],
+  "exp": "PTFE is slippery and inert, and silicone stays rubbery from freezer to oven. Glass is a poor conductor (it is chosen for lids so you can see the food), and aluminium is used for pans because it conducts heat well.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MSQ",
+  "q": "Which pairings of <b>smart material</b> and product are correct?",
+  "opts": [
+   "Thermochromic pigment: a baby spoon that changes colour when food is too hot",
+   "Piezoelectric crystal: a battery-free spark in a gas lighter",
+   "Shape-memory alloy (nitinol): eyeglass frames that recover their shape after bending",
+   "Photochromic lens: darkens in response to heat"
+  ],
+  "ans": [
+   0,
+   1,
+   2
+  ],
+  "exp": "Thermochromics respond to temperature, piezoelectrics turn sudden stress into voltage, and nitinol recovers large strains. Photochromic lenses darken under UV light, not heat.",
+  "t": 50,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MSQ",
+  "q": "A broken ceramic mug handle leaves an uneven gap of about 1 mm. Which adhesives would give a strong, water-resistant repair?",
+  "opts": [
+   "Thin cyanoacrylate (super glue)",
+   "PVA wood glue",
+   "Two-part epoxy",
+   "Glue stick"
+  ],
+  "ans": [
+   2
+  ],
+  "exp": "Epoxy fills gaps and cures into a strong, water-resistant thermoset. Thin cyanoacrylate needs close-fitting surfaces, PVA needs porous wood and is not waterproof, and a glue stick is for paper.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MSQ",
+  "q": "Which of these metals are <b>less dense than titanium</b> (about 4.5 g/cm³)?",
+  "opts": [
+   "Aluminium",
+   "Magnesium",
+   "Steel",
+   "Copper"
+  ],
+  "ans": [
+   0,
+   1
+  ],
+  "exp": "Approximate densities: magnesium 1.7, aluminium 2.7, steel 7.8 and copper 8.9 g/cm³. Light metals matter for portable products such as camera and laptop bodies.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MSQ",
+  "q": "Which statements fit McDonough and Braungart's <b>Cradle to Cradle</b> framework?",
+  "opts": [
+   "Landfill with energy recovery is the ideal end of life",
+   "Biological nutrients should be able to return safely to the soil",
+   "Biological and technical materials should be bonded inseparably for durability",
+   "Technical nutrients should circulate in closed industrial loops at high quality"
+  ],
+  "ans": [
+   1,
+   3
+  ],
+  "exp": "Cradle to Cradle aims to eliminate waste: each material is designed for one of two cycles. Mixing the two inseparably creates 'monstrous hybrids' that neither cycle can take.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MSQ",
+  "q": "Which of these designs are genuine examples of <b>biomimicry</b>?",
+  "opts": [
+   "PTFE non-stick coating, copied from duck feathers",
+   "The Shinkansen 500-series nose, shaped after a kingfisher's beak to cut tunnel noise",
+   "Velcro, modelled on plant burrs that hooked onto fur",
+   "Bubble wrap, copied from frog spawn"
+  ],
+  "ans": [
+   1,
+   2
+  ],
+  "exp": "Biomimicry borrows forms and processes from nature, as lotus-effect coatings also do. Bubble wrap began as a failed textured wallpaper, and PTFE was discovered by accident in a lab in 1938.",
+  "t": 45,
+  "src": "https://en.wikipedia.org/wiki/George_de_Mestral"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MCQ",
+  "q": "Aluminium foil is widely used to wrap food and line drink cartons mainly because it:",
+  "opts": [
+   "Blocks light, oxygen and moisture and is malleable enough to roll extremely thin",
+   "Is biodegradable in home compost",
+   "Is a thermal insulator that keeps food cold",
+   "Is transparent, so the food stays visible"
+  ],
+  "ans": 0,
+  "exp": "Even a foil thinner than a hair is an almost perfect barrier, and aluminium's ductility allows such thin rolling. These properties protect food from spoiling.",
+  "t": 30,
+  "src": "standard reference"
+ },
+ {
+  "cat": "MAT",
+  "sec": "MSQ",
+  "q": "Which of these processes shape metal <b>without melting it</b>?",
+  "opts": [
+   "Deep drawing",
+   "Pressure die casting",
+   "Metal spinning",
+   "Roll forming"
+  ],
+  "ans": [
+   0,
+   2,
+   3
+  ],
+  "exp": "Drawing, roll forming and spinning plastically deform solid sheet or strip. Die casting injects molten metal into a die, so it is a casting process.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "Adult male stature in a population is normally distributed with a mean of 1650 mm and a standard deviation of 70 mm. What is the 95th-percentile stature? (z for 95th percentile = 1.645)",
+  "opts": [
+   "1535 mm",
+   "1720 mm",
+   "1765 mm",
+   "1790 mm"
+  ],
+  "ans": 2,
+  "exp": "95th percentile = mean + 1.645 × SD = 1650 + 115 ≈ 1765 mm. 1535 mm is the 5th percentile, 1720 mm is only one SD above the mean, and 1790 mm is two SDs above.",
+  "t": 60,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "A chair's adjustable seat height spans the 5th to 95th percentile of popliteal height for the intended users (one sex). Roughly what share of those users is accommodated on this dimension?",
+  "opts": [
+   "90%",
+   "95%",
+   "100%",
+   "50%"
+  ],
+  "ans": 0,
+  "exp": "The 5th to 95th percentile range leaves out the smallest 5% and the largest 5%, so about 90% of that population is accommodated.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MSQ",
+  "q": "In 1950 Lt. Gilbert Daniels measured more than 4,000 US Air Force pilots and found that <b>none</b> fell within the average range on all ten key body dimensions. Which design conclusions follow?",
+  "opts": [
+   "Adjustability (seats, pedals, harnesses) is better than fixed 'average' sizing",
+   "A cockpit sized to the average on every dimension fits almost nobody well",
+   "Percentile values of different body parts can simply be added to get a composite dimension's percentile",
+   "A person who is 50th percentile in stature is also 50th percentile in arm reach"
+  ],
+  "ans": [
+   0,
+   1
+  ],
+  "exp": "Body dimensions are only partly correlated, so 'average people' do not exist. This finding led the Air Force to demand adjustable cockpits. For the same reason percentiles cannot be added across body parts.",
+  "t": 60,
+  "src": "https://www.lesswrong.com/w/lt-gilbert-s-daniels-and-the-myth-of-averages"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "Seat depth (front edge to backrest) of a non-adjustable classroom chair should be based on the <b>buttock–popliteal length</b> of:",
+  "opts": [
+   "Stature, not any seated dimension",
+   "Larger users (95th percentile), so their thighs are fully supported",
+   "The 50th percentile only",
+   "Smaller users (about the 5th percentile), so they can sit back without the front edge pressing behind their knees"
+  ],
+  "ans": 3,
+  "exp": "If the seat is too deep, short-thighed users must perch forward and lose the backrest. A shorter seat still works for long-thighed users.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "The width of a bench seat without armrests should be based on the sitting hip breadth of:",
+  "opts": [
+   "The average user",
+   "Small users (5th percentile)",
+   "Large users (95th percentile)",
+   "Children only"
+  ],
+  "ans": 2,
+  "exp": "Width is a clearance dimension: if the largest users fit, everyone smaller fits too. Clearances use high percentiles, while reaches use low ones.",
+  "t": 35,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "The openings in a protective grille in front of a fan blade are sized so fingers cannot pass through. The opening should be smaller than the finger thickness of the:",
+  "opts": [
+   "50th-percentile adult",
+   "Average of male and female adults",
+   "95th-percentile adult male",
+   "Smallest likely users (a low percentile, including children if they can reach it)"
+  ],
+  "ans": 3,
+  "exp": "To keep a body part out, the gap must be smaller than the smallest version of that part. Sizing it for large fingers would let small ones through.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "A designer of a seating product for India is advised to use Indian anthropometric data (for example, D. Chakrabarti's 1997 NID compilation) rather than Western tables. The main reason is that:",
+  "opts": [
+   "Anthropometric data is the same everywhere, so it makes no difference",
+   "Indian standards forbid foreign data",
+   "Western data is measured in inches and cannot be converted",
+   "Body dimensions differ between populations, so foreign data can misfit the intended users"
+  ],
+  "ans": 3,
+  "exp": "Population differences in stature, limb proportions and body breadths are significant, so designs should use data from the actual user population whenever possible.",
+  "t": 35,
+  "src": "https://iitg.ac.in/cseweb/vlab/ergonomics/Ref_intro.html"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "Measurements of how far a person can actually reach while leaning and twisting at a workstation are called:",
+  "opts": [
+   "Psychometrics",
+   "Functional (dynamic) anthropometry",
+   "Static (structural) anthropometry",
+   "Biomechanics of gait"
+  ],
+  "ans": 1,
+  "exp": "Static data comes from standardised still postures. Functional data captures bodies in motion and in task postures, which is closer to how products are really used.",
+  "t": 35,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "For heavy standing work such as kneading dough or packing heavy boxes, the work surface should generally be:",
+  "opts": [
+   "A little below elbow height, so body weight can help apply force",
+   "At shoulder height",
+   "Above elbow height",
+   "At eye level"
+  ],
+  "ans": 0,
+  "exp": "A common rule: precision work goes slightly above elbow height (to bring detail closer to the eyes), light work at about elbow height, and heavy work below it.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MSQ",
+  "q": "Which of these design dimensions should normally be based on a <b>high percentile</b> (e.g., 95th) of the user population?",
+  "opts": [
+   "Seat depth of a fixed chair",
+   "Length of a sleeper berth in a train",
+   "Knee clearance under a desk",
+   "Maximum height of a shelf that users must reach"
+  ],
+  "ans": [
+   1,
+   2
+  ],
+  "exp": "Clearances (space the body must fit into) use large users. Reaches and seat depth use small users, because large users can still reach or sit comfortably.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "A supermarket checkout counter cannot be made adjustable, and neither very short nor very tall staff are put at risk by a moderate height. Which approach is reasonable for its height?",
+  "opts": [
+   "Design for the 5th percentile female only",
+   "Make it as low as possible",
+   "Design for the 99th percentile male only",
+   "Design around the average (mid-range) user"
+  ],
+  "ans": 3,
+  "exp": "Designing for the average is acceptable when adjustability is impractical and the dimension is not critical, so that neither extreme is badly served. Otherwise, design for an extreme or make it adjustable.",
+  "t": 50,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "A person carries a heavy shopping bag with the fingers curled around the handles and the thumb not involved. This grip is called a:",
+  "opts": [
+   "Precision (tripod) grip",
+   "Power grip",
+   "Lateral pinch",
+   "Hook grip"
+  ],
+  "ans": 3,
+  "exp": "A hook grip uses only the flexed fingers, like a hook. Handles that will be held this way need enough width and rounded edges to spread pressure across the fingers.",
+  "t": 30,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "Turning a key in a door lock, the thumb pad presses the key against the side of the bent index finger. This grip is a:",
+  "opts": [
+   "Power grip",
+   "Tip pinch",
+   "Hook grip",
+   "Lateral (key) pinch"
+  ],
+  "ans": 3,
+  "exp": "The lateral pinch is used for keys and cards. It is weaker than a power grip, so keys and small knobs need enough leverage and must not be stiff.",
+  "t": 35,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MSQ",
+  "q": "For a screwdriver or hand-tool handle that will be held in a <b>power grip</b>, which design choices are sound?",
+  "opts": [
+   "Add deep finger grooves sized to the average hand",
+   "Make the handle as thin as possible to maximise grip force",
+   "Avoid sharp-edged finger grooves that fit only one hand size",
+   "Use a slightly compressible, non-slip surface"
+  ],
+  "ans": [
+   2,
+   3
+  ],
+  "exp": "Moulded finger grooves create pressure points for any hand that is not average, and very thin handles reduce the force that can be applied. Handles should also be long enough not to dig into the palm.",
+  "t": 55,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "An electrician must hold her arms raised above shoulder level for long periods to fix ceiling wiring. Her arms tire quickly mainly because of:",
+  "opts": [
+   "Fitts' law",
+   "Static muscle load: muscles held contracted lose blood flow and fatigue fast",
+   "Poor colour contrast",
+   "Low ambient lighting"
+  ],
+  "ans": 1,
+  "exp": "Sustained static effort restricts circulation, so fatigue builds much faster than in dynamic work. Platforms or tool extensions that lower the work zone help.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "Compared with sitting upright with no back support, which seated posture generally shows <b>lower</b> pressure on the lumbar discs?",
+  "opts": [
+   "Leaning forward with elbows on knees",
+   "Sitting upright with the trunk unsupported",
+   "Perching on the front edge of the seat",
+   "Leaning back against a reclined backrest (about 100–110°)"
+  ],
+  "ans": 3,
+  "exp": "A reclined backrest takes part of the upper body's weight. Leaning forward and unsupported sitting raise disc pressure.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "A short employee uses a fixed-height desk with the chair raised so her elbows are at desk height, but now her feet do not reach the floor. The best fix is:",
+  "opts": [
+   "Lower the chair until her feet touch the floor and ignore elbow height",
+   "Tilt the monitor upwards",
+   "Provide a footrest so her feet are supported and thighs are not compressed",
+   "Remove the chair's backrest"
+  ],
+  "ans": 2,
+  "exp": "When a work surface cannot be lowered, raising the seat and adding a footrest keeps both the arms and the legs in comfortable positions.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "Many offices now offer sit-stand desks. The main ergonomic reason is that:",
+  "opts": [
+   "Changing posture through the day reduces the strain of holding any one static posture",
+   "It removes the need for any chair adjustment",
+   "Standing makes typing faster",
+   "Standing all day is always healthier than sitting"
+  ],
+  "ans": 0,
+  "exp": "Both prolonged sitting and prolonged standing cause problems. The benefit comes from regularly alternating posture.",
+  "t": 35,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "On a desktop computer used with a mouse, why are targets placed against a screen edge (like the macOS menu bar) especially fast to hit?",
+  "opts": [
+   "The cursor stops at the edge, so the target behaves as if it were infinitely deep and users need not slow down",
+   "Edges are always closer to the cursor",
+   "The eye looks at edges first",
+   "Edge targets are drawn in higher contrast"
+  ],
+  "ans": 0,
+  "exp": "In Fitts' law terms the edge gives an effectively huge target size along the direction of movement. The advantage does not carry over to touchscreens, where there is no cursor to stop.",
+  "t": 45,
+  "src": "https://nngroup.com/articles/fitts-law"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "Using the Shannon form of Fitts' law, MT = a + b·log₂(D/W + 1), with a = 100 ms and b = 150 ms/bit: how long does it take to hit a 2 cm wide button 30 cm away?",
+  "opts": [
+   "550 ms",
+   "700 ms",
+   "850 ms",
+   "1000 ms"
+  ],
+  "ans": 1,
+  "exp": "D/W + 1 = 15 + 1 = 16, so the index of difficulty is log₂16 = 4 bits, and MT = 100 + 150 × 4 = 700 ms.",
+  "t": 75,
+  "src": "https://nngroup.com/articles/fitts-law"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "If the distance to an on-screen target is doubled while its size stays the same, Fitts' law predicts that the time to reach it will:",
+  "opts": [
+   "Exactly double",
+   "Halve",
+   "Increase, but by less than double, because time grows with the logarithm of distance",
+   "Stay the same"
+  ],
+  "ans": 2,
+  "exp": "Movement time depends on log₂(D/W + 1), so doubling D adds roughly one bit of difficulty rather than doubling the time.",
+  "t": 40,
+  "src": "https://nngroup.com/articles/fitts-law"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MSQ",
+  "q": "Which design decisions apply Fitts' law to make frequent actions <b>faster</b>?",
+  "opts": [
+   "Making the whole label next to a checkbox clickable, not just the small box",
+   "Placing the Submit button right after the last form field",
+   "Shrinking frequently used toolbar buttons so more fit in a row",
+   "Using a pie menu so every option is the same short distance from the cursor"
+  ],
+  "ans": [
+   0,
+   1,
+   3
+  ],
+  "exp": "Bigger and closer targets are faster to acquire. Shrinking frequent targets works against Fitts' law.",
+  "t": 50,
+  "src": "https://nngroup.com/articles/fitts-law"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "Hick's law can be written as T = b·log₂(n + 1). With b = 200 ms, how much longer does a user take to choose among 15 equally likely options than among 7?",
+  "opts": [
+   "200 ms",
+   "400 ms",
+   "800 ms",
+   "1600 ms"
+  ],
+  "ans": 0,
+  "exp": "log₂(16) = 4 and log₂(8) = 3, so the difference is 1 × 200 ms = 200 ms. Doubling the number of choices adds a constant amount rather than doubling the time.",
+  "t": 70,
+  "src": "https://en.wikipedia.org/wiki/Hick%27s_law"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "In which situation does Hick's law <b>not</b> predict decision time well?",
+  "opts": [
+   "Choosing among a few equally likely, clearly labelled buttons",
+   "Choosing from an alphabetical list when the user knows the item's name",
+   "Searching a long, randomly ordered list where every item must be read in turn",
+   "Picking one of several familiar alternatives at a glance"
+  ],
+  "ans": 2,
+  "exp": "Hick's law assumes the choices can be split up hierarchically. Scanning an unsorted list item by item grows roughly linearly with list length instead.",
+  "t": 55,
+  "src": "https://en.wikipedia.org/wiki/Hick%27s_law"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MSQ",
+  "q": "A TV remote for a family has 48 buttons, and users hesitate before every action. Which changes directly apply <b>Hick's law</b>?",
+  "opts": [
+   "Label every button in very small text so more functions fit on the face",
+   "Put only the most used functions on the main face and move rare ones under a cover or menu",
+   "Make all 48 buttons the same size and colour so none stands out",
+   "Group the remaining buttons into clear clusters (numbers, volume, navigation)"
+  ],
+  "ans": [
+   1,
+   3
+  ],
+  "exp": "Fewer visible choices and clear grouping reduce decision time. Cramming in more functions, or making every button look equally important, does the opposite.",
+  "t": 55,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "A small arrow beside the fuel-pump icon on a car's fuel gauge shows which side of the car the fuel cap is on. In Norman's terms, this arrow is a:",
+  "opts": [
+   "Forcing function",
+   "Logical constraint",
+   "Affordance",
+   "Signifier"
+  ],
+  "ans": 3,
+  "exp": "A signifier is a perceivable cue that tells people what to do or where to act. The arrow communicates information; it does not change what the car allows.",
+  "t": 35,
+  "src": "https://jnd.org/the-design-of-everyday-things-revised-and-expanded/"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "In the revised edition of <i>The Design of Everyday Things</i>, Don Norman defines an <b>affordance</b> as:",
+  "opts": [
+   "A printed label that explains how to use an object",
+   "A relationship between the properties of an object and the capabilities of the person that determines how it could be used",
+   "A sound or light that confirms an action",
+   "The aesthetic appeal of a form"
+  ],
+  "ans": 1,
+  "exp": "A chair affords sitting for an adult but not for an infant. Because affordances are not always visible, designers add signifiers to make them discoverable.",
+  "t": 40,
+  "src": "https://jnd.org/the-design-of-everyday-things-revised-and-expanded/"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "Some cars place the electric seat-adjustment control on the door in the shape of a small seat: pushing the 'seat-back' part tilts the backrest, and lifting the 'seat-cushion' part raises the seat. This is an example of:",
+  "opts": [
+   "A forcing function",
+   "A cultural constraint",
+   "Feedback",
+   "Natural mapping"
+  ],
+  "ans": 3,
+  "exp": "The control's layout and movement directly mirror the thing being controlled, so users know which control does what without labels.",
+  "t": 40,
+  "src": "https://jnd.org/the-design-of-everyday-things-revised-and-expanded/"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "A lift call button lights up as soon as it is pressed, even though the lift may take a minute to arrive. This light mainly provides:",
+  "opts": [
+   "An affordance",
+   "A physical constraint",
+   "Natural mapping",
+   "Feedback that the request has been received"
+  ],
+  "ans": 3,
+  "exp": "Without immediate feedback people press repeatedly or wonder whether the button works. Feedback should be immediate and informative.",
+  "t": 30,
+  "src": "https://jnd.org/the-design-of-everyday-things-revised-and-expanded/"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "A SIM card has one cut corner, so it fits into the phone's tray only one way. This is best described as:",
+  "opts": [
+   "A cultural constraint",
+   "Feedback",
+   "A mapping",
+   "A physical constraint that prevents wrong insertion"
+  ],
+  "ans": 3,
+  "exp": "Physical constraints limit the possible actions through shape, making an error impossible rather than just discouraged. This is also a form of poka-yoke.",
+  "t": 35,
+  "src": "https://jnd.org/the-design-of-everyday-things-revised-and-expanded/"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MSQ",
+  "q": "In Norman's example of assembling a toy Lego motorcycle without instructions, which constraint types are matched correctly?",
+  "opts": [
+   "Cultural: pieces fit only into certain holes because of their shapes",
+   "Logical: the last remaining piece goes in the only remaining place",
+   "Cultural: the red light goes at the back because convention makes tail lights red",
+   "Semantic: the windshield goes in front because it must protect the rider"
+  ],
+  "ans": [
+   1,
+   2,
+   3
+  ],
+  "exp": "Shapes that allow only some fits are physical constraints. Semantic constraints rely on the meaning of the situation, cultural ones on learned conventions, and logical ones on reasoning.",
+  "t": 60,
+  "src": "https://jnd.org/the-design-of-everyday-things-revised-and-expanded/"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "A user changes the setting on a smart thermostat, but the screen shows nothing different and the room gives no sign of change, so she cannot tell whether it worked. Norman calls this difficulty the:",
+  "opts": [
+   "Gulf of evaluation",
+   "Capture error",
+   "Logical constraint",
+   "Gulf of execution"
+  ],
+  "ans": 0,
+  "exp": "The gulf of evaluation is the effort needed to work out the system's state after acting. Clear feedback and visible state bridge it. The gulf of execution concerns working out how to act.",
+  "t": 45,
+  "src": "https://jnd.org/the-design-of-everyday-things-revised-and-expanded/"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MSQ",
+  "q": "Norman describes three kinds of <b>forcing function</b>. Which examples are matched correctly?",
+  "opts": [
+   "Lockout: a chime that sounds when the car doors lock",
+   "Lockout: a barrier on a stairwell stops people fleeing a fire from going down into the basement",
+   "Lock-in: an app asks 'Save changes?' before letting you quit",
+   "Interlock: a microwave oven stops heating the moment its door is opened"
+  ],
+  "ans": [
+   1,
+   2,
+   3
+  ],
+  "exp": "Interlocks force the right sequence, lock-ins stop an activity from ending too early, and lockouts keep people out of danger. A chime only reports what happened, so it is feedback, not a forcing function.",
+  "t": 60,
+  "src": "https://jnd.org/the-design-of-everyday-things-revised-and-expanded/"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "A man who drives to his office every weekday sets off on Sunday to visit a friend, but finds himself driving into his office car park. Norman classifies this as a:",
+  "opts": [
+   "Knowledge-based mistake",
+   "Capture slip",
+   "Memory-lapse mistake",
+   "Mode error"
+  ],
+  "ans": 1,
+  "exp": "In a capture slip a frequently performed routine takes over a similar, less familiar sequence. Designers avoid procedures that share long identical opening steps.",
+  "t": 40,
+  "src": "https://www.shortform.com/blog/kinds-of-errors/"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "A user types her password correctly but is rejected because Caps Lock was on. This is a classic:",
+  "opts": [
+   "Description-similarity slip",
+   "Mode error",
+   "Capture slip",
+   "Rule-based mistake"
+  ],
+  "ans": 1,
+  "exp": "The same action (typing) produces different results depending on a hidden state (mode). Showing the mode clearly, such as a Caps Lock warning, reduces these errors.",
+  "t": 35,
+  "src": "https://www.shortform.com/blog/kinds-of-errors/"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "To warm a cold room quickly, many people turn the thermostat to its maximum, believing the heater will then work harder. In Norman's terms this behaviour comes from:",
+  "opts": [
+   "Poor natural mapping of the buttons",
+   "A faulty mental (conceptual) model of how the thermostat works",
+   "A lockout",
+   "A capture slip"
+  ],
+  "ans": 1,
+  "exp": "Most thermostats simply switch the heater on or off at the set point; it heats at the same rate either way. People act on their mental model, so designers must make the true model visible.",
+  "t": 45,
+  "src": "https://jnd.org/the-design-of-everyday-things-revised-and-expanded/"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "On a web page, every clickable link is shown in the same blue, underlined style, so users recognise all of them as one category. This uses the Gestalt principle of:",
+  "opts": [
+   "Common fate",
+   "Closure",
+   "Similarity",
+   "Figure–ground"
+  ],
+  "ans": 2,
+  "exp": "Elements that share visual attributes such as colour, shape or style are perceived as related, so consistent styling signals consistent behaviour.",
+  "t": 30,
+  "src": "https://www.nngroup.com/articles/gestalt-proximity/"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "A dashboard puts each group of related metrics on its own card with a light background and border. The grouping comes mainly from the Gestalt principle of:",
+  "opts": [
+   "Common fate",
+   "Common region",
+   "Continuity",
+   "Closure"
+  ],
+  "ans": 1,
+  "exp": "Items inside the same enclosed area are seen as a group, even if they look different. Cards, panels and boxes use common region.",
+  "t": 35,
+  "src": "https://www.nngroup.com/articles/common-region/"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "The hidden arrow between the 'E' and 'x' of the FedEx logo, visible in the white space, is a famous use of:",
+  "opts": [
+   "Figure–ground",
+   "Symmetry",
+   "Similarity",
+   "Common region"
+  ],
+  "ans": 0,
+  "exp": "Figure–ground describes how we separate objects from background. Clever logos make the negative space form a second figure.",
+  "t": 35,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "A loading indicator drawn as a ring with a gap is still seen as a complete circle. This is the Gestalt principle of:",
+  "opts": [
+   "Similarity",
+   "Proximity",
+   "Closure",
+   "Common fate"
+  ],
+  "ans": 2,
+  "exp": "The mind fills in missing parts to perceive a whole, simple shape. Logos and icons can therefore use fewer strokes.",
+  "t": 30,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "When a user selects several files and drags them, the selected icons move together across the screen and are instantly seen as one group. This is the Gestalt principle of:",
+  "opts": [
+   "Closure",
+   "Figure–ground",
+   "Common fate",
+   "Prägnanz"
+  ],
+  "ans": 2,
+  "exp": "Elements that move or change together are perceived as belonging together, which makes animation a strong way to show grouping.",
+  "t": 35,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MSQ",
+  "q": "Which statements <b>correctly</b> apply Gestalt principles in interface design?",
+  "opts": [
+   "Placing related settings inside a shared bordered panel uses common region",
+   "Styling 'Cancel' and 'Pay' identically helps users tell them apart",
+   "Giving every link on a page a different colour uses similarity",
+   "Drawing a line that connects the steps of a checkout progress indicator uses connectedness"
+  ],
+  "ans": [
+   0,
+   3
+  ],
+  "exp": "Similarity groups elements that look alike, so links should share one style, not differ. For the same reason, identical styling makes a primary and a secondary action harder to tell apart.",
+  "t": 50,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "Under WCAG 2.x Level AA, what is the minimum contrast ratio for normal-size body text against its background?",
+  "opts": [
+   "3:1",
+   "4.5:1",
+   "7:1",
+   "10:1"
+  ],
+  "ans": 1,
+  "exp": "AA needs 4.5:1 for normal text and 3:1 for large text (at least 18 pt, or 14 pt bold). The stricter AAA level asks for 7:1.",
+  "t": 30,
+  "src": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MSQ",
+  "q": "Which text-and-background combinations <b>pass</b> WCAG 2.x Level AA contrast? (Large text = at least 18 pt, or 14 pt bold.)",
+  "opts": [
+   "16 px regular body text at 5:1",
+   "14 pt bold label at 3.1:1",
+   "24 px (18 pt) regular heading at 3.2:1",
+   "14 px regular caption at 3.5:1"
+  ],
+  "ans": [
+   0,
+   1,
+   2
+  ],
+  "exp": "Normal text needs at least 4.5:1, so the 3.5:1 caption fails. Large text, whether 18 pt regular or 14 pt bold, needs only 3:1.",
+  "t": 65,
+  "src": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "Among people of Northern European ancestry, red–green colour vision deficiency affects roughly:",
+  "opts": [
+   "1 in 1,000 men and almost no women",
+   "1 in 12 men and 1 in 200 women",
+   "1 in 20 men and 1 in 20 women",
+   "1 in 200 men and 1 in 12 women"
+  ],
+  "ans": 1,
+  "exp": "In a typical audience of men, several will struggle to tell red from green, so colour must never be the only cue.",
+  "t": 35,
+  "src": "https://medlineplus.gov/genetics/condition/color-vision-deficiency"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "Why is red–green colour vision deficiency far more common in men than in women?",
+  "opts": [
+   "The genes involved are on the X chromosome, and men have only one X, so one altered copy is enough",
+   "Men's eyes have fewer rods",
+   "It is caused by screen use, which is higher in men",
+   "Women's lenses filter red light"
+  ],
+  "ans": 0,
+  "exp": "It is inherited in an X-linked pattern. A woman usually needs altered copies on both X chromosomes to be affected.",
+  "t": 45,
+  "src": "https://medlineplus.gov/genetics/condition/color-vision-deficiency"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "A sign-up form signals an invalid entry only by turning the field's border red. What is the most important accessibility fix?",
+  "opts": [
+   "Play a sound only",
+   "Add a text error message (and an icon) next to the field, so colour is not the only cue",
+   "Use a brighter red",
+   "Make the border thicker but keep it the only cue"
+  ],
+  "ans": 1,
+  "exp": "WCAG's 'Use of Color' guideline says information must not be conveyed by colour alone. Text also helps screen-reader users when it is linked to the field.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "WCAG 2.x (Level AA) requires that text can be resized, without assistive technology, up to what size without loss of content or function?",
+  "opts": [
+   "150%",
+   "200%",
+   "300%",
+   "400%"
+  ],
+  "ans": 1,
+  "exp": "Success criterion 1.4.4 requires text to remain usable at 200% zoom, which matters for low-vision users. Layouts built with relative units cope best.",
+  "t": 40,
+  "src": "https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "Automatic sliding doors at a shopping-mall entrance serve wheelchair users, parents with prams and shoppers carrying bags in exactly the same way. Which principle of universal design does this best illustrate?",
+  "opts": [
+   "Tolerance for error",
+   "Size and space for approach and use",
+   "Perceptible information",
+   "Equitable use"
+  ],
+  "ans": 3,
+  "exp": "Equitable use means the same means of use for everyone, without singling anyone out. Power doors are a standard example of it.",
+  "t": 45,
+  "src": "https://universaldesign.ie/about-universal-design/the-7-principles"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "A text editor's 'Undo' command best reflects which principle of universal design?",
+  "opts": [
+   "Tolerance for error",
+   "Size and space for approach and use",
+   "Low physical effort",
+   "Equitable use"
+  ],
+  "ans": 0,
+  "exp": "Tolerance for error means minimising the hazards and consequences of accidental actions, for example through undo, fail-safes and warnings.",
+  "t": 35,
+  "src": "https://universaldesign.ie/about-universal-design/the-7-principles"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "Kerb ramps (curb cuts) built for wheelchair users turned out to help parents with prams, travellers with luggage and delivery workers too. This is known as the:",
+  "opts": [
+   "Hawthorne effect",
+   "Kuleshov effect",
+   "Curb-cut effect",
+   "Halo effect"
+  ],
+  "ans": 2,
+  "exp": "The curb-cut effect describes how features designed for disabled people often benefit everyone, which is a strong argument for inclusive design.",
+  "t": 30,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MSQ",
+  "q": "Which practices help <b>screen-reader</b> users navigate a website?",
+  "opts": [
+   "Giving informative images meaningful alt text",
+   "Using 'Click here' as the text of every link",
+   "Putting key text inside images instead of real text",
+   "Using a proper hierarchy of headings (H1, H2, H3)"
+  ],
+  "ans": [
+   0,
+   3
+  ],
+  "exp": "Screen readers read alt text and let users jump between headings and links. Text inside images is invisible to them, and identical 'Click here' links are meaningless when read out of context.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "'Poka-yoke' is a term introduced by Shigeo Shingo within the Toyota Production System. It means:",
+  "opts": [
+   "A workplace tidiness routine",
+   "Mistake-proofing: designing so errors are prevented or immediately detected",
+   "A just-in-time inventory card system",
+   "Continuous improvement meetings"
+  ],
+  "ans": 1,
+  "exp": "Poka-yoke devices make wrong actions impossible or immediately obvious, for example a part that fits only one way. Kanban, 5S and kaizen are other Toyota ideas.",
+  "t": 30,
+  "src": "https://www.leanblog.org/2024/02/shigeo-shingo-mistake-proofing-poka-yoke/"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MSQ",
+  "q": "Which of these are examples of <b>poka-yoke</b> (mistake-proofing)?",
+  "opts": [
+   "A three-pin plug whose larger earth pin lets it enter the socket only one way",
+   "A laminated instruction poster beside the machine",
+   "A sticker saying 'Please be careful'",
+   "A fuel-filler neck on unleaded-petrol cars that is too narrow for the larger leaded-petrol nozzle"
+  ],
+  "ans": [
+   0,
+   3
+  ],
+  "exp": "Poka-yoke makes the error physically impossible (a keyed plug, a narrow filler neck) or immediately obvious. Posters and warning stickers rely on attention and memory, so they are not mistake-proofing.",
+  "t": 50,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "Which approach is generally the <b>most effective</b> way to reduce errors with a hazardous product?",
+  "opts": [
+   "Write a more detailed manual",
+   "Train users more thoroughly",
+   "Add a warning label",
+   "Design the hazard out so the error cannot occur"
+  ],
+  "ans": 3,
+  "exp": "The hierarchy of controls ranks elimination and design changes above guards, which in turn rank above warnings and training, because the last two depend on people remembering.",
+  "t": 35,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "An email app asks 'Are you sure?' every time a message is deleted, and users now click 'Yes' without reading. A better design is usually to:",
+  "opts": [
+   "Add a second confirmation dialog",
+   "Make the dialog text longer",
+   "Delete immediately but offer a clear 'Undo' for a short time",
+   "Remove the delete function"
+  ],
+  "ans": 2,
+  "exp": "Frequent confirmations become habitual and stop working. Undo lets users recover from real mistakes without interrupting every routine action.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "A travel form asks for dates in a free-text box, and many users type them in different formats. The most error-proof fix is to:",
+  "opts": [
+   "Use a date picker or separate fields that accept only valid dates",
+   "Show an error message only after submission",
+   "Add instructions in small grey text",
+   "Accept any text and correct it later by hand"
+  ],
+  "ans": 0,
+  "exp": "Constraining input to valid values prevents format errors at the source, which is better than detecting them afterwards.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "Hospitals print look-alike drug names as 'hydrOXYzine' and 'hydrALAZINE'. This 'Tall Man lettering' mainly prevents:",
+  "opts": [
+   "Mode errors",
+   "Memory-lapse slips",
+   "Description-similarity slips, where similar-looking items are confused",
+   "Gulf of execution problems"
+  ],
+  "ans": 2,
+  "exp": "Capitalising the letters that differ draws the eye to the distinguishing part of similar names, so a nurse is less likely to pick the wrong drug.",
+  "t": 50,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "Many people used to leave their bank card in the ATM after taking their cash, because their goal was complete. The design fix used by most ATMs today is to:",
+  "opts": [
+   "Beep louder at the end",
+   "Add a sign reminding users to take the card",
+   "Return the card before dispensing the cash",
+   "Dispense cash and card at the same moment"
+  ],
+  "ans": 2,
+  "exp": "This is a post-completion error: once the main goal (cash) is achieved, people forget the leftover step. Reordering the steps makes taking the card part of reaching the goal.",
+  "t": 50,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "A team tests whether users can find items in a proposed menu hierarchy, presented as a text-only tree without any visual design. This method is:",
+  "opts": [
+   "A/B testing",
+   "A diary study",
+   "Eye tracking",
+   "Tree testing"
+  ],
+  "ans": 3,
+  "exp": "Tree testing measures findability of an information hierarchy on its own, without layout or visuals affecting the result. It is often used after card sorting.",
+  "t": 40,
+  "src": "https://nngroup.com/articles/card-sorting-tree-testing-differences"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "'Home › Kitchen › Cookware › Pressure cookers' shown at the top of a shopping page is a:",
+  "opts": [
+   "Hamburger menu",
+   "Carousel",
+   "Mega menu",
+   "Breadcrumb trail showing the page's place in the hierarchy"
+  ],
+  "ans": 3,
+  "exp": "Breadcrumbs show where users are and let them move up a level in one click. They are a secondary aid to navigation, not a replacement for it.",
+  "t": 30,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "A museum app lets visitors browse exhibits by floor and gallery. In Richard Saul Wurman's LATCH model, this organises information by:",
+  "opts": [
+   "Location",
+   "Time",
+   "Hierarchy",
+   "Alphabet"
+  ],
+  "ans": 0,
+  "exp": "LATCH lists five ways to organise information: Location, Alphabet, Time, Category and Hierarchy (magnitude). Organising by place suits physical spaces.",
+  "t": 35,
+  "src": "https://oreilly.com/library/view/universal-principles-of/9781592535873/xhtml/ch44.html"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "A website's links read 'Solutions', 'Resources' and 'Discover', and users click back and forth because they can't predict what lies behind them. The IA problem is weak:",
+  "opts": [
+   "Information scent",
+   "Contrast",
+   "Affordance of the cursor",
+   "Visual hierarchy"
+  ],
+  "ans": 0,
+  "exp": "Information scent is how well a label predicts its destination. Specific, user-language labels help people choose the right path first time.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "An e-commerce site lets shoppers narrow 2,000 kurtas by size, colour, fabric and price range at the same time. This navigation pattern is:",
+  "opts": [
+   "Faceted navigation (filters)",
+   "Breadcrumbs",
+   "A linear wizard",
+   "Tree testing"
+  ],
+  "ans": 0,
+  "exp": "Facets describe items along several independent attributes, so users can combine them in any order. This suits large catalogues better than a single fixed hierarchy.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "In a usability test, participants are asked to keep saying what they are looking at, thinking and trying to do while they work through tasks. This technique is:",
+  "opts": [
+   "A diary study",
+   "A focus group",
+   "Tree testing",
+   "The think-aloud protocol"
+  ],
+  "ans": 3,
+  "exp": "Thinking aloud reveals why users act as they do, such as their expectations and confusions, not just what they do.",
+  "t": 30,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "Jakob Nielsen's widely cited guidance says that testing with about 5 users finds roughly what share of a design's usability problems, and what does he recommend next?",
+  "opts": [
+   "100%; so one round is enough",
+   "About 50%; so test only with experts",
+   "About 85%; fix them and run another small round instead of one big test",
+   "About 25%; so always test with at least 50 users"
+  ],
+  "ans": 2,
+  "exp": "Returns diminish quickly after the first few users. Nielsen suggests spending a budget for 15 users on three iterative rounds of five.",
+  "t": 45,
+  "src": "https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "A banking app scores 72 on the System Usability Scale (SUS). How should this be read?",
+  "opts": [
+   "72% of tasks were completed successfully",
+   "Failing, since 72 is below a pass mark of 85",
+   "Slightly above the commonly cited average of about 68, so there is room to improve",
+   "Excellent, since anything above 50 is top-tier"
+  ],
+  "ans": 2,
+  "exp": "SUS combines 10 Likert-scale items into a 0–100 score that is not a percentage. Studies put the average around 68, and about 80 or above counts as excellent.",
+  "t": 55,
+  "src": "https://www.bentley.edu/centers/user-experience-center/what-every-client-should-know-about-sus-scores"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "A team wants to understand how commuters use a bus-tracking app across a whole month, including when and why they open it. The most suitable method is:",
+  "opts": [
+   "A diary study, with participants logging their use over the weeks",
+   "A single 30-minute lab usability test",
+   "A heuristic evaluation",
+   "Card sorting"
+  ],
+  "ans": 0,
+  "exp": "Diary studies capture behaviour and context over time in real settings, which a one-off session cannot.",
+  "t": 35,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "A classic empathy map is divided into four quadrants. They are:",
+  "opts": [
+   "Says, Thinks, Does, Feels",
+   "Discover, Define, Develop, Deliver",
+   "Plan, Do, Check, Act",
+   "Strengths, Weaknesses, Opportunities, Threats"
+  ],
+  "ans": 0,
+  "exp": "Empathy maps sort research observations about a user by what they say, think, do and feel, which often exposes contradictions such as saying one thing and doing another.",
+  "t": 30,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "Before building any speech software, a team tests a voice assistant concept by having a hidden researcher type the 'assistant's' replies in real time. This is:",
+  "opts": [
+   "Wizard of Oz prototyping",
+   "A/B testing",
+   "A cognitive walkthrough",
+   "Contextual design"
+  ],
+  "ans": 0,
+  "exp": "In Wizard of Oz testing a human secretly simulates the system, so the team can learn how people interact with a concept before investing in the technology.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MSQ",
+  "q": "Which research methods produce mainly <b>qualitative</b> insight?",
+  "opts": [
+   "Averages of 1–5 survey ratings",
+   "Ethnographic field observation",
+   "Semi-structured interviews",
+   "Analytics counts of button clicks"
+  ],
+  "ans": [
+   1,
+   2
+  ],
+  "exp": "Qualitative methods explain why people behave as they do through words and observations. Click counts and rating averages are quantitative: they tell you what and how much.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MSQ",
+  "q": "Which interview questions avoid leading the participant?",
+  "opts": [
+   "'Don't you think this button is confusing?'",
+   "'Walk me through how you usually pay your electricity bill.'",
+   "'Tell me about the last time you booked a bus ticket.'",
+   "'Would you use a feature that saved you time?'"
+  ],
+  "ans": [
+   1,
+   2
+  ],
+  "exp": "Good questions ask about real past behaviour in neutral words. Leading questions suggest an answer, and hypothetical 'would you' questions draw over-optimistic replies.",
+  "t": 50,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MSQ",
+  "q": "Which are standard <b>usability metrics</b> collected in a task-based test?",
+  "opts": [
+   "Error rate",
+   "Number of brand colours on the screen",
+   "Task success rate",
+   "Time on task"
+  ],
+  "ans": [
+   0,
+   2,
+   3
+  ],
+  "exp": "Effectiveness (success, errors) and efficiency (time) are the core usability measures, often paired with satisfaction scores such as SUS.",
+  "t": 35,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MSQ",
+  "q": "Which of these are among Jakob Nielsen's 10 usability heuristics?",
+  "opts": [
+   "Error prevention",
+   "Maximise the number of features on each screen",
+   "Visibility of system status",
+   "Make every screen look visually unique"
+  ],
+  "ans": [
+   0,
+   2
+  ],
+  "exp": "The heuristics also include consistency and standards, match with the real world, user control and freedom, and aesthetic and minimalist design, which unique screens and crammed features both violate.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MSQ",
+  "q": "Which statements of popular 'laws of UX' are correct?",
+  "opts": [
+   "Tesler's law: some complexity cannot be removed, only moved between the user and the system",
+   "Fitts' law: decision time grows with the number of choices",
+   "Jakob's law: users prefer your product to work like the others they already use",
+   "Miller's law: people can hold roughly 7 ± 2 items in short-term memory"
+  ],
+  "ans": [
+   0,
+   2,
+   3
+  ],
+  "exp": "The last statement describes Hick's law. Fitts' law concerns the time to reach a target given its distance and size.",
+  "t": 50,
+  "src": "https://lawsofux.com/jakobs-law/"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MSQ",
+  "q": "Which statements about the <b>Kano model</b> of customer satisfaction are correct?",
+  "opts": [
+   "Delighters must always be present, or customers become very dissatisfied",
+   "Basic (must-be) features cause dissatisfaction when missing but little delight when present",
+   "Performance features have no link to satisfaction",
+   "Basic features create strong delight whenever they are present"
+  ],
+  "ans": [
+   1
+  ],
+  "exp": "A clean hotel room is basic (expected, noticed only when missing). Faster Wi-Fi is a performance feature, where more is better. A free local snack is a delighter, which is not missed if absent and tends to become a basic expectation over time.",
+  "t": 50,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "In a service blueprint, the <b>line of visibility</b> separates:",
+  "opts": [
+   "Managers from front-line staff",
+   "Frontstage actions the customer can see from backstage actions they cannot",
+   "The customer's actions from the company's profits",
+   "Digital touchpoints from physical ones"
+  ],
+  "ans": 1,
+  "exp": "Blueprints add rows below the customer's journey for frontstage staff, backstage staff and support processes, divided by lines of interaction, visibility and internal interaction.",
+  "t": 40,
+  "src": "https://www.nngroup.com/articles/service-blueprinting-faq/"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MSQ",
+  "q": "Which characteristics make designing a <b>service</b> different from designing a physical product?",
+  "opts": [
+   "Inseparability: it is produced and consumed at the same time, often with the customer taking part",
+   "Perishability: an empty seat on today's flight cannot be sold tomorrow",
+   "Storability: services can be made in advance and kept in stock",
+   "Intangibility: it cannot be touched or owned in the same way"
+  ],
+  "ans": [
+   0,
+   1,
+   3
+  ],
+  "exp": "These traits (plus variability) mean service designers must manage capacity, staff behaviour and the moment of delivery, not just an object.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MSQ",
+  "q": "Which statements about ISO 7010 safety signs are correct?",
+  "opts": [
+   "A blue circle marks a prohibited action",
+   "A red circle with a diagonal bar means a prohibition",
+   "A blue triangle marks fire-fighting equipment",
+   "A yellow triangle means a warning"
+  ],
+  "ans": [
+   1,
+   3
+  ],
+  "exp": "Blue circles are mandatory actions (such as 'wear eye protection'), green rectangles mark safe conditions such as exits, and red squares mark fire equipment. Consistent shape–colour codes make signs readable across languages.",
+  "t": 45,
+  "src": "https://en.wikipedia.org/wiki/ISO_7010"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "On a large university campus, students orient themselves by a tall clock tower visible from most places. In Kevin Lynch's <i>The Image of the City</i>, the tower is a:",
+  "opts": [
+   "Edge",
+   "Node",
+   "Landmark",
+   "District"
+  ],
+  "ans": 2,
+  "exp": "Lynch's five elements of a mental map are paths, edges, districts, nodes and landmarks. Landmarks are external reference points seen from a distance.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/The_Image_of_the_City"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MSQ",
+  "q": "Classify these city features using Kevin Lynch's elements. Which are matched correctly?",
+  "opts": [
+   "A distinctive minaret visible across the city: landmark",
+   "A neighbourhood with a recognisable character: path",
+   "A river that bounds the old town: edge",
+   "A busy metro interchange where many routes meet: node"
+  ],
+  "ans": [
+   0,
+   2,
+   3
+  ],
+  "exp": "An area with a recognisable character is a district. Paths are channels of movement such as streets, and nodes are strategic junctions people enter.",
+  "t": 55,
+  "src": "https://en.wikipedia.org/wiki/The_Image_of_the_City"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "A 'You are here' map on a wall in a park confuses visitors: the path ahead of them appears at the bottom of the map. The best fix is to:",
+  "opts": [
+   "Make the map larger",
+   "Always place north at the top regardless of where the map is mounted",
+   "Orient the map so 'up' on the map points in the direction the viewer is facing (forward-up alignment)",
+   "Remove the 'You are here' marker"
+  ],
+  "ans": 2,
+  "exp": "Misaligned maps force people to mentally rotate them, which causes errors. Maps aligned with the viewer's forward direction are read faster and more accurately.",
+  "t": 50,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "A hospital ward uses two infusion pumps from different makers side by side: one numeric keypad has 1-2-3 on the top row (like a phone), the other has 7-8-9 on top (like a calculator). Nurses enter wrong doses. Which principle is violated?",
+  "opts": [
+   "Flexibility and efficiency of use",
+   "Consistency and standards",
+   "Aesthetic and minimalist design",
+   "Help and documentation"
+  ],
+  "ans": 1,
+  "exp": "Inconsistent layouts for the same task invite transfer errors, which can be fatal in medical devices. Standardising layouts across equipment prevents them.",
+  "t": 55,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MSQ",
+  "q": "An app is being designed for first-time smartphone users in rural India. Which choices are appropriate?",
+  "opts": [
+   "Support for local languages and voice input",
+   "Large primary buttons with clear feedback after each tap",
+   "Dense menus using technical jargon to save space",
+   "Icons paired with short text labels"
+  ],
+  "ans": [
+   0,
+   1,
+   3
+  ],
+  "exp": "Novice users benefit from redundant cues, familiar language, alternatives to typing and visible confirmation. Jargon-heavy, dense menus raise the barrier.",
+  "t": 50,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ERGO",
+  "sec": "MCQ",
+  "q": "A government office redesigns its service counter so wheelchair users can be served comfortably. Which feature is most important?",
+  "opts": [
+   "A step up to the counter",
+   "A lowered section of counter with knee clearance underneath",
+   "A higher counter with a glass screen",
+   "A bell to call staff"
+  ],
+  "ans": 1,
+  "exp": "Wheelchair users need a lower writing and transaction surface and space for their knees, so they can pull in close rather than reaching sideways.",
+  "t": 35,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MCQ",
+  "q": "An animator stretches a falling ball to twice its height but keeps its width unchanged, and the ball now looks like it is growing. What should change?",
+  "opts": [
+   "Remove all squash and stretch",
+   "Stretch it even more",
+   "Make it narrower as it stretches, so its volume appears constant",
+   "Change its colour while it falls"
+  ],
+  "ans": 2,
+  "exp": "Squash and stretch reads as flexible material only if the volume stays roughly the same: a shape that gets longer must get thinner, and a squashed shape must get wider.",
+  "t": 45,
+  "src": "https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MCQ",
+  "q": "Two characters push boxes of identical size, but one box must read as far heavier. Which timing choice best sells the weight?",
+  "opts": [
+   "Weight can be shown only through colour",
+   "The heavy box moves faster than the light one",
+   "Both boxes use exactly the same number of frames",
+   "The heavy box starts slowly after a long strain and moves over more frames; the light box moves off quickly"
+  ],
+  "ans": 3,
+  "exp": "Timing (how many frames an action takes) tells the audience about mass: heavy things resist starting and stopping, so they need more frames and effort.",
+  "t": 45,
+  "src": "https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MCQ",
+  "q": "A character's in-betweens are spaced exactly evenly between two key poses. How will the movement look?",
+  "opts": [
+   "Naturally easing in and out",
+   "Mechanical, at a constant speed, with abrupt starts and stops",
+   "Like it is following an arc",
+   "Full of anticipation"
+  ],
+  "ans": 1,
+  "exp": "Slow in and slow out needs more drawings close to the keys and fewer in the middle. Even spacing removes the acceleration and deceleration, so motion feels robotic.",
+  "t": 50,
+  "src": "https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MCQ",
+  "q": "A woman with long hair starts to run, and for a few frames her hair trails behind her head before catching up. Animators call this lag:",
+  "opts": [
+   "Drag",
+   "Solid drawing",
+   "Staging",
+   "Anticipation"
+  ],
+  "ans": 0,
+  "exp": "Drag belongs to follow-through and overlapping action: loose parts lag behind when the body starts moving and keep going after it stops.",
+  "t": 40,
+  "src": "https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MCQ",
+  "q": "In a dialogue scene, a listening character holds still, but the animator adds slight breathing and small eye movements so the character doesn't look frozen. This technique is called a:",
+  "opts": [
+   "Cycle",
+   "Breakdown",
+   "Moving hold",
+   "Smear frame"
+  ],
+  "ans": 2,
+  "exp": "A moving hold keeps a pose alive with small drifts, so a character does not look like a dead drawing on screen.",
+  "t": 40,
+  "src": "https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MCQ",
+  "q": "Johnston and Thomas warned against 'twins', where a character's left and right arms and legs mirror each other exactly. Which principle does this advice belong to?",
+  "opts": [
+   "Solid drawing",
+   "Slow in and slow out",
+   "Timing",
+   "Arcs"
+  ],
+  "ans": 0,
+  "exp": "Solid drawing is about form, weight and believable three-dimensional poses. Symmetrical poses look stiff and lifeless, so animators offset limbs.",
+  "t": 45,
+  "src": "https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MSQ",
+  "q": "Which of the twelve principles are mainly about how frames are <b>distributed in time</b> (timing and spacing)?",
+  "opts": [
+   "Timing",
+   "Appeal",
+   "Solid drawing",
+   "Slow in and slow out"
+  ],
+  "ans": [
+   0,
+   3
+  ],
+  "exp": "Timing sets how many frames an action takes, and slow in/slow out sets how they are spaced. Appeal and solid drawing concern design and form.",
+  "t": 45,
+  "src": "https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MSQ",
+  "q": "A walk cycle looks stiff and robotic. Which changes would make it more lifelike?",
+  "opts": [
+   "Move the head, hips and hands along gentle arcs rather than straight lines",
+   "Offset the timing of arms, hips and head with overlapping action",
+   "Make the left and right arms exact mirror images in every frame",
+   "Add a small secondary action, such as a bag swinging from the shoulder"
+  ],
+  "ans": [
+   0,
+   1,
+   3
+  ],
+  "exp": "Arcs, offsets and supporting secondary actions add life. Perfectly mirrored limbs ('twinning') make the walk look mechanical.",
+  "t": 60,
+  "src": "https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MCQ",
+  "q": "For animating flickering fire, splashing water or a chaotic explosion, many animators prefer the straight-ahead approach because it:",
+  "opts": [
+   "Requires no drawings",
+   "Keeps proportions and volumes perfectly controlled",
+   "Is the only way to animate on twos",
+   "Gives fluid, spontaneous motion that is hard to plan as fixed key poses"
+  ],
+  "ans": 3,
+  "exp": "Straight ahead means drawing frame after frame in sequence. Pose to pose gives better control of timing and composition, so it suits acting scenes.",
+  "t": 45,
+  "src": "https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MCQ",
+  "q": "A director asks for a character's pose to be clear even when the figure is filled in solid black. This 'silhouette test' checks:",
+  "opts": [
+   "Slow in and slow out",
+   "Squash and stretch",
+   "Arcs",
+   "Staging: whether the action reads clearly"
+  ],
+  "ans": 3,
+  "exp": "Strong staging presents one clear idea at a time. If arms overlap the body, the silhouette becomes unreadable, so animators open up the pose.",
+  "t": 40,
+  "src": "https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MCQ",
+  "q": "A cartoon character's eyes pop out and his jaw drops to the floor in a 'double take' of surprise. This most clearly uses:",
+  "opts": [
+   "Exaggeration",
+   "Straight-ahead action",
+   "Moving hold",
+   "Solid drawing"
+  ],
+  "ans": 0,
+  "exp": "Exaggeration pushes a pose or action beyond realism so the emotion reads instantly. It still has to suit the style of the film.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MCQ",
+  "q": "The twelve basic principles of animation were set out by Disney animators Ollie Johnston and Frank Thomas in which 1981 book?",
+  "opts": [
+   "<i>Understanding Comics</i>",
+   "<i>Film Form</i>",
+   "<i>The Animator's Survival Kit</i>",
+   "<i>The Illusion of Life</i>"
+  ],
+  "ans": 3,
+  "exp": "<i>The Illusion of Life: Disney Animation</i> (1981) collected the studio's practice from the 1930s onward. Richard Williams wrote <i>The Animator's Survival Kit</i>.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Disney_Animation:_The_Illusion_of_Life"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MCQ",
+  "q": "An 8-second shot is projected at 24 fps and animated on twos. How many drawings are needed (assuming no holds)?",
+  "opts": [
+   "48",
+   "96",
+   "192",
+   "384"
+  ],
+  "ans": 1,
+  "exp": "8 × 24 = 192 frames. On twos each drawing is held for two frames, so 192 ÷ 2 = 96 drawings.",
+  "t": 50,
+  "src": "https://www.idtech.com/blog/what-does-animating-on-ones-twos-and-threes-mean"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MCQ",
+  "q": "A 4-second sequence for PAL television (25 fps) is animated on twos. How many drawings does it need?",
+  "opts": [
+   "25",
+   "50",
+   "100",
+   "200"
+  ],
+  "ans": 1,
+  "exp": "4 × 25 = 100 frames, and on twos each drawing covers 2 frames, so 50 drawings. The frame rate of the delivery format changes the count.",
+  "t": 55,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MCQ",
+  "q": "At 24 fps, animating 'on threes' means a new drawing appears how many times per second?",
+  "opts": [
+   "6",
+   "8",
+   "12",
+   "24"
+  ],
+  "ans": 1,
+  "exp": "Each drawing is held for 3 frames, so 24 ÷ 3 = 8 drawings per second. Anime and limited animation often switch between ones, twos and threes.",
+  "t": 40,
+  "src": "https://www.idtech.com/blog/what-does-animating-on-ones-twos-and-threes-mean"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MCQ",
+  "q": "In a traditional animation studio, who usually draws the extreme poses of an action, and who completes the drawings between them?",
+  "opts": [
+   "The storyboard artist draws every frame",
+   "The colourist draws everything",
+   "The in-betweener draws the keys; the director fills the gaps",
+   "The key animator draws the keys; the in-betweener fills in the in-betweens"
+  ],
+  "ans": 3,
+  "exp": "Keys define the action and acting, and in-betweens create the smooth transition. In software this in-betweening is called tweening.",
+  "t": 30,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MCQ",
+  "q": "Between two key poses of a head turn, the animator first draws one pose that makes the head dip slightly as it turns, before adding the simple in-betweens. This intermediate pose is called a:",
+  "opts": [
+   "Breakdown",
+   "Cel",
+   "Hold",
+   "Cycle"
+  ],
+  "ans": 0,
+  "exp": "A breakdown decides how the motion travels between keys, such as its arc, overlap and spacing. It is what makes the movement feel natural rather than a straight blend.",
+  "t": 50,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MCQ",
+  "q": "Which document lists, frame by frame, which drawing is exposed on each frame, together with dialogue sounds and camera instructions?",
+  "opts": [
+   "The exposure sheet (X-sheet or dope sheet)",
+   "The style guide",
+   "The storyboard",
+   "The colour script"
+  ],
+  "ans": 0,
+  "exp": "The X-sheet is the timing master of traditional animation: one row per frame, with columns for layers, lip-sync and camera moves.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MCQ",
+  "q": "A digital animator sees faint, semi-transparent versions of the previous and next frames under the current drawing. This feature is:",
+  "opts": [
+   "Onion skinning",
+   "Chroma keying",
+   "Motion blur",
+   "Rotoscoping"
+  ],
+  "ans": 0,
+  "exp": "Onion skinning, named after thin onion-skin paper on a lightbox, helps judge spacing and arcs between frames.",
+  "t": 30,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MCQ",
+  "q": "Tracing over live-action film footage frame by frame to produce realistic animated movement is called:",
+  "opts": [
+   "Rotoscoping",
+   "Pixilation",
+   "Onion skinning",
+   "Clay animation"
+  ],
+  "ans": 0,
+  "exp": "Max Fleischer developed the rotoscope in the 1910s. The technique is still used for realistic motion and visual effects mattes.",
+  "t": 35,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MSQ",
+  "q": "Which statements about frame rates are correct?",
+  "opts": [
+   "PAL television in India and Europe uses 25 frames per second",
+   "Silent films all ran at one fixed standard of 24 fps",
+   "Peter Jackson's <i>The Hobbit</i> (2012) was shot and shown in some cinemas at 48 fps",
+   "NTSC television video runs at about 29.97 frames per second"
+  ],
+  "ans": [
+   0,
+   2,
+   3
+  ],
+  "exp": "24 fps became standard only with synchronised sound. Silent films were often shot and projected at slower, varying speeds, commonly around 16–20 fps.",
+  "t": 50,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MCQ",
+  "q": "A small disc has a bird painted on one side and an empty cage on the other. When the disc is twirled quickly on two strings, the bird appears inside the cage. This 19th-century toy is the:",
+  "opts": [
+   "Zoetrope",
+   "Kinetoscope",
+   "Praxinoscope",
+   "Thaumatrope"
+  ],
+  "ans": 3,
+  "exp": "The thaumatrope (1820s) shows two images blending into one when they alternate rapidly. It was an early demonstration of how vision merges quick successive images.",
+  "t": 30,
+  "src": "https://en.wikipedia.org/wiki/Thaumatrope"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MCQ",
+  "q": "Optical toys such as the zoetrope and phenakistoscope have traditionally been explained in design and film courses by which idea?",
+  "opts": [
+   "The moiré effect",
+   "Parallax",
+   "Persistence of vision",
+   "Chromatic aberration"
+  ],
+  "ans": 2,
+  "exp": "The classic textbook explanation is persistence of vision: each image lingers briefly. Modern perception research credits the brain's processing of apparent motion (the phi phenomenon and beta movement) for the illusion of continuous movement.",
+  "t": 35,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MSQ",
+  "q": "Which pre-cinema devices are correctly described?",
+  "opts": [
+   "Thaumatrope: a disc with a picture on each side, twirled on strings",
+   "Phenakistoscope: a small bound booklet riffled with the thumb",
+   "Zoetrope: a spinning cylinder with vertical slits and a strip of pictures inside",
+   "Praxinoscope: an inner ring of mirrors replaces the zoetrope's slits"
+  ],
+  "ans": [
+   0,
+   2,
+   3
+  ],
+  "exp": "The phenakistoscope (Plateau, 1832) is a slotted spinning disc viewed in a mirror. A riffled booklet is a flip book, patented as the kineograph in 1868.",
+  "t": 55,
+  "src": "https://en.wikipedia.org/wiki/Zoetrope"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MSQ",
+  "q": "Which of these devices <b>projected</b> images onto a wall or screen for an audience?",
+  "opts": [
+   "Thaumatrope",
+   "Magic lantern",
+   "Flip book",
+   "Zoetrope"
+  ],
+  "ans": [
+   1
+  ],
+  "exp": "The magic lantern, dating from the 17th century, projected painted glass slides with a light source and lens. The other three are viewed directly by one person or a small group.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MSQ",
+  "q": "Which shot choices tend to make a character look <b>small, weak or isolated</b>?",
+  "opts": [
+   "A tight close-up filling the frame with the character's face",
+   "A high-angle shot looking down on the character",
+   "A low-angle shot looking up at the character",
+   "An extreme long shot with the character tiny in a vast landscape"
+  ],
+  "ans": [
+   1,
+   3
+  ],
+  "exp": "Looking down and surrounding a figure with empty space diminish it. Low angles and big close-ups tend to give a character power or intimacy.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MCQ",
+  "q": "A shot frames a character from about the waist up, showing gestures as well as the face. This is a:",
+  "opts": [
+   "Extreme long shot",
+   "Medium shot",
+   "Extreme close-up",
+   "Insert shot"
+  ],
+  "ans": 1,
+  "exp": "Shot sizes run from extreme long (landscape), long (full body), medium (waist up), medium close-up (chest up) and close-up (face) to extreme close-up (a detail such as the eyes).",
+  "t": 30,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MCQ",
+  "q": "The camera looks straight down from directly above a dining table, showing the plates as a flat pattern. This is a:",
+  "opts": [
+   "Worm's-eye shot",
+   "Two-shot",
+   "Bird's-eye (overhead) shot",
+   "Over-the-shoulder shot"
+  ],
+  "ans": 2,
+  "exp": "An overhead view flattens space into graphic patterns and can make the scene feel detached or God-like.",
+  "t": 30,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MCQ",
+  "q": "A camera on a fixed tripod swivels horizontally from left to right to follow a cyclist. This movement is a:",
+  "opts": [
+   "Tilt",
+   "Zoom",
+   "Pan",
+   "Dolly"
+  ],
+  "ans": 2,
+  "exp": "A pan pivots horizontally and a tilt pivots vertically, both from a fixed position. A dolly moves the whole camera, and a zoom changes the lens's focal length.",
+  "t": 30,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MSQ",
+  "q": "In which camera movements does the camera itself <b>travel through space</b>?",
+  "opts": [
+   "Dolly (tracking) shot",
+   "Pan",
+   "Zoom",
+   "Crane (boom) shot"
+  ],
+  "ans": [
+   0,
+   3
+  ],
+  "exp": "Dollies and cranes move the camera, so foreground and background shift against each other (parallax). A pan only rotates the camera, and a zoom only changes magnification.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MCQ",
+  "q": "In Hitchcock's <i>Vertigo</i> (1958), the camera tracks backwards while the lens zooms in to keep the subject the same size, so the background seems to stretch away. This is the:",
+  "opts": [
+   "Crash zoom",
+   "Dolly zoom",
+   "Rack focus",
+   "Whip pan"
+  ],
+  "ans": 1,
+  "exp": "Because the camera moves while the zoom compensates, perspective changes while framing stays the same. Since <i>Vertigo</i> it has been used to show dizziness or sudden realisation.",
+  "t": 40,
+  "src": "https://www.studiobinder.com/blog/what-is-the-vertigo-effect/"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MCQ",
+  "q": "Within a single shot, focus shifts from a ringing phone in the foreground to a startled character in the background. This technique is a:",
+  "opts": [
+   "Rack (pull) focus",
+   "Dolly zoom",
+   "Jump cut",
+   "Split diopter"
+  ],
+  "ans": 0,
+  "exp": "A rack focus moves the plane of sharp focus during the shot, guiding the viewer's attention from one subject to another without cutting.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MCQ",
+  "q": "In Lev Kuleshov's experiment, the same expressionless close-up of actor Ivan Mozzhukhin was cut against a bowl of soup, a girl in a coffin and a woman on a divan. Audiences praised his acting of hunger, grief and desire. What does this show?",
+  "opts": [
+   "Close-ups are always more emotional than long shots",
+   "Viewers read meaning into a shot from the shots around it, so editing creates emotion",
+   "Sound is essential for emotion in film",
+   "Silent actors exaggerated their expressions"
+  ],
+  "ans": 1,
+  "exp": "The Kuleshov effect shows that juxtaposition, not the single image, shapes interpretation. Soviet filmmakers built their theory of montage on it.",
+  "t": 55,
+  "src": "https://en.wikipedia.org/wiki/Kuleshov_effect"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MSQ",
+  "q": "Which editing techniques are correctly described?",
+  "opts": [
+   "Eyeline match: a slow dissolve between two unrelated locations",
+   "Cutaway: a brief shot of something else in the scene that interrupts the main action",
+   "Cross-cutting: alternating between two actions happening at the same time in different places",
+   "J-cut: the next scene's sound starts before its picture appears"
+  ],
+  "ans": [
+   1,
+   2,
+   3
+  ],
+  "exp": "An eyeline match cuts from a character looking off-screen to what they are looking at. In an L-cut, the outgoing scene's sound carries on over the next picture.",
+  "t": 50,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MCQ",
+  "q": "A scene ends by gradually darkening the image to complete black before the next scene begins. Conventionally this signals:",
+  "opts": [
+   "Two events happening simultaneously",
+   "The end of a sequence or a significant passage of time",
+   "A character's point of view",
+   "A continuity error"
+  ],
+  "ans": 1,
+  "exp": "Fades and dissolves are slower, more noticeable transitions than straight cuts, so they act like punctuation: a full stop at the end of a section.",
+  "t": 30,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MCQ",
+  "q": "A correct exposure is f/8 at 1/125 s, ISO 100. The photographer opens the aperture to f/5.6 for a softer background. To keep the same exposure at ISO 100, the shutter speed should be:",
+  "opts": [
+   "1/60 s",
+   "1/125 s",
+   "1/250 s",
+   "1/500 s"
+  ],
+  "ans": 2,
+  "exp": "f/8 to f/5.6 is one stop wider, which doubles the light, so the exposure time must be halved: 1/125 s becomes 1/250 s.",
+  "t": 60,
+  "src": "https://camera-wiki.org/wiki/F-stop"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MCQ",
+  "q": "By the 'sunny 16' rule, on a bright sunny day at f/16 with ISO 200, the correct shutter speed is approximately:",
+  "opts": [
+   "1/50 s",
+   "1/16 s",
+   "1/200 s",
+   "1/2000 s"
+  ],
+  "ans": 2,
+  "exp": "Sunny 16: at f/16 in full sun, the shutter speed is about 1/ISO, so 1/200 s (in practice the nearest setting, 1/250 s).",
+  "t": 50,
+  "src": "https://en.wikipedia.org/wiki/Sunny_16_rule"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MSQ",
+  "q": "From the same camera position, which changes <b>increase</b> depth of field?",
+  "opts": [
+   "Opening up from f/4 to f/1.8",
+   "Focusing on a subject that is farther away",
+   "Stopping down from f/2.8 to f/11",
+   "Zooming out to a wider (shorter) focal length"
+  ],
+  "ans": [
+   1,
+   2,
+   3
+  ],
+  "exp": "Depth of field grows with a smaller aperture, a greater focus distance and a shorter focal length. Opening the aperture makes it shallower.",
+  "t": 55,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MSQ",
+  "q": "In classic three-point lighting for an interview, which statements are correct?",
+  "opts": [
+   "The key light is the main, strongest source that models the face",
+   "The fill light softens the shadows created by the key",
+   "The back (rim) light separates the subject from the background",
+   "The fill light must always be brighter than the key"
+  ],
+  "ans": [
+   0,
+   1,
+   2
+  ],
+  "exp": "Fill is normally weaker than key, and their ratio sets the mood: a low ratio looks bright and even, a high one dramatic.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "ANIM",
+  "sec": "MCQ",
+  "q": "A photographer shoots under household tungsten bulbs (about 3200 K) with the camera's white balance set to daylight (about 5500 K). The photos will look:",
+  "opts": [
+   "Perfectly neutral",
+   "Blue or cool",
+   "Green",
+   "Orange or warm"
+  ],
+  "ans": 3,
+  "exp": "Lower colour temperatures are warmer (more orange). A camera balanced for daylight renders tungsten light orange unless white balance is set to tungsten.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "SCI",
+  "sec": "MCQ",
+  "q": "Ice cubes float in a glass of water because:",
+  "opts": [
+   "Ice is less dense than liquid water, since water expands as it freezes",
+   "Cold things always rise",
+   "The glass pushes the ice upward",
+   "Ice contains trapped air bubbles that make all ice float in any liquid"
+  ],
+  "ans": 0,
+  "exp": "Water is unusual: its solid form (about 0.92 g/cm³) is less dense than the liquid. That is also why frozen pipes and bottles crack, since the water expands as it freezes.",
+  "t": 30,
+  "src": "standard reference"
+ },
+ {
+  "cat": "SCI",
+  "sec": "MCQ",
+  "q": "A steel ship floats even though steel is about eight times denser than water. Why?",
+  "opts": [
+   "The engines push it upward",
+   "Its hollow hull displaces a weight of water equal to the ship's total weight",
+   "Paint on the hull repels water",
+   "Steel becomes lighter in seawater"
+  ],
+  "ans": 1,
+  "exp": "By Archimedes' principle, the upthrust equals the weight of water displaced. A hollow hull encloses a large volume, so the ship's average density, steel plus air, is less than that of water.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "SCI",
+  "sec": "MSQ",
+  "q": "At a recycling plant, shredded plastics are dropped into a tank of fresh water (density 1.0 g/cm³) to separate them. Which of these will <b>float</b>?",
+  "opts": [
+   "Rigid PVC (about 1.4 g/cm³)",
+   "HDPE (about 0.95 g/cm³)",
+   "Polypropylene (about 0.90 g/cm³)",
+   "PET (about 1.38 g/cm³)"
+  ],
+  "ans": [
+   1,
+   2
+  ],
+  "exp": "Materials less dense than water float. This float–sink step separates polyolefin caps and labels (PP, PE) from PET bottle flakes, which sink.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "SCI",
+  "sec": "MCQ",
+  "q": "A solid wooden cube with 10 cm sides has a mass of 600 g and floats upright in fresh water (1 g/cm³). How deep below the waterline does its bottom face sit?",
+  "opts": [
+   "4 cm",
+   "6 cm",
+   "8 cm",
+   "10 cm"
+  ],
+  "ans": 1,
+  "exp": "The cube's density is 600 g ÷ 1000 cm³ = 0.6 g/cm³, so 60% of its volume is submerged: 0.6 × 10 cm = 6 cm.",
+  "t": 60,
+  "src": "standard reference"
+ },
+ {
+  "cat": "SCI",
+  "sec": "MCQ",
+  "q": "On a cold morning, a steel park bench feels much colder to sit on than a wooden bench beside it, although both are at the same temperature. Why?",
+  "opts": [
+   "Steel conducts heat away from your body much faster than wood",
+   "The steel bench is at a lower temperature",
+   "Wood produces heat",
+   "Steel reflects body heat back"
+  ],
+  "ans": 0,
+  "exp": "The feeling of 'cold' is the rate of heat loss from the skin. Good conductors draw heat away quickly, which is why handles of cooking tools use wood or plastic.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "SCI",
+  "sec": "MCQ",
+  "q": "A vacuum flask keeps tea hot for hours. Which pairing of feature and heat-transfer route is correct?",
+  "opts": [
+   "The vacuum between the walls stops conduction and convection; the silvered surfaces reduce radiation",
+   "The stopper stops radiation; the vacuum stops evaporation",
+   "The vacuum stops radiation; the silvering stops conduction",
+   "The silvering heats the tea"
+  ],
+  "ans": 0,
+  "exp": "Conduction and convection need a material medium, so the vacuum blocks them. Shiny surfaces reflect infrared radiation, and the stopper limits convection and evaporation at the top.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "SCI",
+  "sec": "MSQ",
+  "q": "Which of these keep heat in mainly by <b>trapping still air</b>?",
+  "opts": [
+   "An aluminium heat sink on a laptop processor",
+   "A woollen sweater",
+   "The gap in a double-glazed window",
+   "A foam polystyrene cup"
+  ],
+  "ans": [
+   1,
+   2,
+   3
+  ],
+  "exp": "Still air is a poor conductor, so fibres, cavities and foam bubbles insulate well. A finned aluminium heat sink does the opposite: it spreads heat out and gives it away.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "SCI",
+  "sec": "MCQ",
+  "q": "A tight metal lid on a glass jar can often be loosened by running hot water over the lid for a minute. Why does this work?",
+  "opts": [
+   "The glass expands more and pushes the lid off",
+   "The metal lid expands more than the glass when heated, so the fit loosens",
+   "Heat makes the metal softer than rubber",
+   "Hot water dissolves the seal completely"
+  ],
+  "ans": 1,
+  "exp": "Metals have a higher coefficient of thermal expansion than glass, so the lid grows more than the neck. Designers allow for unequal expansion with gaps and expansion joints.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "SCI",
+  "sec": "MCQ",
+  "q": "A child stands between a small lamp and a wall. To make her shadow on the wall <b>larger</b>, she should:",
+  "opts": [
+   "Move closer to the wall",
+   "Use a larger, more diffuse lamp",
+   "Move closer to the lamp",
+   "Stand perfectly still"
+  ],
+  "ans": 2,
+  "exp": "With a small light source, the closer the object is to the source, the more it blocks the spreading rays and the larger its shadow. This is the principle behind shadow puppetry.",
+  "t": 30,
+  "src": "standard reference"
+ },
+ {
+  "cat": "SCI",
+  "sec": "MCQ",
+  "q": "'AMBULANCE' is often painted in mirror-reversed letters on the front of the vehicle. This is because:",
+  "opts": [
+   "A plane mirror reverses left and right, so drivers ahead read it correctly in their rear-view mirrors",
+   "It reflects headlights better",
+   "Mirror writing is easier to read from far away",
+   "It is a legal requirement in every country"
+  ],
+  "ans": 0,
+  "exp": "A plane mirror produces an upright, same-size image that is laterally inverted. Writing the word reversed means the reflection reads normally.",
+  "t": 35,
+  "src": "standard reference"
+ },
+ {
+  "cat": "SCI",
+  "sec": "MCQ",
+  "q": "A swimming pool looks shallower than it really is when viewed from the side. The cause is:",
+  "opts": [
+   "Refraction: light from the bottom bends away from the normal as it leaves water for air",
+   "The water's colour absorbing light",
+   "Diffraction around the pool edge",
+   "Reflection from the water surface"
+  ],
+  "ans": 0,
+  "exp": "The eye traces the bent rays back in straight lines, so the bottom appears raised. Seen from directly above, water looks about three-quarters as deep as it really is, and even shallower at a slant, which is why pools have depth markings.",
+  "t": 50,
+  "src": "standard reference"
+ },
+ {
+  "cat": "SCI",
+  "sec": "MCQ",
+  "q": "Shops and blind road corners use convex mirrors, and car side mirrors often warn 'Objects in mirror are closer than they appear'. Why?",
+  "opts": [
+   "Convex mirrors produce inverted images",
+   "Convex mirrors magnify objects",
+   "Convex mirrors reflect only nearby objects",
+   "A convex mirror gives a wider field of view, so images are smaller and seem farther away"
+  ],
+  "ans": 3,
+  "exp": "Convex mirrors always form upright, reduced, virtual images, trading size for coverage. The smaller image makes drivers judge cars to be farther away than they are.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "SCI",
+  "sec": "MSQ",
+  "q": "Which everyday effects are caused mainly by <b>refraction</b>?",
+  "opts": [
+   "You see your face in a still bathroom mirror",
+   "A glass prism splits white light into colours",
+   "A small bulb casts a sharp-edged shadow",
+   "A straw in a glass of water looks bent at the surface"
+  ],
+  "ans": [
+   1,
+   3
+  ],
+  "exp": "Refraction is the bending of light as it changes speed between media. Different colours bend by slightly different amounts, which is dispersion. Mirror images are reflection, and sharp shadows show that light travels in straight lines.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "SCI",
+  "sec": "MCQ",
+  "q": "Door handles are fitted on the edge farthest from the hinges because:",
+  "opts": [
+   "It looks more balanced",
+   "A longer distance from the pivot gives a larger turning moment for the same force",
+   "The door is thinner there",
+   "It reduces the door's weight"
+  ],
+  "ans": 1,
+  "exp": "Moment = force × perpendicular distance from the pivot. Pushing near the hinge needs a much larger force to open the same door.",
+  "t": 30,
+  "src": "standard reference"
+ },
+ {
+  "cat": "SCI",
+  "sec": "MCQ",
+  "q": "A 30 kg child sits 2 m from the pivot of a seesaw. Where must a 40 kg child sit on the other side to balance it?",
+  "opts": [
+   "1.0 m from the pivot",
+   "1.5 m from the pivot",
+   "2.0 m from the pivot",
+   "2.7 m from the pivot"
+  ],
+  "ans": 1,
+  "exp": "For balance the moments must be equal: 30 × 2 = 40 × d, so d = 60 ÷ 40 = 1.5 m. The heavier child sits closer to the pivot.",
+  "t": 50,
+  "src": "standard reference"
+ },
+ {
+  "cat": "SCI",
+  "sec": "MSQ",
+  "q": "Which lever classes are matched correctly? (Class 1: pivot in the middle; class 2: load in the middle; class 3: effort in the middle.)",
+  "opts": [
+   "Fishing rod: class 2",
+   "Wheelbarrow: class 1",
+   "Tweezers: class 3",
+   "Scissors: class 3"
+  ],
+  "ans": [
+   2
+  ],
+  "exp": "Tweezers and fishing rods are class 3, a wheelbarrow is class 2 (load between wheel and handles), and scissors are class 1 (pivot in the middle). Class 3 levers trade force for speed and range of movement.",
+  "t": 50,
+  "src": "standard reference"
+ },
+ {
+  "cat": "SCI",
+  "sec": "MSQ",
+  "q": "Which designs work by <b>spreading a force over a larger area</b> to reduce pressure?",
+  "opts": [
+   "Wide, low-pressure tyres on a tractor",
+   "Broad padded straps on a heavy backpack",
+   "Snowshoes",
+   "The sharp point of a drawing pin"
+  ],
+  "ans": [
+   0,
+   1,
+   2
+  ],
+  "exp": "Pressure = force ÷ area. Large contact areas stop sinking and soreness, while a sharp point does the opposite and concentrates force to pierce.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "SCI",
+  "sec": "MCQ",
+  "q": "In a hydraulic car jack, a force of 100 N is applied to a small piston of area 2 cm². The large piston has an area of 50 cm². What force can it exert (ignoring friction)?",
+  "opts": [
+   "250 N",
+   "1000 N",
+   "2500 N",
+   "5000 N"
+  ],
+  "ans": 2,
+  "exp": "By Pascal's principle the pressure is the same throughout the fluid: 100 N ÷ 2 cm² = 50 N/cm², and 50 × 50 cm² = 2500 N. The small piston must move 25 times farther.",
+  "t": 60,
+  "src": "standard reference"
+ },
+ {
+  "cat": "SCI",
+  "sec": "MCQ",
+  "q": "When you drink through a straw, the liquid rises mainly because:",
+  "opts": [
+   "Sucking lowers the air pressure inside the straw, and atmospheric pressure on the drink's surface pushes it up",
+   "Liquids always rise in narrow tubes to any height",
+   "Your mouth pulls the liquid by suction force acting directly on it",
+   "The straw attracts liquid by magnetism"
+  ],
+  "ans": 0,
+  "exp": "Suction is really a pressure difference: the atmosphere does the pushing. This is why a straw would not work on the Moon.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "SCI",
+  "sec": "MCQ",
+  "q": "The concrete wall of a dam is much thicker at the bottom than at the top because:",
+  "opts": [
+   "The top needs to be light for boats",
+   "Water is colder at the bottom",
+   "Concrete is cheaper near the ground",
+   "Water pressure increases with depth"
+  ],
+  "ans": 3,
+  "exp": "Pressure in a liquid is ρgh, so it grows steadily with depth. Water tanks and aquarium walls also need to be strongest near the base.",
+  "t": 30,
+  "src": "standard reference"
+ },
+ {
+  "cat": "SCI",
+  "sec": "MSQ",
+  "q": "Which statements about <b>sound</b> are correct?",
+  "opts": [
+   "Sound cannot travel through a vacuum",
+   "A higher frequency is heard as a higher pitch",
+   "Sound travels faster than light",
+   "Sound travels faster in steel than in air"
+  ],
+  "ans": [
+   0,
+   1,
+   3
+  ],
+  "exp": "Sound is a vibration passed through a medium, and it travels faster in stiffer materials. Light is about a million times faster, which is why we see lightning before hearing thunder.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "SCI",
+  "sec": "MCQ",
+  "q": "You see a lightning flash and hear the thunder 3 seconds later. Taking the speed of sound in air as about 340 m/s, roughly how far away was the lightning?",
+  "opts": [
+   "About 100 m",
+   "About 340 m",
+   "About 1 km",
+   "About 3 km"
+  ],
+  "ans": 2,
+  "exp": "The light arrives almost instantly, so distance ≈ 340 m/s × 3 s ≈ 1,020 m, about 1 km. A rough rule is 3 seconds per kilometre.",
+  "t": 50,
+  "src": "standard reference"
+ },
+ {
+  "cat": "SCI",
+  "sec": "MCQ",
+  "q": "An empty hall with bare concrete walls is very echoey. Adding curtains, upholstered seats and fabric-covered panels reduces the echo mainly because these materials:",
+  "opts": [
+   "Block sound from entering the hall",
+   "Raise the pitch of voices",
+   "Make sound travel faster",
+   "Absorb sound energy in their soft, porous fibres instead of reflecting it"
+  ],
+  "ans": 3,
+  "exp": "Hard, smooth surfaces reflect sound and soft, porous ones absorb it. Acoustic designers balance the two to get the right reverberation for speech or music.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "SCI",
+  "sec": "MSQ",
+  "q": "Which statements correctly explain Earth's seasons?",
+  "opts": [
+   "In summer, the Sun's rays strike your hemisphere more directly",
+   "Earth's axis is tilted by about 23.5° to its orbit",
+   "Earth is much closer to the Sun during the northern summer",
+   "In summer, days are longer than nights"
+  ],
+  "ans": [
+   0,
+   1,
+   3
+  ],
+  "exp": "Seasons come from axial tilt, not distance: Earth is actually closest to the Sun in early January, during the northern winter.",
+  "t": 50,
+  "src": "standard reference"
+ },
+ {
+  "cat": "SCI",
+  "sec": "MCQ",
+  "q": "In June it is summer in India. What season is it in Australia then?",
+  "opts": [
+   "Summer",
+   "Spring",
+   "The same season as India",
+   "Winter"
+  ],
+  "ans": 3,
+  "exp": "The hemispheres have opposite seasons: when the northern hemisphere is tilted towards the Sun, the southern one is tilted away.",
+  "t": 25,
+  "src": "standard reference"
+ },
+ {
+  "cat": "SCI",
+  "sec": "MCQ",
+  "q": "An architect in Delhi (about 28.6° N) fits a horizontal overhang above a south-facing window. What does it achieve?",
+  "opts": [
+   "It blocks the sun equally all year",
+   "It blocks the high summer sun but lets the low winter sun shine in",
+   "It blocks the winter sun but admits summer sun",
+   "It has no effect, because the sun is always overhead in Delhi"
+  ],
+  "ans": 1,
+  "exp": "North of the Tropic of Cancer the noon sun is always to the south, high in summer and low in winter. A well-sized overhang therefore shades in summer and admits warmth in winter. This is a basic passive-solar strategy.",
+  "t": 60,
+  "src": "standard reference"
+ },
+ {
+  "cat": "SCI",
+  "sec": "MSQ",
+  "q": "Which of these are examples of <b>sublimation</b> (solid turning directly into gas)?",
+  "opts": [
+   "Water boiling in a kettle",
+   "Dry ice (solid CO₂) giving off fog at a party",
+   "An ice cube melting into a puddle",
+   "Naphthalene mothballs slowly shrinking in a cupboard"
+  ],
+  "ans": [
+   1,
+   3
+  ],
+  "exp": "Sublimation skips the liquid stage. Melting is solid to liquid and boiling is liquid to gas.",
+  "t": 40,
+  "src": "standard reference"
+ },
+ {
+  "cat": "SCI",
+  "sec": "MCQ",
+  "q": "Inside a refrigerator, heat is taken out of the food compartment mainly because:",
+  "opts": [
+   "Cold air is made by a fan",
+   "The insulation produces cold",
+   "The refrigerant freezes inside the coils",
+   "The refrigerant evaporates in the coils inside, absorbing heat, and later condenses in the coils outside, releasing it"
+  ],
+  "ans": 3,
+  "exp": "Evaporation absorbs latent heat and condensation releases it. The compressor drives this cycle, which is why the coils at the back of a fridge feel warm.",
+  "t": 55,
+  "src": "standard reference"
+ },
+ {
+  "cat": "SCI",
+  "sec": "MCQ",
+  "q": "A desert air cooler (water-soaked pads with a fan) works well in dry May heat but poorly in humid monsoon weather. Why?",
+  "opts": [
+   "The fan spins slower in humidity",
+   "Monsoon air is too cold",
+   "Humid air is already close to saturation, so less water evaporates and less heat is absorbed",
+   "Rainwater is less dense"
+  ],
+  "ans": 2,
+  "exp": "Evaporative cooling depends on how much more water vapour the air can hold. In humid air evaporation slows, and so does the cooling.",
+  "t": 45,
+  "src": "standard reference"
+ },
+ {
+  "cat": "SCI",
+  "sec": "MCQ",
+  "q": "A hot-glue gun bonds parts quickly because its glue stick is:",
+  "opts": [
+   "A liquid that evaporates into a gas",
+   "A powder that reacts with water",
+   "A thermoplastic that melts when heated and solidifies again within seconds as it cools",
+   "A thermoset that must cure for 24 hours"
+  ],
+  "ans": 2,
+  "exp": "Hot-melt adhesives use a reversible change of state: liquid for flowing into the joint, solid for holding. No solvent has to evaporate.",
+  "t": 30,
+  "src": "standard reference"
+ }
+]

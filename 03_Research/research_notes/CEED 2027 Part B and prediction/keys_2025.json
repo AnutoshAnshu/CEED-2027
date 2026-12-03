@@ -1,0 +1,271 @@
+{
+  "year": 2025,
+  "exam_date": "2025-01-19",
+  "exam_time": "09:00-12:00 IST",
+  "paper_pdf": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2025_Question_Paper.pdf",
+  "key_pdf": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2025_Answer_Key.pdf",
+  "key_status": "final (document title: 'CEED 2025 FINAL ANSWER KEY'; final key released 2025-01-29 17:00 per brochure)",
+  "date_source": "https://www.ceed.iitb.ac.in/2025/downloads/CEED2025_Brochure.pdf",
+  "sections": [
+    {
+      "type": "NAT",
+      "from": 1,
+      "to": 8,
+      "marks": 4,
+      "neg": 0
+    },
+    {
+      "type": "MSQ",
+      "from": 9,
+      "to": 18,
+      "marks": 4,
+      "neg": -1,
+      "partial": true
+    },
+    {
+      "type": "MCQ",
+      "from": 19,
+      "to": 44,
+      "marks": 3,
+      "neg": -0.5
+    }
+  ],
+  "answers": {
+    "1": {
+      "type": "NAT",
+      "value": 2,
+      "min": 2,
+      "max": 2
+    },
+    "2": {
+      "type": "NAT",
+      "value": 10,
+      "min": 10,
+      "max": 10
+    },
+    "3": {
+      "type": "NAT",
+      "value": 9,
+      "min": 9,
+      "max": 9
+    },
+    "4": {
+      "type": "NAT",
+      "value": 11,
+      "min": 11,
+      "max": 11
+    },
+    "5": {
+      "type": "NAT",
+      "value": 48,
+      "min": 48,
+      "max": 48
+    },
+    "6": {
+      "type": "NAT",
+      "value": 96,
+      "min": 96,
+      "max": 96
+    },
+    "7": {
+      "type": "NAT",
+      "value": 30,
+      "min": 30,
+      "max": 30
+    },
+    "8": {
+      "type": "NAT",
+      "value": 41.4,
+      "min": 41.4,
+      "max": 41.4
+    },
+    "9": {
+      "type": "MSQ",
+      "value": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "10": {
+      "type": "MSQ",
+      "value": [
+        "B",
+        "D"
+      ]
+    },
+    "11": {
+      "type": "MSQ",
+      "value": [
+        "A",
+        "D"
+      ]
+    },
+    "12": {
+      "type": "MSQ",
+      "value": [
+        "A",
+        "B"
+      ]
+    },
+    "13": {
+      "type": "MSQ",
+      "value": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    "14": {
+      "type": "MSQ",
+      "value": [
+        "A",
+        "C"
+      ]
+    },
+    "15": {
+      "type": "MSQ",
+      "value": [
+        "B",
+        "C"
+      ]
+    },
+    "16": {
+      "type": "MSQ",
+      "value": [
+        "B",
+        "D"
+      ]
+    },
+    "17": {
+      "type": "MSQ",
+      "value": [
+        "A",
+        "D"
+      ]
+    },
+    "18": {
+      "type": "MSQ",
+      "value": [
+        "C",
+        "D"
+      ]
+    },
+    "19": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "20": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "21": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "22": {
+      "type": "MCQ",
+      "value": "A"
+    },
+    "23": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "24": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "25": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "26": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "27": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "28": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "29": {
+      "type": "MCQ",
+      "value": "A"
+    },
+    "30": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "31": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "32": {
+      "type": "MCQ",
+      "value": "D"
+    },
+    "33": {
+      "type": "MCQ",
+      "value": "D"
+    },
+    "34": {
+      "type": "MCQ",
+      "value": "A"
+    },
+    "35": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "36": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "37": {
+      "type": "MCQ",
+      "value": "D"
+    },
+    "38": {
+      "type": "MCQ",
+      "value": "A"
+    },
+    "39": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "40": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "41": {
+      "type": "MCQ",
+      "value": null,
+      "dropped": true,
+      "marks_to_all": 3,
+      "note": "DROPPED (+3 marks awarded to all)"
+    },
+    "42": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "43": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "44": {
+      "type": "MCQ",
+      "value": "A"
+    }
+  },
+  "dropped": [
+    41
+  ],
+  "uncertain": [],
+  "notes": [
+    "NAT column is headed 'KEY RANGE' but each NAT entry is a single value; min=max.",
+    "Q41: score +3 for every candidate regardless of response.",
+    "Key transcribed via two independent WebFetch reads of the official PDF (direct download blocked); both reads identical."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+ "sec": "MCQ",
+ "mod": "spatial",
+ "cat": "SPO",
+ "q": "Figure 1 shows a pattern on a square grid. The grid is then stretched, without tearing or folding, into the shape in Figure 2; corners A, B, C and D stay matched and every cell becomes the matching cell of the stretched grid. Which option shows the pattern on the stretched grid?",
+ "figs": [
+  "fig1.png",
+  "fig2.png"
+ ],
+ "ans": 0,
+ "exp": "Label each cell by its column from A towards B and its row from A towards D, then find the same column and row on the stretched grid; ignore the new shape of the cells. Of the wrong options, one mirrors the pattern left to right, one moves a single filled cell to its neighbour, and one keeps the cells but turns the red diagonal the other way.",
+ "t": 75,
+ "figcaps": [
+  "Figure 1",
+  "Figure 2"
+ ],
+ "opts_img": [
+  "o0.png",
+  "o1.png",
+  "o2.png",
+  "o3.png"
+ ],
+ "id": "GRID_warp"
+}

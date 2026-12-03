@@ -1,0 +1,16 @@
+{
+ "sec": "NAT",
+ "mod": "obs",
+ "cat": "OBS",
+ "q": "The figure shows shoe soles seen from above, scattered and turned at random. There are three designs. A <b>complete pair</b> is one left and one right sole of the same design. How many complete pairs can be made?",
+ "figs": [
+  "fig.png"
+ ],
+ "ans": {
+  "v": 5,
+  "tol": 0
+ },
+ "exp": "Work design by design. For each sole, find the toe end and the side the big toe is on (the longer side of the slanted toe line), then turn it upright in your head: big toe on the right means a left sole. plain: 2 left, 2 right, so 2; striped: 2 left, 1 right, so 1; ring at the toe: 4 left, 2 right, so 2. Total = 5. Turning a sole never changes left into right; only a mirror image would.",
+ "t": 110,
+ "id": "PAIRS_count"
+}

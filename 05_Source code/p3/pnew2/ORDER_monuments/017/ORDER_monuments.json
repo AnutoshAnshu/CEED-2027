@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ENV",
+ "q": "Arrange these monuments from <b>north to south</b>.<br><b>P</b> Hemis Monastery, Ladakh<br><b>Q</b> Gol Gumbaz, Vijayapura<br><b>R</b> Shore Temple, Mahabalipuram<br><b>S</b> Khajuraho temples",
+ "figs": [],
+ "ans": 2,
+ "exp": "By latitude (\u00b0N), north to south: Hemis Monastery, Ladakh (33.9), Khajuraho temples (24.9), Gol Gumbaz, Vijayapura (16.8), Shore Temple, Mahabalipuram (12.6).",
+ "t": 45,
+ "opts_txt": [
+  "S \u2192 P \u2192 Q \u2192 R",
+  "Q \u2192 S \u2192 P \u2192 R",
+  "P \u2192 S \u2192 Q \u2192 R",
+  "P \u2192 Q \u2192 S \u2192 R"
+ ],
+ "id": "ORDER_monuments"
+}

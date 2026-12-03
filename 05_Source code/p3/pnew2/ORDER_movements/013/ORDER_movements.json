@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ART",
+ "q": "Arrange these art and design movements in the order in which they <b>began</b>, earliest first.<br><b>P</b> Rococo<br><b>Q</b> Romanticism<br><b>R</b> Realism<br><b>S</b> Art Nouveau",
+ "figs": [],
+ "ans": 1,
+ "exp": "Approximate start dates: Rococo (1730), Romanticism (1800), Realism (1848), Art Nouveau (1890).",
+ "t": 45,
+ "opts_txt": [
+  "P \u2192 Q \u2192 S \u2192 R",
+  "P \u2192 Q \u2192 R \u2192 S",
+  "Q \u2192 P \u2192 R \u2192 S",
+  "P \u2192 R \u2192 Q \u2192 S"
+ ],
+ "id": "ORDER_movements"
+}

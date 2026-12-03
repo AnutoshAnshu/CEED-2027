@@ -1,0 +1,19 @@
+{
+ "sec": "MCQ",
+ "mod": "pattern",
+ "cat": "PAT",
+ "q": "Which option replaces the question mark?",
+ "figs": [
+  "fig.png"
+ ],
+ "ans": 0,
+ "exp": "Three things change at once, and each has its own rule. The arrow turns 90\u00b0 clockwise each step; the red dot jumps 3 corners clockwise each step; and blue bars go 1, 2, 3, 2, 1, \u2026 (up and down). Track one feature at a time across all five frames, predict it for the sixth, and eliminate options feature by feature.",
+ "t": 70,
+ "opts_img": [
+  "o0.png",
+  "o1.png",
+  "o2.png",
+  "o3.png"
+ ],
+ "id": "SERIES_fig"
+}

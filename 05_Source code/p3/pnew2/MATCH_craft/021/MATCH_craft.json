@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "CRAFT",
+ "q": "Match each craft with the state it is most associated with.<br><b>P</b> Aranmula mirror<br><b>Q</b> Pattachitra<br><b>R</b> Paithani saree<br><b>S</b> Channapatna toys<br><b>i</b> Maharashtra<br><b>ii</b> Kerala<br><b>iii</b> Karnataka<br><b>iv</b> Odisha",
+ "figs": [],
+ "ans": 3,
+ "exp": "Aranmula mirror: Kerala; Pattachitra: Odisha; Paithani saree: Maharashtra; Channapatna toys: Karnataka. Fix the pairs you are surest of first; that usually leaves only one option.",
+ "t": 50,
+ "opts_txt": [
+  "P\u2013iii, Q\u2013iv, R\u2013ii, S\u2013i",
+  "P\u2013iv, Q\u2013iii, R\u2013i, S\u2013ii",
+  "P\u2013iv, Q\u2013i, R\u2013ii, S\u2013iii",
+  "P\u2013ii, Q\u2013iv, R\u2013i, S\u2013iii"
+ ],
+ "id": "MATCH_craft"
+}

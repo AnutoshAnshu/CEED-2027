@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ART",
+ "q": "Arrange these art and design movements in the order in which they <b>began</b>, earliest first.<br><b>P</b> Renaissance<br><b>Q</b> Baroque<br><b>R</b> Bauhaus<br><b>S</b> Memphis Group",
+ "figs": [],
+ "ans": 2,
+ "exp": "Approximate start dates: Renaissance (1400), Baroque (1600), Bauhaus (1919), Memphis Group (1981).",
+ "t": 45,
+ "opts_txt": [
+  "P \u2192 R \u2192 Q \u2192 S",
+  "P \u2192 S \u2192 R \u2192 Q",
+  "P \u2192 Q \u2192 R \u2192 S",
+  "Q \u2192 P \u2192 R \u2192 S"
+ ],
+ "id": "ORDER_movements"
+}

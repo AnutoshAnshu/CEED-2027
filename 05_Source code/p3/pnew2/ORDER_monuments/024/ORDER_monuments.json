@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ENV",
+ "q": "Arrange these monuments from <b>north to south</b>.<br><b>P</b> Basilica of Bom Jesus, Goa<br><b>Q</b> Brihadisvara Temple, Thanjavur<br><b>R</b> Mahabodhi Temple, Bodh Gaya<br><b>S</b> Charminar, Hyderabad",
+ "figs": [],
+ "ans": 1,
+ "exp": "By latitude (\u00b0N), north to south: Mahabodhi Temple, Bodh Gaya (24.7), Charminar, Hyderabad (17.4), Basilica of Bom Jesus, Goa (15.5), Brihadisvara Temple, Thanjavur (10.8).",
+ "t": 45,
+ "opts_txt": [
+  "S \u2192 R \u2192 P \u2192 Q",
+  "R \u2192 S \u2192 P \u2192 Q",
+  "R \u2192 S \u2192 Q \u2192 P",
+  "R \u2192 P \u2192 S \u2192 Q"
+ ],
+ "id": "ORDER_monuments"
+}

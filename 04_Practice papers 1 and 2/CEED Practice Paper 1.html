@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CEED Part A Practice Paper 1</title>
+<style>
+:root{
+  --bg:#f6f5f2; --panel:#ffffff; --ink:#1b1b1f; --muted:#6b6b73; --line:#d9d7d1;
+  --accent:#2b4eff; --accent-ink:#ffffff; --good:#1f8a4c; --bad:#c23b3b; --warn:#a35b00; --mark:#6b3fd1;
+  --chip:#eceae5; --radius:12px;
+  font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#141416; --panel:#1d1d21; --ink:#ececf0; --muted:#9a9aa3; --line:#34343b; --chip:#2a2a30; --accent:#6f86ff; }
+}
+:root[data-theme=dark]{ --bg:#141416; --panel:#1d1d21; --ink:#ececf0; --muted:#9a9aa3; --line:#34343b; --chip:#2a2a30; --accent:#6f86ff; color-scheme:dark }
+:root[data-theme=light]{ --bg:#f6f5f2; --panel:#ffffff; --ink:#1b1b1f; --muted:#6b6b73; --line:#d9d7d1; --chip:#eceae5; --accent:#2b4eff; color-scheme:light }
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{min-height:100vh;line-height:1.5;font-size:16px}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:1100px;margin:0 auto;padding:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+h1{font-size:28px;line-height:1.2;margin:0 0 8px;letter-spacing:-.01em}
+h2{font-size:18px;margin:0 0 10px}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+.btn{border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:10px 16px;border-radius:10px}
+.btn:hover{border-color:var(--ink)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.ghost{background:transparent}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+table.rules{width:100%;border-collapse:collapse;margin:12px 0}
+table.rules th,table.rules td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;font-size:14px}
+.modes{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.mode{border:1px solid var(--line);border-radius:var(--radius);padding:16px;background:var(--panel);text-align:left}
+.mode:hover{border-color:var(--accent)}
+.mode b{display:block;font-size:17px;margin-bottom:4px}
+/* exam */
+.topbar{position:sticky;top:0;z-index:5;background:var(--panel);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.title{font-weight:700;font-size:15px;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:8px;background:var(--chip)}
+.timer.low{background:var(--bad);color:#fff}
+.tabs{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+.tab{border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:6px 12px;border-radius:999px;font-size:14px}
+.tab.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.layout{display:grid;grid-template-columns:1fr 280px;gap:16px;align-items:start}
+.qhead{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.badge{font-size:12px;padding:3px 8px;border-radius:999px;background:var(--chip);color:var(--muted)}
+.qtext{font-size:17px;margin:4px 0 14px}
+.fig{max-width:100%;height:auto;color:var(--ink);display:block;margin:6px 0 14px}
+.fig-mini{color:var(--ink);display:block}
+.opts{display:grid;gap:10px}
+.opts.visual{grid-template-columns:repeat(4,minmax(0,1fr))}
+.opt{display:flex;gap:12px;align-items:center;border:1.5px solid var(--line);border-radius:10px;padding:12px;background:var(--panel);text-align:left;color:var(--ink);width:100%}
+.opt .key{flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;font-weight:700;font-size:13px}
+.opts.msq .opt .key{border-radius:6px}
+.opt.sel{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 8%,var(--panel))}
+.opt.sel .key{background:var(--accent);border-color:var(--accent);color:#fff}
+.opts.visual .opt{flex-direction:column;justify-content:center}
+.opt.right{border-color:var(--good)} .opt.wrong{border-color:var(--bad)}
+.nat{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.nat input{font:inherit;font-size:22px;width:180px;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink);font-variant-numeric:tabular-nums}
+.keypad{display:grid;grid-template-columns:repeat(4,52px);gap:6px;margin-top:10px}
+.keypad button{padding:10px 0;border:1px solid var(--line);border-radius:8px;background:var(--chip);color:var(--ink)}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.actions .spacer{flex:1}
+.palette .grid{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.pal{aspect-ratio:1;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:8px;font-size:13px;font-weight:600}
+.pal.ans{background:var(--good);border-color:var(--good);color:#fff}
+.pal.skip{border-color:var(--bad);color:var(--bad)}
+.pal.mark{background:var(--mark);border-color:var(--mark);color:#fff}
+.pal.mark.ans{box-shadow:inset 0 0 0 3px var(--good)}
+.pal.cur{outline:2px solid var(--ink);outline-offset:1px}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:6px;font-size:12px;color:var(--muted);margin:12px 0}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;border:1px solid var(--line)}
+.legend .l-ans::before{background:var(--good);border-color:var(--good)} .legend .l-skip::before{border-color:var(--bad)} .legend .l-mark::before{background:var(--mark);border-color:var(--mark)}
+.feedback{margin-top:16px;padding:14px;border-radius:10px;background:var(--chip)}
+.feedback.ok{border-left:4px solid var(--good)} .feedback.no{border-left:4px solid var(--bad)}
+table.data{border-collapse:collapse;margin:10px 0;font-size:15px}
+table.data th,table.data td{border:1px solid var(--line);padding:4px 12px;text-align:center}
+/* results */
+.score{font-size:56px;font-weight:800;letter-spacing:-.02em;line-height:1}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}
+.stat{background:var(--chip);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:22px}
+.bar{height:8px;border-radius:4px;background:var(--chip);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent)}
+.modrow{display:grid;grid-template-columns:1fr 120px 60px;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
+.verdict{padding:12px 14px;border-radius:10px;margin:12px 0;font-weight:600}
+.verdict.pass{background:color-mix(in srgb,var(--good) 14%,var(--panel));color:var(--good)}
+.verdict.fail{background:color-mix(in srgb,var(--bad) 12%,var(--panel));color:var(--bad)}
+.rev{border-top:1px solid var(--line);padding:16px 0}
+.rev .qtext{font-size:15px}
+.tag{font-weight:700;font-size:13px}
+.tag.ok{color:var(--good)} .tag.no{color:var(--bad)} .tag.na{color:var(--muted)}
+.hide{display:none!important}
+@media (max-width:820px){
+  .layout{grid-template-columns:1fr}
+  .palette{order:2}
+  .opts.visual{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .modes{grid-template-columns:1fr}
+  h1{font-size:24px}
+}
+</style>
+</head>
+<body>
+
+<!-- START -->
+<section id="start" class="wrap">
+  <div class="card">
+    <p class="small muted" style="margin:0 0 6px">CEED 2027 · Part A · Practice Paper 1</p>
+    <h1>Timed practice in the real 2027 pattern</h1>
+    <p class="muted">44 original questions written around the question types that recur most in CEED 2017–2026. They are not official CEED questions. Marking follows the official 2027 brochure.</p>
+    <table class="rules">
+      <tr><th>Section</th><th>Questions</th><th>Correct</th><th>Wrong</th><th>Max</th></tr>
+      <tr><td>NAT (type a number)</td><td>8</td><td>+4</td><td>0</td><td>32</td></tr>
+      <tr><td>MSQ (one or more correct)</td><td>10</td><td>+4, partial +3/+2/+1</td><td>−1</td><td>40</td></tr>
+      <tr><td>MCQ (exactly one correct)</td><td>26</td><td>+3</td><td>−0.5</td><td>78</td></tr>
+      <tr><th>Total</th><th>44</th><th></th><th></th><th>150</th></tr>
+    </table>
+    <p class="small muted">MSQ partial credit: you only score if every option you tick is correct. +3 for 3 of 4 when all four are correct, +2 for 2 correct when 3+ are correct, +1 for 1 correct when 2+ are correct. Any wrong tick scores −1.</p>
+    <div class="modes">
+      <button class="mode" id="go-exam"><b>Exam mode</b><span class="muted small">60-minute timer, no feedback until you submit. Scored with the official marking, compared with recent GEN cut-offs (48–54).</span></button>
+      <button class="mode" id="go-learn"><b>Learn mode</b><span class="muted small">No timer. Check each answer as you go and read the method behind it, linked to your playbook module.</span></button>
+    </div>
+    <p id="history" class="small muted" style="margin-top:14px"></p>
+  </div>
+</section>
+
+<!-- EXAM -->
+<section id="exam" class="hide">
+  <div class="topbar"><div class="wrap">
+    <div class="title" id="mode-title">CEED Part A · Practice Paper 1</div>
+    <div class="timer" id="timer">60:00</div>
+    <button class="btn primary" id="submit">Submit</button>
+  </div></div>
+  <div class="wrap">
+    <div class="tabs" id="tabs"></div>
+    <div class="layout">
+      <div class="card" id="qcard"></div>
+      <aside class="card palette">
+        <h2>Questions</h2>
+        <div class="grid" id="palette"></div>
+        <div class="legend"><span class="l-ans">Answered</span><span class="l-skip">Seen, not answered</span><span class="l-mark">Marked for review</span><span>Not visited</span></div>
+        <p class="small muted" id="counts"></p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section id="results" class="wrap hide"></section>
+
+<script>
+// CEED Part A practice paper 1 — original questions modelled on recurring past-paper archetypes.
+const SHAPE_F = '<path d="M20 15 H80 V30 H35 V45 H65 V60 H35 V85 H20 Z" fill="currentColor"/>';
+const box = (inner, t = '') => `<svg viewBox="0 0 100 100" width="92" height="92" class="fig-mini"><rect x="1" y="1" width="98" height="98" rx="8" fill="none" stroke="var(--line)"/><g transform="${t}">${inner}</g></svg>`;
+const word = (t, tr) => `<svg viewBox="0 0 220 60" width="200" height="56"><g transform="${tr}"><text x="110" y="42" font-size="34" font-weight="700" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="currentColor">${t}</text></g></svg>`;
+
+const MODULES = {
+  M1: 'M1 Surface and edge counting', M2: 'M2 Cube stacks and shape counting', M3: 'M3 Fold, cut and unfold',
+  M4: 'M4 Nets and dice', M5: 'M5 Views, shadows and sections', M6: 'M6 Rotation, mirror and tiling',
+  M7: 'M7 Mechanisms and physics', M8: 'M8 Materials and manufacturing', M9: 'M9 Reasoning and NAT arithmetic',
+  M10: 'M10 Fonts, colour and gestalt', M11: 'M11 Ergonomics, UX and media', M12: 'M12 Culture GK'
+};
+
+const QUESTIONS = [
+// ---------------- NAT (8) ----------------
+{ sec: 'NAT', mod: 'M2',
+  q: 'How many triangles are there in the figure below?',
+  fig: `<svg viewBox="0 0 400 280" width="320" class="fig"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M200 20 L40 260 H360 Z"/><path d="M200 20 L120 260 M200 20 L200 260 M200 20 L280 260"/><path d="M120 140 H280"/></g></svg>`,
+  ans: { v: 20, tol: 0 },
+  exp: 'Every triangle here uses the top vertex and has its base on one of the two horizontal lines. Five lines leave the apex, so each horizontal line gives C(5,2) = 10 triangles. Two horizontal lines give 2 × 10 = 20.' },
+{ sec: 'NAT', mod: 'M2',
+  q: 'A 5 × 5 × 5 wooden cube is painted red on all six faces and then cut into 125 unit cubes. How many unit cubes have <b>exactly two</b> painted faces?',
+  ans: { v: 36, tol: 0 },
+  exp: 'Two-face cubes sit along the 12 edges but not at the corners. Each edge has n − 2 = 3 of them, so 12 × 3 = 36. (Corners: 8 cubes with 3 faces; one face: 6(n−2)² = 54; none: (n−2)³ = 27.)' },
+{ sec: 'NAT', mod: 'M7',
+  q: 'Gear A (40 teeth) meshes with gear B (20 teeth). Gear C (30 teeth) is fixed on the same shaft as B, so B and C turn together. C meshes with gear D (10 teeth). If A makes 3 revolutions, how many revolutions does D make?',
+  ans: { v: 18, tol: 0 },
+  exp: 'A to B: 3 × 40/20 = 6 revolutions. C shares B’s shaft, so C also makes 6. C to D: 6 × 30/10 = 18 revolutions.' },
+{ sec: 'NAT', mod: 'M3',
+  q: 'A square sheet of paper is folded in half three times, each fold halving the folded stack. Two holes are then punched through all the layers, away from any fold line. How many holes are there when the sheet is unfolded?',
+  ans: { v: 16, tol: 0 },
+  exp: 'Three halving folds make 2³ = 8 layers. Each punch goes through all 8 layers, so 2 punches give 2 × 8 = 16 holes. A hole touching a fold line would merge with its mirror image, but these are clear of the folds.' },
+{ sec: 'NAT', mod: 'M1',
+  q: 'An L-shaped bracket is made by extruding an L-shaped outline (six straight edges) to a uniform thickness. A round hole is then drilled straight through the long arm, entering one flat face and leaving through the opposite face. How many surfaces does the finished bracket have?',
+  ans: { v: 9, tol: 0 },
+  exp: 'An extruded six-sided outline has 6 side faces plus 2 L-shaped end faces, making 8. A round through-hole adds 1 curved surface, so 9. The faces the hole passes through stay single faces, just with a hole in them.' },
+{ sec: 'NAT', mod: 'M9',
+  q: 'A city map is a grid of blocks 3 blocks wide and 2 blocks tall. Walking only along the streets, and only right or up, how many different shortest routes lead from the bottom-left corner to the top-right corner?',
+  ans: { v: 10, tol: 0 },
+  exp: 'Every shortest route is 3 rights and 2 ups in some order. The number of orders is C(5,2) = 10.' },
+{ sec: 'NAT', mod: 'M7',
+  q: 'A bicycle has a 44-tooth chainring, a 22-tooth rear sprocket and wheels 70 cm in diameter. How many <b>metres</b> does it travel when the pedals turn 5 times? (Take π = 22/7.)',
+  ans: { v: 22, tol: 0 },
+  exp: 'Each pedal turn drives the wheel 44/22 = 2 turns, so 5 pedal turns give 10 wheel turns. One wheel turn covers πd = 22/7 × 70 = 220 cm. 10 × 220 cm = 2200 cm = 22 m.' },
+{ sec: 'NAT', mod: 'M11',
+  q: 'An entrance has three steps, each 15 cm high. A wheelchair ramp with a 1:12 slope is to be built beside them. What is the minimum horizontal length of the ramp, in <b>metres</b>?',
+  ans: { v: 5.4, tol: 0.05 },
+  exp: 'Total rise = 3 × 15 = 45 cm. At 1:12, each unit of rise needs 12 units of run: 45 × 12 = 540 cm = 5.4 m.' },
+
+// ---------------- MSQ (10) ----------------
+{ sec: 'MSQ', mod: 'M6',
+  q: 'Which of the options are <b>simple rotations</b> (no mirroring) of the figure shown?',
+  fig: box(SHAPE_F),
+  opts: [box(SHAPE_F, 'rotate(90 50 50)'), box(SHAPE_F, 'translate(100 0) scale(-1 1)'), box(SHAPE_F, 'rotate(180 50 50)'), box(SHAPE_F, 'rotate(90 50 50) translate(100 0) scale(-1 1)')],
+  ans: [0, 2],
+  exp: 'Use the handedness test: pick the top bar, the middle bar and the stem, and check whether they still go round in the same direction. The 90° and 180° turns keep it, so they are rotations. The plain mirror image fails, and so does the mirror image that has also been turned: a turned mirror image is still a mirror image.' },
+{ sec: 'MSQ', mod: 'M4',
+  q: 'The net below folds into a cube. Which pairs of faces end up <b>opposite</b> each other?',
+  fig: `<svg viewBox="0 0 210 160" width="240" class="fig"><g fill="none" stroke="currentColor" stroke-width="2">
+    <rect x="5" y="55" width="50" height="50"/><rect x="55" y="55" width="50" height="50"/><rect x="105" y="55" width="50" height="50"/><rect x="155" y="55" width="50" height="50"/>
+    <rect x="55" y="5" width="50" height="50"/><rect x="55" y="105" width="50" height="50"/></g>
+    <g font-size="22" font-weight="700" text-anchor="middle" fill="currentColor" font-family="Helvetica, Arial, sans-serif">
+    <text x="30" y="88">1</text><text x="80" y="88">2</text><text x="130" y="88">3</text><text x="180" y="88">4</text><text x="80" y="38">5</text><text x="80" y="138">6</text></g></svg>`,
+  opts: ['1 and 3', '2 and 4', '5 and 6', '1 and 2'],
+  ans: [0, 1, 2],
+  exp: 'In a straight row of three squares, the first and third fold to opposite sides. Row 1-2-3 gives 1 opposite 3, and row 2-3-4 gives 2 opposite 4. Column 5-2-6 gives 5 opposite 6. Faces 1 and 2 share an edge, so they are adjacent.' },
+{ sec: 'MSQ', mod: 'M7',
+  q: 'Three gears A, B and C mesh in a line: A with B, and B with C. A turns clockwise. Which statements are true?',
+  opts: ['C turns clockwise.', 'B turns anticlockwise.', 'Replacing B with a bigger gear changes how fast C turns.', 'C’s speed depends only on A’s speed and the number of teeth on A and C.'],
+  ans: [0, 1, 3],
+  exp: 'Each mesh reverses direction: A is clockwise, B anticlockwise, C clockwise. B is an idler. It passes the motion on, so its size cancels out: C’s speed = A’s speed × (teeth on A ÷ teeth on C).' },
+{ sec: 'MSQ', mod: 'M7',
+  q: 'A flexible tube is used as a siphon to drain water from a tank into a bucket. Which conditions are <b>necessary</b> for it to keep flowing?',
+  opts: ['The tube is full of water, with no air gap, when the flow starts.', 'The outlet end is lower than the water surface in the tank.', 'The highest point of the tube is below the water surface in the tank.', 'The bucket stands lower than the bottom of the tank.'],
+  ans: [0, 1],
+  exp: 'A siphon needs an unbroken column of water, and its outlet must be below the tank’s water surface. The tube can rise above the surface: siphons normally go over the rim. The bucket only needs the outlet to sit below the tank’s water surface, not below the tank’s base.' },
+{ sec: 'MSQ', mod: 'M5',
+  q: 'A solid cube is cut by a single flat plane. Which shapes can the cut face have?',
+  opts: ['An equilateral triangle', 'A regular hexagon', 'A regular pentagon', 'A right-angled triangle'],
+  ans: [0, 1],
+  exp: 'Cutting off a corner through three points equally far along its three edges gives an equilateral triangle. A plane through the midpoints of six edges gives a regular hexagon. A pentagonal section is possible, but never a regular one. Triangular sections of a cube are always acute, so never right-angled.' },
+{ sec: 'MSQ', mod: 'M8',
+  q: 'Which processes are typically used to make a seamless stainless-steel tumbler (drinking cup) from flat sheet metal?',
+  opts: ['Blanking', 'Deep drawing', 'Blow moulding', 'Injection moulding'],
+  ans: [0, 1],
+  exp: 'A disc is blanked (cut) from the sheet, then deep drawn into a cup with a punch and die. Blow moulding and injection moulding are plastics processes.' },
+{ sec: 'MSQ', mod: 'M11',
+  q: 'A designer is setting dimensions for a city bus. Which choices are correct?',
+  opts: ['Seat width from the 95th percentile hip breadth', 'Seat height from the 95th percentile popliteal (back-of-knee) height', 'Doorway height from the 95th percentile standing height', 'Overhead grab-rail height from the 5th percentile standing overhead reach'],
+  ans: [0, 2, 3],
+  exp: 'Clearances such as seat width and doorway height use the 95th percentile so large users fit. Reach dimensions such as the grab rail use the 5th percentile so small users can reach. Seat height should come from the 5th percentile popliteal height, so short users’ feet reach the floor.' },
+{ sec: 'MSQ', mod: 'M10',
+  q: 'Which statements about colour are true?',
+  opts: ['Red light and green light mix to give yellow.', 'Cyan ink overprinted with magenta ink gives blue.', 'On a standard 0–360° hue wheel, green sits at 180°.', 'In the RGB light model, the complementary colour of blue is yellow.'],
+  ans: [0, 1, 3],
+  exp: 'Light mixes additively: R + G = yellow. Inks mix subtractively: C + M = blue. Green is at 120°; 180° is cyan. Blue’s complement contains the other two primaries, R + G, which is yellow.' },
+{ sec: 'MSQ', mod: 'M9',
+  q: 'A shop sold the following units of four products. Which statements are true?<table class="data"><tr><th>Product</th><th>2025</th><th>2026</th></tr><tr><td>P</td><td>200</td><td>250</td></tr><tr><td>Q</td><td>150</td><td>120</td></tr><tr><td>R</td><td>100</td><td>150</td></tr><tr><td>S</td><td>300</td><td>330</td></tr></table>',
+  opts: ['R had the highest percentage growth.', 'Total sales rose by more than 10%.', 'Q’s sales fell by 25%.', 'S had the largest increase in units.'],
+  ans: [0, 1],
+  exp: 'Growth: R +50%, P +25%, S +10%, Q −20%. So R grew fastest, and Q fell by 20% (30/150), not 25%. Total sales went from 750 to 850, a rise of 13.3%, which is more than 10%. In units, P and R each rose by 50 and S only by 30, so S did not have the largest increase.' },
+{ sec: 'MSQ', mod: 'M7',
+  q: 'Two children sit on opposite sides of a see-saw. Which pairs <b>balance</b>? (Mass, then distance from the pivot.)',
+  opts: ['30 kg at 2 m and 40 kg at 1.5 m', '20 kg at 3 m and 30 kg at 2 m', '25 kg at 2 m and 20 kg at 2.4 m', '10 kg at 4.5 m and 15 kg at 3 m'],
+  ans: [0, 1, 3],
+  exp: 'A see-saw balances when mass × distance is equal on both sides. 30 × 2 = 40 × 1.5 = 60. 20 × 3 = 30 × 2 = 60. 10 × 4.5 = 15 × 3 = 45. But 25 × 2 = 50 while 20 × 2.4 = 48, so that pair does not balance.' },
+
+// ---------------- MCQ (26) ----------------
+{ sec: 'MCQ', mod: 'M6',
+  q: 'A vertical mirror is placed to the right of the word below. Which option shows its reflection?',
+  fig: word('DESIGN', ''),
+  opts: [word('DESIGN', 'translate(220 0) scale(-1 1)'), word('DESIGN', 'translate(0 60) scale(1 -1)'), word('DESIGN', 'rotate(180 110 30)'), word('NGISED', '')],
+  ans: 0,
+  exp: 'A vertical mirror swaps left and right. The letter order reverses and every letter flips sideways, but nothing turns upside down. The upside-down version is a water image (top to bottom), the turned one is a 180° rotation, and NGISED reverses the letter order without flipping the letters.' },
+{ sec: 'MCQ', mod: 'M6',
+  q: 'The figure is rotated 90° clockwise and then flipped top-to-bottom. Which option shows the result?',
+  fig: box(SHAPE_F),
+  opts: [box(SHAPE_F, 'rotate(90 50 50)'), box(SHAPE_F, 'translate(0 100) scale(1 -1) rotate(90 50 50)'), box(SHAPE_F, 'translate(0 100) scale(1 -1)'), box(SHAPE_F, 'rotate(-90 50 50)')],
+  ans: 1,
+  exp: 'A rotation followed by a flip is a mirror image overall. Rotating 90° clockwise and then flipping top-to-bottom is the same as reflecting across the bottom-left-to-top-right diagonal. The options turned by 90° either way are plain rotations, and the one that is only flipped top-to-bottom misses the rotation.' },
+{ sec: 'MCQ', mod: 'M4',
+  q: 'A standard die (opposite faces add up to 7) shows 1 on top, 2 facing you and 3 on the right. It is tipped over its front edge towards you, so the face that was on top now faces you. Which number is now on top?',
+  opts: ['2', '4', '5', '6'], ans: 2,
+  exp: 'When tipped towards you, the back face comes up to the top. The back is opposite the front (2), so it is 7 − 2 = 5.' },
+{ sec: 'MCQ', mod: 'M9',
+  q: 'What comes next in the series 2, 6, 12, 20, 30, ?',
+  opts: ['40', '42', '44', '36'], ans: 1,
+  exp: 'Each term is n(n+1): 1×2, 2×3, 3×4, 4×5, 5×6, so the next is 6×7 = 42. Equivalently, the gaps 4, 6, 8, 10 continue with 12.' },
+{ sec: 'MCQ', mod: 'M9',
+  q: 'In a code, DESIGN is written as EFTJHO. How is CRAFT written in the same code?',
+  opts: ['DSBFU', 'DSBGU', 'BQZES', 'DTBGU'], ans: 1,
+  exp: 'Each letter moves one place forward: D→E, E→F and so on. So C→D, R→S, A→B, F→G, T→U, giving DSBGU.' },
+{ sec: 'MCQ', mod: 'M3',
+  q: 'A square sheet is folded once along its vertical centre line. A semicircle is cut out of the folded edge, centred on its midpoint. What does the unfolded sheet look like?',
+  opts: ['Two semicircular notches, one on each outer edge', 'One full circular hole at the centre of the sheet', 'Two separate circular holes side by side', 'One semicircular notch on the top edge'], ans: 1,
+  exp: 'A cut on the fold line opens into one shape that is symmetric about that line. The semicircle becomes a full circle, centred on the fold, at mid-height: the centre of the sheet.' },
+{ sec: 'MCQ', mod: 'M5',
+  q: 'A cone stands on its circular base on a table. What does its top view (plan) look like?',
+  opts: ['A triangle', 'A circle with a point at its centre', 'A circle only', 'A square with its diagonals'], ans: 1,
+  exp: 'From above you see the circular base outline. The apex shows as a point at the centre, where the sloping surface’s lines meet.' },
+{ sec: 'MCQ', mod: 'M5',
+  q: 'A 3 m vertical pole stands on level ground. Sunlight falls at 45° to the ground. How long is its shadow?',
+  opts: ['1.5 m', '3 m', '4.24 m', '6 m'], ans: 1,
+  exp: 'At 45°, the shadow length equals the height (tan 45° = 1), so 3 m. This is the rule behind every 45°-light shadow question.' },
+{ sec: 'MCQ', mod: 'M7',
+  q: 'A coin rolls without slipping once around the outside of an identical coin held fixed. How many full turns does the rolling coin make?',
+  opts: ['1', '2', '3', '½'], ans: 1,
+  exp: 'Rolling around the outside of a fixed circle gives R/r + 1 turns. For equal coins that is 1 + 1 = 2. The extra turn comes from going around the fixed coin.' },
+{ sec: 'MCQ', mod: 'M7',
+  q: 'A 600 N load hangs from a movable pulley block held up by 4 rope segments. Ignoring friction and the pulleys’ weight, what effort is needed on the free end of the rope?',
+  opts: ['600 N', '300 N', '150 N', '120 N'], ans: 2,
+  exp: 'Mechanical advantage = the number of rope segments holding up the movable block = 4. Effort = 600 ÷ 4 = 150 N.' },
+{ sec: 'MCQ', mod: 'M7',
+  q: 'A nutcracker has two arms hinged at one end. You squeeze at the far ends. Where should the nut go to crack it with the least hand force?',
+  opts: ['As close to the hinge as possible', 'Exactly halfway along the arms', 'Close to where your hand squeezes', 'It makes no difference'], ans: 0,
+  exp: 'In this lever the load sits between the hinge and your hand. Force × distance from the hinge balances on both sides, so a nut close to the hinge needs the least hand force.' },
+{ sec: 'MCQ', mod: 'M7',
+  q: 'Which mechanism turns continuous rotation into a back-and-forth (reciprocating) straight-line movement?',
+  opts: ['Ratchet and pawl', 'Cam and follower', 'Worm and wheel', 'Bevel gears'], ans: 1,
+  exp: 'A rotating cam pushes a follower up and down, or back and forth. A ratchet allows rotation one way only. A worm and wheel and bevel gears pass rotation on as rotation.' },
+{ sec: 'MCQ', mod: 'M8',
+  q: 'Which process is used to mass-produce hollow plastic drinking-water bottles?',
+  opts: ['Injection moulding only', 'Blow moulding', 'Extrusion', 'Rotational moulding'], ans: 1,
+  exp: 'Hollow bottles are blow moulded: a heated preform is blown out against the mould walls. Injection moulding makes the preform and solid parts. Extrusion makes constant profiles. Rotational moulding makes large tanks.' },
+{ sec: 'MCQ', mod: 'M8',
+  q: 'Channapatna toys from Karnataka are mainly made by:',
+  opts: ['Lost-wax casting in brass', 'Turning wood on a lathe and finishing with lac lacquer', 'Hand-moulding terracotta', 'Weaving cane strips'], ans: 1,
+  exp: 'Channapatna toys are turned from soft wood on a lathe and coloured with lac lacquer while still spinning. Lost-wax brass casting is the Dhokra technique.' },
+{ sec: 'MCQ', mod: 'M8',
+  q: 'A clothes hanger is made of two parts that a user must be able to take apart and put back together. Which joining method suits it best?',
+  opts: ['Welding', 'Riveting', 'Nut and bolt', 'Epoxy adhesive'], ans: 2,
+  exp: 'Joints that must come apart use fasteners such as nuts and bolts, screws or snap fits. Welding, rivets and adhesives are permanent.' },
+{ sec: 'MCQ', mod: 'M11',
+  q: 'A latch must stop young children opening a door but stay easy for adults to reach. At what height should it go?',
+  opts: ['Below the 5th percentile child’s reach', 'Above the 95th percentile child’s reach and below the 5th percentile adult’s reach', 'At the 50th percentile adult’s elbow height', 'Above the 95th percentile adult’s reach'], ans: 1,
+  exp: 'It must be out of reach of nearly all children (above the 95th percentile child) yet within reach of nearly all adults (below the 5th percentile adult).' },
+{ sec: 'MCQ', mod: 'M11',
+  q: 'For forceful work such as kneading dough, the work surface should be:',
+  opts: ['Above elbow height', 'At elbow height', 'Below elbow height', 'At shoulder height'], ans: 2,
+  exp: 'Forceful work goes below the elbow, so body weight helps. Light work suits elbow height, and precision work sits slightly above it.' },
+{ sec: 'MCQ', mod: 'M11',
+  q: 'By Fitts’s law, which on-screen button can be tapped fastest?',
+  opts: ['A small button close to the thumb', 'A large button far from the thumb', 'A large button close to the thumb', 'A small button far from the thumb'], ans: 2,
+  exp: 'Fitts’s law: the time to hit a target grows with its distance and shrinks with its size. Large and close is fastest.' },
+{ sec: 'MCQ', mod: 'M11',
+  q: 'A checkout screen must let the user pick <b>exactly one</b> of four payment methods, all visible at once. Which control fits best?',
+  opts: ['Checkboxes', 'Radio buttons', 'A toggle switch', 'A slider'], ans: 1,
+  exp: 'Radio buttons allow exactly one choice from a visible set. Checkboxes allow several, a toggle is a single on/off, and a slider sets a value in a range.' },
+{ sec: 'MCQ', mod: 'M11',
+  q: 'A cartoon ball flattens when it hits the floor and stretches as it falls. Which animation principle is this?',
+  opts: ['Anticipation', 'Squash and stretch', 'Staging', 'Secondary action'], ans: 1,
+  exp: 'Squash and stretch gives objects weight and flexibility: they squash on impact and stretch at speed.' },
+{ sec: 'MCQ', mod: 'M11',
+  q: 'Footage is played back at 24 fps. To make the action appear at one-quarter of its real speed, it should be shot at:',
+  opts: ['6 fps', '24 fps', '48 fps', '96 fps'], ans: 3,
+  exp: 'Slow motion means shooting faster than playback. At 96 fps, one real second fills 4 seconds of 24 fps playback, so the action runs at quarter speed.' },
+{ sec: 'MCQ', mod: 'M10',
+  q: 'In typography, the vertical space between lines of text is called:',
+  opts: ['Kerning', 'Tracking', 'Leading', 'x-height'], ans: 2,
+  exp: 'Leading (from the lead strips once placed between lines of metal type) is the line spacing. Kerning is the space between one pair of letters, and tracking is the even spacing across a whole word or line.' },
+{ sec: 'MCQ', mod: 'M10',
+  q: 'A logo is a circle drawn with a few gaps in its outline, yet viewers still see a complete circle. Which Gestalt principle explains this?',
+  opts: ['Proximity', 'Similarity', 'Closure', 'Figure–ground'], ans: 2,
+  exp: 'Closure: the mind fills gaps to see a complete, familiar shape.' },
+{ sec: 'MCQ', mod: 'M12',
+  q: 'Which option lists these movements from earliest to latest: Pop Art, Baroque, Bauhaus, Impressionism?',
+  opts: ['Baroque → Impressionism → Bauhaus → Pop Art', 'Impressionism → Baroque → Bauhaus → Pop Art', 'Baroque → Bauhaus → Impressionism → Pop Art', 'Baroque → Impressionism → Pop Art → Bauhaus'], ans: 0,
+  exp: 'Baroque (1600s) → Impressionism (1870s) → Bauhaus (1919–33) → Pop Art (1950s–60s).' },
+{ sec: 'MCQ', mod: 'M12',
+  q: 'Which option lists these monuments from north to south: Charminar, Meenakshi Temple, Qutub Minar, Mysore Palace?',
+  opts: ['Qutub Minar → Charminar → Mysore Palace → Meenakshi Temple', 'Qutub Minar → Mysore Palace → Charminar → Meenakshi Temple', 'Charminar → Qutub Minar → Meenakshi Temple → Mysore Palace', 'Qutub Minar → Charminar → Meenakshi Temple → Mysore Palace'], ans: 0,
+  exp: 'Delhi (about 28.5°N) → Hyderabad (17.4°N) → Mysuru (12.3°N) → Madurai (9.9°N).' },
+{ sec: 'MCQ', mod: 'M12',
+  q: 'Warli painting, made of white stick figures on an earthy background, is a tribal art form from:',
+  opts: ['Bihar', 'Maharashtra', 'Odisha', 'Madhya Pradesh'], ans: 1,
+  exp: 'Warli comes from the Warli community of Maharashtra. Madhubani is from Bihar, Pattachitra from Odisha, and Gond from Madhya Pradesh.' },
+];
+
+// Deterministic option shuffle so correct answers spread across A–D (explanations do not name option letters).
+(function(){
+  function rng(seed){ return function(){ seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  QUESTIONS.forEach(function(q, qi){
+    if (!q.opts || q.noShuffle) return;
+    const r = rng(2027 + qi * 7919), perm = [0,1,2,3];
+    for (let i = 3; i > 0; i--){ const j = Math.floor(r() * (i + 1)); const t = perm[i]; perm[i] = perm[j]; perm[j] = t; }
+    const newOpts = perm.map(function(k){ return q.opts[k]; });
+    const where = function(old){ return perm.indexOf(old); };
+    q.ans = Array.isArray(q.ans) ? q.ans.map(where).sort() : where(q.ans);
+    q.opts = newOpts;
+  });
+})();
+
+</script>
+<script>
+(() => {
+'use strict';
+const Q = QUESTIONS;
+const SECS = ['NAT','MSQ','MCQ'];
+const LETTERS = ['A','B','C','D'];
+const CUT = { low: 47.80, high: 53.97 };
+let mode = 'exam', cur = 0, timeLeft = 3600, tick = null;
+let state = Q.map(() => ({ visited:false, ans:null, mark:false, checked:false }));
+
+const $ = id => document.getElementById(id);
+const show = id => ['start','exam','results'].forEach(s => $(s).classList.toggle('hide', s !== id));
+const store = {
+  get(){ try { return JSON.parse(localStorage.getItem('ceedPP1') || '[]'); } catch(e){ return []; } },
+  add(r){ try { const a = store.get(); a.push(r); localStorage.setItem('ceedPP1', JSON.stringify(a.slice(-20))); } catch(e){} }
+};
+
+function answered(i){
+  const a = state[i].ans;
+  if (a === null) return false;
+  if (Array.isArray(a)) return a.length > 0;
+  return String(a).trim() !== '';
+}
+
+function scoreOne(i){
+  const q = Q[i], a = state[i].ans;
+  if (!answered(i)) return { m:0, res:'na' };
+  if (q.sec === 'NAT'){
+    const v = parseFloat(a);
+    const ok = !isNaN(v) && Math.abs(v - q.ans.v) <= q.ans.tol + 1e-9;
+    return { m: ok ? 4 : 0, res: ok ? 'ok' : 'no' };
+  }
+  if (q.sec === 'MCQ'){
+    return a === q.ans ? { m:3, res:'ok' } : { m:-0.5, res:'no' };
+  }
+  // MSQ official partial marking
+  const C = new Set(q.ans), S = a;
+  if (S.some(x => !C.has(x))) return { m:-1, res:'no' };
+  if (S.length === C.size) return { m:4, res:'ok' };
+  if (C.size === 4 && S.length === 3) return { m:3, res:'part' };
+  if (C.size >= 3 && S.length === 2) return { m:2, res:'part' };
+  if (C.size >= 2 && S.length === 1) return { m:1, res:'part' };
+  return { m:-1, res:'no' };
+}
+
+function start(m){
+  mode = m; cur = 0; timeLeft = 3600;
+  state = Q.map(() => ({ visited:false, ans:null, mark:false, checked:false }));
+  $('mode-title').textContent = m === 'exam' ? 'Exam mode · Practice Paper 1' : 'Learn mode · Practice Paper 1';
+  $('timer').classList.toggle('hide', m !== 'exam');
+  $('submit').textContent = m === 'exam' ? 'Submit' : 'Finish';
+  show('exam'); render();
+  clearInterval(tick);
+  if (m === 'exam'){
+    tick = setInterval(() => {
+      timeLeft--; drawTimer();
+      if (timeLeft <= 0){ clearInterval(tick); finish(true); }
+    }, 1000);
+    drawTimer();
+  }
+  window.scrollTo(0,0);
+}
+
+function drawTimer(){
+  const t = Math.max(0,timeLeft), mm = String(Math.floor(t/60)).padStart(2,'0'), ss = String(t%60).padStart(2,'0');
+  $('timer').textContent = `${mm}:${ss}`;
+  $('timer').classList.toggle('low', t <= 300);
+}
+
+function render(){
+  state[cur].visited = true;
+  const q = Q[cur], s = state[cur], secIdx = SECS.indexOf(q.sec);
+  // tabs
+  $('tabs').innerHTML = SECS.map(sec => {
+    const first = Q.findIndex(x => x.sec === sec);
+    return `<button class="tab ${sec===q.sec?'on':''}" data-go="${first}">${sec} · ${Q.filter(x=>x.sec===sec).length}</button>`;
+  }).join('');
+  // question
+  const secNote = { NAT:'Numerical answer · +4 · no negative marking', MSQ:'One or more correct · up to +4 · −1 for any wrong tick', MCQ:'Exactly one correct · +3 · −0.5 if wrong' }[q.sec];
+  let body = `<div class="qhead"><b>Q${cur+1} <span class="muted small">of ${Q.length}</span></b><span class="badge">${secNote}</span></div>`;
+  body += `<div class="qtext">${q.q}</div>`;
+  if (q.fig) body += q.fig;
+  if (q.sec === 'NAT'){
+    body += `<div class="nat"><input id="natIn" inputmode="decimal" autocomplete="off" placeholder="Your answer" value="${s.ans ?? ''}"></div>
+      <div class="keypad">${['7','8','9','⌫','4','5','6','−','1','2','3','.','0','Clear'].map(k=>`<button data-k="${k}" ${k==='Clear'?'style="grid-column:span 2"':''}>${k}</button>`).join('')}</div>`;
+  } else {
+    const visual = q.opts.some(o => o.startsWith('<svg'));
+    body += `<div class="opts ${q.sec==='MSQ'?'msq':''} ${visual?'visual':''}">` + q.opts.map((o,i) => {
+      const sel = q.sec==='MSQ' ? (s.ans||[]).includes(i) : s.ans === i;
+      let cls = sel ? 'sel' : '';
+      if (s.checked){ const right = q.sec==='MSQ' ? q.ans.includes(i) : q.ans===i; if (right) cls += ' right'; else if (sel) cls += ' wrong'; }
+      return `<button class="opt ${cls}" data-o="${i}"><span class="key">${LETTERS[i]}</span><span>${o}</span></button>`;
+    }).join('') + `</div>`;
+  }
+  if (mode === 'learn' && s.checked) body += feedbackHTML(cur);
+  body += `<div class="actions">
+    <button class="btn ghost" id="prev" ${cur===0?'disabled':''}>← Back</button>
+    <button class="btn ghost" id="clear">Clear</button>
+    ${mode==='exam' ? `<button class="btn ghost" id="markBtn">${s.mark?'Unmark':'Mark for review'}</button>` : `<button class="btn" id="check" ${answered(cur)?'':'disabled'}>Check answer</button>`}
+    <span class="spacer"></span>
+    <button class="btn primary" id="next">${cur===Q.length-1?'Last question':'Save & next →'}</button></div>`;
+  $('qcard').innerHTML = body;
+  // palette
+  $('palette').innerHTML = Q.map((x,i) => {
+    const st = state[i]; let c = '';
+    if (answered(i)) c += ' ans'; else if (st.visited) c += ' skip';
+    if (st.mark) c += ' mark';
+    if (i === cur) c += ' cur';
+    return `<button class="pal${c}" data-go="${i}" title="${x.sec}">${i+1}</button>`;
+  }).join('');
+  const nAns = Q.filter((_,i)=>answered(i)).length;
+  $('counts').textContent = `${nAns} answered · ${state.filter(x=>x.mark).length} marked · ${Q.length-nAns} left`;
+  bind();
+}
+
+function feedbackHTML(i){
+  const q = Q[i], r = scoreOne(i);
+  const okTxt = r.res==='ok' ? 'Correct' : r.res==='part' ? 'Partly correct' : 'Not quite';
+  const key = q.sec==='NAT' ? q.ans.v : q.sec==='MSQ' ? q.ans.map(x=>LETTERS[x]).join(', ') : LETTERS[q.ans];
+  return `<div class="feedback ${r.res==='ok'?'ok':'no'}"><b>${okTxt}</b> · ${r.m>0?'+':''}${r.m} marks · Answer: <b>${key}</b><br>${q.exp}<br><span class="small muted">Revise: ${MODULES[q.mod]}</span></div>`;
+}
+
+function bind(){
+  document.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { cur = +b.dataset.go; render(); scrollQ(); });
+  document.querySelectorAll('[data-o]').forEach(b => b.onclick = () => {
+    const q = Q[cur], s = state[cur], i = +b.dataset.o;
+    if (s.checked) return;
+    if (q.sec === 'MSQ'){ const a = new Set(s.ans || []); a.has(i) ? a.delete(i) : a.add(i); s.ans = [...a].sort(); }
+    else s.ans = (s.ans === i ? null : i);
+    render();
+  });
+  const inp = $('natIn');
+  if (inp){
+    inp.oninput = () => { inp.value = inp.value.replace(/[^0-9.\-]/g,''); state[cur].ans = inp.value; refreshLight(); };
+    document.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      if (state[cur].checked) return;
+      const k = b.dataset.k; let v = inp.value;
+      if (k === '⌫') v = v.slice(0,-1); else if (k === 'Clear') v = ''; else if (k === '−') v = v.startsWith('-') ? v.slice(1) : '-' + v;
+      else if (k === '.') { if (!v.includes('.')) v += '.'; } else v += k;
+      inp.value = v; state[cur].ans = v; refreshLight();
+    });
+  }
+  $('prev').onclick = () => { if (cur>0){ cur--; render(); scrollQ(); } };
+  $('next').onclick = () => { if (cur<Q.length-1){ cur++; render(); scrollQ(); } };
+  $('clear').onclick = () => { if (!state[cur].checked){ state[cur].ans = null; render(); } };
+  if ($('markBtn')) $('markBtn').onclick = () => { state[cur].mark = !state[cur].mark; if (!state[cur].mark || cur===Q.length-1) render(); else { cur++; render(); scrollQ(); } };
+  if ($('check')) $('check').onclick = () => { if (answered(cur)){ state[cur].checked = true; render(); } };
+}
+function refreshLight(){
+  const nAns = Q.filter((_,i)=>answered(i)).length;
+  $('counts').textContent = `${nAns} answered · ${state.filter(x=>x.mark).length} marked · ${Q.length-nAns} left`;
+  const p = document.querySelector(`.pal[data-go="${cur}"]`); if (p){ p.classList.toggle('ans', answered(cur)); p.classList.toggle('skip', !answered(cur)); }
+  if ($('check')) $('check').disabled = !answered(cur);
+}
+function scrollQ(){ if (window.innerWidth < 820) $('qcard').scrollIntoView({behavior:'smooth', block:'start'}); }
+
+$('submit').onclick = () => {
+  const left = Q.length - Q.filter((_,i)=>answered(i)).length;
+  if (mode === 'exam' && !confirmBox(left)) return;
+  finish(false);
+};
+function confirmBox(left){
+  // simple inline confirm without blocking dialogs
+  const b = $('submit');
+  if (b.dataset.armed === '1'){ b.dataset.armed = ''; return true; }
+  b.dataset.armed = '1'; b.textContent = left ? `Submit? ${left} left` : 'Tap again to submit';
+  setTimeout(() => { b.dataset.armed = ''; b.textContent = 'Submit'; }, 3000);
+  return false;
+}
+
+function finish(auto){
+  clearInterval(tick);
+  const per = Q.map((_,i) => scoreOne(i));
+  const total = per.reduce((t,r)=>t+r.m,0);
+  const bySec = SECS.map(sec => {
+    const idx = Q.map((q,i)=>q.sec===sec?i:-1).filter(i=>i>=0);
+    return { sec, max: sec==='NAT'?32:sec==='MSQ'?40:78, got: idx.reduce((t,i)=>t+per[i].m,0),
+      att: idx.filter(answered).length, ok: idx.filter(i=>per[i].res==='ok').length, n: idx.length };
+  });
+  const mods = {};
+  Q.forEach((q,i) => { const m = mods[q.mod] || (mods[q.mod] = { n:0, ok:0 }); m.n++; if (per[i].res==='ok') m.ok++; else if (per[i].res==='part') m.ok += 0.5; });
+  const used = 3600 - timeLeft;
+  if (mode === 'exam') store.add({ d: new Date().toISOString().slice(0,10), s: total });
+  const pass = total >= CUT.high ? 'pass' : total >= CUT.low ? 'pass' : 'fail';
+  const verdict = total >= 75 ? `Competitive: ${fmt(total)} is above the 75-mark target.`
+    : total >= CUT.high ? `Above every recent GEN cut-off (47.8–54.0). Push for 75.`
+    : total >= CUT.low ? `Borderline: inside the recent GEN cut-off range (47.8–54.0).`
+    : `Below the recent GEN cut-offs (47.8–54.0). Work through the weakest modules below.`;
+  const weak = Object.entries(mods).map(([k,v])=>({k, pct: v.ok/v.n, ...v})).sort((a,b)=>a.pct-b.pct);
+  let h = `<div class="card">
+    <p class="small muted" style="margin:0">${mode==='exam' ? (auto ? 'Time up · auto-submitted' : `Submitted after ${Math.floor(used/60)} min ${used%60} s`) : 'Learn mode summary'}</p>
+    <div style="display:flex;align-items:baseline;gap:10px;margin:8px 0"><span class="score">${fmt(total)}</span><span class="muted">/ 150</span></div>
+    <div class="verdict ${pass}">${verdict}</div>
+    <div class="stats">${bySec.map(b=>`<div class="stat"><span class="small muted">${b.sec}</span><b>${fmt(b.got)} / ${b.max}</b><span class="small muted">${b.ok}/${b.n} fully right · ${b.att} tried</span></div>`).join('')}
+      <div class="stat"><span class="small muted">Final-score share</span><b>${fmt(total*0.25)}</b><span class="small muted">0.25 × Part A, out of 37.5</span></div></div>
+    <h2>By playbook module (weakest first)</h2>
+    ${weak.map(w=>`<div class="modrow"><span>${MODULES[w.k]}</span><span class="bar"><i style="width:${Math.round(w.pct*100)}%"></i></span><span class="small">${Math.round(w.pct*100)}%</span></div>`).join('')}
+    <div class="actions"><button class="btn primary" id="again">Try again</button><button class="btn" id="home">Home</button></div>
+  </div>
+  <div class="card" style="margin-top:16px"><h2>Review every question</h2>`;
+  Q.forEach((q,i) => {
+    const r = per[i], a = state[i].ans;
+    const yours = !answered(i) ? '—' : q.sec==='NAT' ? a : q.sec==='MSQ' ? a.map(x=>LETTERS[x]).join(', ') : LETTERS[a];
+    const key = q.sec==='NAT' ? q.ans.v : q.sec==='MSQ' ? q.ans.map(x=>LETTERS[x]).join(', ') : LETTERS[q.ans];
+    const tag = r.res==='ok' ? '<span class="tag ok">Correct</span>' : r.res==='part' ? '<span class="tag ok">Partial</span>' : r.res==='no' ? '<span class="tag no">Wrong</span>' : '<span class="tag na">Not attempted</span>';
+    h += `<div class="rev"><div class="qhead"><b>Q${i+1} · ${q.sec}</b><span>${tag} <span class="small muted">${r.m>0?'+':''}${r.m}</span></span></div>
+      <div class="qtext">${q.q}</div>${q.fig||''}
+      ${q.opts ? `<div class="opts ${q.opts.some(o=>o.startsWith('<svg'))?'visual':''}">${q.opts.map((o,j)=>{
+        const right = q.sec==='MSQ' ? q.ans.includes(j) : q.ans===j;
+        const sel = q.sec==='MSQ' ? (a||[]).includes(j) : a===j;
+        return `<div class="opt ${right?'right':''} ${sel&&!right?'wrong':''} ${sel?'sel':''}"><span class="key">${LETTERS[j]}</span><span>${o}</span></div>`;}).join('')}</div>` : ''}
+      <p class="small">Your answer: <b>${yours}</b> · Correct: <b>${key}</b></p>
+      <p class="small">${q.exp}</p><p class="small muted">Revise: ${MODULES[q.mod]}</p></div>`;
+  });
+  h += `</div>`;
+  $('results').innerHTML = h; show('results'); window.scrollTo(0,0);
+  $('again').onclick = () => start(mode);
+  $('home').onclick = () => { drawHistory(); show('start'); };
+}
+function fmt(n){ return (Math.round(n*100)/100).toString(); }
+function drawHistory(){
+  const h = store.get();
+  $('history').textContent = h.length ? `Your past exam-mode scores: ${h.map(x=>`${fmt(x.s)} (${x.d})`).join(' · ')}` : '';
+}
+
+$('go-exam').onclick = () => start('exam');
+$('go-learn').onclick = () => start('learn');
+drawHistory();
+})();
+</script>
+</body>
+</html>

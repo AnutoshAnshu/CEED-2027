@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ART",
+ "q": "Match each dance form with the state it is most associated with.<br><b>P</b> Kuchipudi<br><b>Q</b> Bhangra<br><b>R</b> Bharatanatyam<br><b>S</b> Sattriya<br><b>i</b> Tamil Nadu<br><b>ii</b> Andhra Pradesh<br><b>iii</b> Assam<br><b>iv</b> Punjab",
+ "figs": [],
+ "ans": 0,
+ "exp": "Kuchipudi: Andhra Pradesh; Bhangra: Punjab; Bharatanatyam: Tamil Nadu; Sattriya: Assam. Fix the pairs you are surest of first; that usually leaves only one option.",
+ "t": 50,
+ "opts_txt": [
+  "P\u2013ii, Q\u2013iv, R\u2013i, S\u2013iii",
+  "P\u2013ii, Q\u2013iv, R\u2013iii, S\u2013i",
+  "P\u2013i, Q\u2013iv, R\u2013iii, S\u2013ii",
+  "P\u2013iii, Q\u2013iv, R\u2013ii, S\u2013i"
+ ],
+ "id": "MATCH_dance"
+}

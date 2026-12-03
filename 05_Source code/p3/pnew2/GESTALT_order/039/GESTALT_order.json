@@ -1,0 +1,19 @@
+{
+ "sec": "MCQ",
+ "mod": "obs",
+ "cat": "OBS",
+ "q": "Each panel P, Q, R, S is a demonstration of one Gestalt principle of visual grouping. Which option names them in the order P, Q, R, S?",
+ "figs": [
+  "fig.png"
+ ],
+ "ans": 1,
+ "exp": "Ask what makes you group the marks in each panel. Equal marks grouped only by the gaps between them: proximity. Equal spacing but rows read as rows because the marks look alike: similarity. Broken arcs read as one circle: closure. Two smooth paths read as lines crossing rather than two bent shapes meeting: continuity. Equally spaced dots grouped by a shared background shape: common region.",
+ "t": 50,
+ "opts_txt": [
+  "Common region, proximity, continuity, similarity",
+  "Continuity, proximity, common region, similarity",
+  "Continuity, common region, proximity, similarity",
+  "Continuity, proximity, similarity, common region"
+ ],
+ "id": "GESTALT_order"
+}

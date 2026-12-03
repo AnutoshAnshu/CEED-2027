@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ENV",
+ "q": "Arrange these monuments from <b>north to south</b>.<br><b>P</b> Qutub Minar, Delhi<br><b>Q</b> Hampi<br><b>R</b> Khajuraho temples<br><b>S</b> Brihadisvara Temple, Thanjavur",
+ "figs": [],
+ "ans": 1,
+ "exp": "By latitude (\u00b0N), north to south: Qutub Minar, Delhi (28.5), Khajuraho temples (24.9), Hampi (15.3), Brihadisvara Temple, Thanjavur (10.8).",
+ "t": 45,
+ "opts_txt": [
+  "R \u2192 P \u2192 Q \u2192 S",
+  "P \u2192 R \u2192 Q \u2192 S",
+  "P \u2192 R \u2192 S \u2192 Q",
+  "P \u2192 Q \u2192 R \u2192 S"
+ ],
+ "id": "ORDER_monuments"
+}

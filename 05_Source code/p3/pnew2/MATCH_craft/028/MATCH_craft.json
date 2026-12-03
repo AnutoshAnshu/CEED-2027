@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "CRAFT",
+ "q": "Match each craft with the state it is most associated with.<br><b>P</b> Madhubani painting<br><b>Q</b> Aranmula mirror<br><b>R</b> Paithani saree<br><b>S</b> Phad painting<br><b>i</b> Kerala<br><b>ii</b> Maharashtra<br><b>iii</b> Rajasthan<br><b>iv</b> Bihar",
+ "figs": [],
+ "ans": 1,
+ "exp": "Madhubani painting: Bihar; Aranmula mirror: Kerala; Paithani saree: Maharashtra; Phad painting: Rajasthan. Fix the pairs you are surest of first; that usually leaves only one option.",
+ "t": 50,
+ "opts_txt": [
+  "P\u2013ii, Q\u2013i, R\u2013iv, S\u2013iii",
+  "P\u2013iv, Q\u2013i, R\u2013ii, S\u2013iii",
+  "P\u2013iv, Q\u2013ii, R\u2013iii, S\u2013i",
+  "P\u2013i, Q\u2013iii, R\u2013ii, S\u2013iv"
+ ],
+ "id": "MATCH_craft"
+}

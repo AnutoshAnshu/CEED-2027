@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "CRAFT",
+ "q": "Match each craft with the state it is most associated with.<br><b>P</b> Phad painting<br><b>Q</b> Pithora painting<br><b>R</b> Sujani embroidery<br><b>S</b> Cheriyal scroll painting<br><b>i</b> Bihar<br><b>ii</b> Gujarat<br><b>iii</b> Telangana<br><b>iv</b> Rajasthan",
+ "figs": [],
+ "ans": 3,
+ "exp": "Phad painting: Rajasthan; Pithora painting: Gujarat; Sujani embroidery: Bihar; Cheriyal scroll painting: Telangana. Fix the pairs you are surest of first; that usually leaves only one option.",
+ "t": 50,
+ "opts_txt": [
+  "P\u2013iv, Q\u2013iii, R\u2013ii, S\u2013i",
+  "P\u2013i, Q\u2013ii, R\u2013iv, S\u2013iii",
+  "P\u2013ii, Q\u2013iv, R\u2013iii, S\u2013i",
+  "P\u2013iv, Q\u2013ii, R\u2013i, S\u2013iii"
+ ],
+ "id": "MATCH_craft"
+}

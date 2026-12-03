@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "D:\Anutosh Ceed\05_Source code\p3\pool_new.py", line 23, in <module>
+    try: print('OK', tid, seed, run(tid, seed, root), flush=True)
+                                ^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anutosh Ceed\05_Source code\p3\pool_new.py", line 15, in run
+    t = time.time(); d = REG[tid](rng, out); d['id'] = tid
+                         ^^^^^^^^^^^^^^^^^^
+  File "D:\Anutosh Ceed/05_Source code/p3\g_ceed.py", line 170, in PAIRS_count
+    else: raise RuntimeError('no room')
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: no room

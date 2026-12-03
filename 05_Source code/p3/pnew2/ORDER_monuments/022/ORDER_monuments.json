@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ENV",
+ "q": "Arrange these monuments from <b>north to south</b>.<br><b>P</b> Basilica of Bom Jesus, Goa<br><b>Q</b> Shore Temple, Mahabalipuram<br><b>R</b> Hawa Mahal, Jaipur<br><b>S</b> Rani ki Vav, Patan",
+ "figs": [],
+ "ans": 1,
+ "exp": "By latitude (\u00b0N), north to south: Hawa Mahal, Jaipur (26.9), Rani ki Vav, Patan (23.9), Basilica of Bom Jesus, Goa (15.5), Shore Temple, Mahabalipuram (12.6).",
+ "t": 45,
+ "opts_txt": [
+  "R \u2192 Q \u2192 P \u2192 S",
+  "R \u2192 S \u2192 P \u2192 Q",
+  "R \u2192 P \u2192 S \u2192 Q",
+  "R \u2192 S \u2192 Q \u2192 P"
+ ],
+ "id": "ORDER_monuments"
+}

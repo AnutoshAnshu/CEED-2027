@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ART",
+ "q": "Match each dance form with the state it is most associated with.<br><b>P</b> Mohiniyattam<br><b>Q</b> Bihu<br><b>R</b> Ghoomar<br><b>S</b> Yakshagana<br><b>i</b> Assam<br><b>ii</b> Karnataka<br><b>iii</b> Rajasthan<br><b>iv</b> Kerala",
+ "figs": [],
+ "ans": 0,
+ "exp": "Mohiniyattam: Kerala; Bihu: Assam; Ghoomar: Rajasthan; Yakshagana: Karnataka. Fix the pairs you are surest of first; that usually leaves only one option.",
+ "t": 50,
+ "opts_txt": [
+  "P\u2013iv, Q\u2013i, R\u2013iii, S\u2013ii",
+  "P\u2013iv, Q\u2013ii, R\u2013iii, S\u2013i",
+  "P\u2013i, Q\u2013ii, R\u2013iii, S\u2013iv",
+  "P\u2013iv, Q\u2013iii, R\u2013i, S\u2013ii"
+ ],
+ "id": "MATCH_dance"
+}

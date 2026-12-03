@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ENV",
+ "q": "Arrange these monuments from <b>north to south</b>.<br><b>P</b> Charminar, Hyderabad<br><b>Q</b> Victoria Memorial, Kolkata<br><b>R</b> Ellora Caves<br><b>S</b> Basilica of Bom Jesus, Goa",
+ "figs": [],
+ "ans": 0,
+ "exp": "By latitude (\u00b0N), north to south: Victoria Memorial, Kolkata (22.5), Ellora Caves (20), Charminar, Hyderabad (17.4), Basilica of Bom Jesus, Goa (15.5).",
+ "t": 45,
+ "opts_txt": [
+  "Q \u2192 R \u2192 P \u2192 S",
+  "Q \u2192 P \u2192 R \u2192 S",
+  "Q \u2192 S \u2192 P \u2192 R",
+  "R \u2192 Q \u2192 P \u2192 S"
+ ],
+ "id": "ORDER_monuments"
+}

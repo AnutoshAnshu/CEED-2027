@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ENV",
+ "q": "Arrange these monuments from <b>north to south</b>.<br><b>P</b> Gateway of India, Mumbai<br><b>Q</b> Taj Mahal, Agra<br><b>R</b> Mysore Palace<br><b>S</b> Basilica of Bom Jesus, Goa",
+ "figs": [],
+ "ans": 3,
+ "exp": "By latitude (\u00b0N), north to south: Taj Mahal, Agra (27.2), Gateway of India, Mumbai (18.9), Basilica of Bom Jesus, Goa (15.5), Mysore Palace (12.3).",
+ "t": 45,
+ "opts_txt": [
+  "Q \u2192 P \u2192 R \u2192 S",
+  "P \u2192 Q \u2192 S \u2192 R",
+  "Q \u2192 S \u2192 P \u2192 R",
+  "Q \u2192 P \u2192 S \u2192 R"
+ ],
+ "id": "ORDER_monuments"
+}

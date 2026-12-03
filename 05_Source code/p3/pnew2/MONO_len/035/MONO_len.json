@@ -1,0 +1,16 @@
+{
+ "sec": "NAT",
+ "mod": "typo",
+ "cat": "TYPO",
+ "q": "Both lines are set in the same <b>monospaced</b> typeface, in which every character, including each space and punctuation mark, takes the same width. Line 1, as printed, measures 42 mm from the left edge of its first character to the right edge of its last. Line 2 is then printed at half the font size of line 1. How long, in mm, is line 2?",
+ "figs": [
+  "fig.png"
+ ],
+ "ans": {
+  "v": 32.0,
+  "tol": 0.5
+ },
+ "exp": "Line 1 has 21 characters (spaces and punctuation included), so each is 42 \u00f7 21 = 2 mm wide. Line 2 has 32 characters: 32 \u00d7 2 \u00d7 0.5 = 32 mm, because width scales with font size. The usual slip is forgetting the spaces or the final full stop.",
+ "t": 80,
+ "id": "MONO_len"
+}

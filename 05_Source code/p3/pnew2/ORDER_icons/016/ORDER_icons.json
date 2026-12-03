@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "DES",
+ "q": "Arrange these products in the order in which they were <b>first introduced</b>, earliest first.<br><b>P</b> Thonet No. 14 chair<br><b>Q</b> Barcelona Chair (Mies van der Rohe)<br><b>R</b> Bajaj Chetak scooter<br><b>S</b> Apple iPhone",
+ "figs": [],
+ "ans": 3,
+ "exp": "Years of introduction: Thonet No. 14 chair (1859), Barcelona Chair (Mies van der Rohe) (1929), Bajaj Chetak scooter (1972), Apple iPhone (2007).",
+ "t": 45,
+ "opts_txt": [
+  "P \u2192 R \u2192 Q \u2192 S",
+  "Q \u2192 P \u2192 R \u2192 S",
+  "P \u2192 Q \u2192 S \u2192 R",
+  "P \u2192 Q \u2192 R \u2192 S"
+ ],
+ "id": "ORDER_icons"
+}

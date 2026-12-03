@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "DES",
+ "q": "Arrange these products in the order in which they were <b>first introduced</b>, earliest first.<br><b>P</b> Eames Lounge Chair<br><b>Q</b> Sony Walkman<br><b>R</b> Barcelona Chair (Mies van der Rohe)<br><b>S</b> Apple iPod",
+ "figs": [],
+ "ans": 3,
+ "exp": "Years of introduction: Barcelona Chair (Mies van der Rohe) (1929), Eames Lounge Chair (1956), Sony Walkman (1979), Apple iPod (2001).",
+ "t": 45,
+ "opts_txt": [
+  "R \u2192 P \u2192 S \u2192 Q",
+  "Q \u2192 P \u2192 R \u2192 S",
+  "R \u2192 Q \u2192 P \u2192 S",
+  "R \u2192 P \u2192 Q \u2192 S"
+ ],
+ "id": "ORDER_icons"
+}

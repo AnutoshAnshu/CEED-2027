@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "CRAFT",
+ "q": "Match each craft with the state it is most associated with.<br><b>P</b> Kondapalli toys<br><b>Q</b> Tanjore painting<br><b>R</b> Warli painting<br><b>S</b> Bidriware<br><b>i</b> Karnataka<br><b>ii</b> Andhra Pradesh<br><b>iii</b> Maharashtra<br><b>iv</b> Tamil Nadu",
+ "figs": [],
+ "ans": 0,
+ "exp": "Kondapalli toys: Andhra Pradesh; Tanjore painting: Tamil Nadu; Warli painting: Maharashtra; Bidriware: Karnataka. Fix the pairs you are surest of first; that usually leaves only one option.",
+ "t": 50,
+ "opts_txt": [
+  "P\u2013ii, Q\u2013iv, R\u2013iii, S\u2013i",
+  "P\u2013iii, Q\u2013iv, R\u2013ii, S\u2013i",
+  "P\u2013iii, Q\u2013ii, R\u2013iv, S\u2013i",
+  "P\u2013i, Q\u2013iv, R\u2013iii, S\u2013ii"
+ ],
+ "id": "MATCH_craft"
+}

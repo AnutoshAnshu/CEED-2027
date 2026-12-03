@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "DES",
+ "q": "Arrange these products in the order in which they were <b>first introduced</b>, earliest first.<br><b>P</b> Panton Chair<br><b>Q</b> Sony Walkman<br><b>R</b> Juicy Salif lemon squeezer (Starck)<br><b>S</b> Apple iPhone",
+ "figs": [],
+ "ans": 0,
+ "exp": "Years of introduction: Panton Chair (1967), Sony Walkman (1979), Juicy Salif lemon squeezer (Starck) (1990), Apple iPhone (2007).",
+ "t": 45,
+ "opts_txt": [
+  "P \u2192 Q \u2192 R \u2192 S",
+  "Q \u2192 P \u2192 R \u2192 S",
+  "P \u2192 R \u2192 Q \u2192 S",
+  "P \u2192 Q \u2192 S \u2192 R"
+ ],
+ "id": "ORDER_icons"
+}

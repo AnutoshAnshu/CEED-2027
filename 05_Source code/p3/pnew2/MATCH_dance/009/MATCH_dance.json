@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ART",
+ "q": "Match each dance form with the state it is most associated with.<br><b>P</b> Odissi<br><b>Q</b> Yakshagana<br><b>R</b> Kuchipudi<br><b>S</b> Kathak<br><b>i</b> Uttar Pradesh<br><b>ii</b> Odisha<br><b>iii</b> Andhra Pradesh<br><b>iv</b> Karnataka",
+ "figs": [],
+ "ans": 1,
+ "exp": "Odissi: Odisha; Yakshagana: Karnataka; Kuchipudi: Andhra Pradesh; Kathak: Uttar Pradesh. Fix the pairs you are surest of first; that usually leaves only one option.",
+ "t": 50,
+ "opts_txt": [
+  "P\u2013iii, Q\u2013iv, R\u2013ii, S\u2013i",
+  "P\u2013ii, Q\u2013iv, R\u2013iii, S\u2013i",
+  "P\u2013ii, Q\u2013i, R\u2013iv, S\u2013iii",
+  "P\u2013iii, Q\u2013i, R\u2013ii, S\u2013iv"
+ ],
+ "id": "MATCH_dance"
+}

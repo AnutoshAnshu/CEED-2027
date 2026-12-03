@@ -1,0 +1,19 @@
+{
+ "sec": "MCQ",
+ "mod": "typo",
+ "cat": "TYPO",
+ "q": "Which option is set in the <b>same typeface</b> as the word in the figure? (Size does not matter.)",
+ "figs": [
+  "fig.png"
+ ],
+ "ans": 2,
+ "exp": "The figure is set in Bell MT. Option typefaces: A Georgia; B Century; C Bell MT; D Lora. All four are serif faces, so compare letter by letter, not the overall feel: the tail of g and y, the leg of R and K, the bowl of a, the terminals of t and r, and whether the round letters are true circles. Pick the letters the words share first.",
+ "t": 55,
+ "opts_img": [
+  "o0.png",
+  "o1.png",
+  "o2.png",
+  "o3.png"
+ ],
+ "id": "FONT_same"
+}

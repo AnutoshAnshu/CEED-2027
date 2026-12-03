@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "CRAFT",
+ "q": "Match each craft with the state it is most associated with.<br><b>P</b> Kantha embroidery<br><b>Q</b> Pochampally ikat<br><b>R</b> Gond painting<br><b>S</b> Kondapalli toys<br><b>i</b> Madhya Pradesh<br><b>ii</b> West Bengal<br><b>iii</b> Andhra Pradesh<br><b>iv</b> Telangana",
+ "figs": [],
+ "ans": 1,
+ "exp": "Kantha embroidery: West Bengal; Pochampally ikat: Telangana; Gond painting: Madhya Pradesh; Kondapalli toys: Andhra Pradesh. Fix the pairs you are surest of first; that usually leaves only one option.",
+ "t": 50,
+ "opts_txt": [
+  "P\u2013ii, Q\u2013iv, R\u2013iii, S\u2013i",
+  "P\u2013ii, Q\u2013iv, R\u2013i, S\u2013iii",
+  "P\u2013iii, Q\u2013iv, R\u2013ii, S\u2013i",
+  "P\u2013iii, Q\u2013iv, R\u2013i, S\u2013ii"
+ ],
+ "id": "MATCH_craft"
+}

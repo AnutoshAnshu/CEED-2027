@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "CRAFT",
+ "q": "Match each craft with the state it is most associated with.<br><b>P</b> Toda embroidery<br><b>Q</b> Blue pottery<br><b>R</b> Cheriyal scroll painting<br><b>S</b> Chanderi weaving<br><b>i</b> Tamil Nadu<br><b>ii</b> Rajasthan<br><b>iii</b> Madhya Pradesh<br><b>iv</b> Telangana",
+ "figs": [],
+ "ans": 0,
+ "exp": "Toda embroidery: Tamil Nadu; Blue pottery: Rajasthan; Cheriyal scroll painting: Telangana; Chanderi weaving: Madhya Pradesh. Fix the pairs you are surest of first; that usually leaves only one option.",
+ "t": 50,
+ "opts_txt": [
+  "P\u2013i, Q\u2013ii, R\u2013iv, S\u2013iii",
+  "P\u2013iii, Q\u2013ii, R\u2013iv, S\u2013i",
+  "P\u2013i, Q\u2013iii, R\u2013iv, S\u2013ii",
+  "P\u2013iv, Q\u2013iii, R\u2013i, S\u2013ii"
+ ],
+ "id": "MATCH_craft"
+}

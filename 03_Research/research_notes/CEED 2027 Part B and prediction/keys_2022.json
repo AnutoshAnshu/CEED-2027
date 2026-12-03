@@ -1,0 +1,256 @@
+{
+  "year": 2022,
+  "exam_date": "2022-01-23",
+  "paper_pdf": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2022_Qestion_Paper.pdf",
+  "key_pdf": "https://www.ceed.iitb.ac.in/2027/downloads/CEED_2022_Answer_Key.pdf",
+  "sections": [
+    {
+      "type": "NAT",
+      "from": 1,
+      "to": 8,
+      "marks": 3,
+      "neg": 0
+    },
+    {
+      "type": "MSQ",
+      "from": 9,
+      "to": 18,
+      "marks": 3,
+      "neg": 0.2,
+      "partial": false
+    },
+    {
+      "type": "MCQ",
+      "from": 19,
+      "to": 41,
+      "marks": 2,
+      "neg": 0.5
+    }
+  ],
+  "answers": {
+    "1": {
+      "type": "NAT",
+      "value": 27,
+      "min": 27,
+      "max": 27
+    },
+    "2": {
+      "type": "NAT",
+      "value": 3214765,
+      "min": 3214765,
+      "max": 3214765
+    },
+    "3": {
+      "type": "NAT",
+      "value": 5,
+      "min": 5,
+      "max": 5
+    },
+    "4": {
+      "type": "NAT",
+      "value": 0.5,
+      "min": 0.5,
+      "max": 0.5
+    },
+    "5": {
+      "type": "NAT",
+      "value": 112,
+      "min": 112,
+      "max": 112
+    },
+    "6": {
+      "type": "NAT",
+      "value": 7.2,
+      "min": 7.2,
+      "max": 7.2
+    },
+    "7": {
+      "type": "NAT",
+      "value": 420,
+      "min": 420,
+      "max": 420
+    },
+    "8": {
+      "type": "NAT",
+      "value": 14,
+      "min": 14,
+      "max": 14
+    },
+    "9": {
+      "type": "MSQ",
+      "value": [
+        "B",
+        "D"
+      ]
+    },
+    "10": {
+      "type": "MSQ",
+      "value": [
+        "D"
+      ]
+    },
+    "11": {
+      "type": "MSQ",
+      "value": [
+        "B",
+        "D"
+      ]
+    },
+    "12": {
+      "type": "MSQ",
+      "value": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    "13": {
+      "type": "MSQ",
+      "value": [
+        "B",
+        "C"
+      ]
+    },
+    "14": {
+      "type": "MSQ",
+      "value": [
+        "A",
+        "B"
+      ]
+    },
+    "15": {
+      "type": "MSQ",
+      "value": [
+        "B",
+        "C"
+      ]
+    },
+    "16": {
+      "type": "MSQ",
+      "value": [
+        "C",
+        "D"
+      ]
+    },
+    "17": {
+      "type": "MSQ",
+      "value": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    "18": {
+      "type": "MSQ",
+      "value": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    "19": {
+      "type": "MCQ",
+      "value": "D"
+    },
+    "20": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "21": {
+      "type": "MCQ",
+      "value": "D"
+    },
+    "22": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "23": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "24": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "25": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "26": {
+      "type": "MCQ",
+      "value": "A"
+    },
+    "27": {
+      "type": "MCQ",
+      "value": "D"
+    },
+    "28": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "29": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "30": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "31": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "32": {
+      "type": "MCQ",
+      "value": "D"
+    },
+    "33": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "34": {
+      "type": "MCQ",
+      "value": "A"
+    },
+    "35": {
+      "type": "MCQ",
+      "value": "D"
+    },
+    "36": {
+      "type": "MCQ",
+      "value": "B"
+    },
+    "37": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "38": {
+      "type": "MCQ",
+      "value": "D"
+    },
+    "39": {
+      "type": "MCQ",
+      "value": "A"
+    },
+    "40": {
+      "type": "MCQ",
+      "value": "C"
+    },
+    "41": {
+      "type": "MCQ",
+      "value": "C"
+    }
+  },
+  "dropped": [],
+  "uncertain": [
+    "sections marks/neg: the official 2022 paper PDF has no instructions page, and no official 2022 brochure could be reached. The question ranges (1-8 NAT, 9-18 MSQ, 19-41 MCQ) come from the paper's section headings. Marks 3/3/2 match the Careers360 section totals (24/30/46 = 100) and the official 2023 paper. MSQ neg 0.2 is taken from 2023; Careers360 reported 0.25 for 2022. NOT officially verified.",
+    "exam_date: from news reports (Careers360), not from a ceed.iitb.ac.in page",
+    "2: NAT answer is the sequence 3214765, entered as one number",
+    "4 and 6: decimal answers (0.5, 7.2); the key shows no tolerance range",
+    "10: the MSQ key is a single option, D",
+    "key_pdf: titled only 'CEED 2022 ANSWER KEY' (not labelled final). The draft key could not be reached for comparison."
+  ],
+  "part_a_total": 100,
+  "part_a_duration_min": 60,
+  "neg_convention": "neg = marks deducted for a wrong answer, as a positive number (neg 0.5 means -0.5)."
+}

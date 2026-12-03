@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ART",
+ "q": "Arrange these art and design movements in the order in which they <b>began</b>, earliest first.<br><b>P</b> Romanticism<br><b>Q</b> Abstract Expressionism<br><b>R</b> Rococo<br><b>S</b> Realism",
+ "figs": [],
+ "ans": 2,
+ "exp": "Approximate start dates: Rococo (1730), Romanticism (1800), Realism (1848), Abstract Expressionism (1945).",
+ "t": 45,
+ "opts_txt": [
+  "R \u2192 S \u2192 P \u2192 Q",
+  "P \u2192 R \u2192 S \u2192 Q",
+  "R \u2192 P \u2192 S \u2192 Q",
+  "R \u2192 P \u2192 Q \u2192 S"
+ ],
+ "id": "ORDER_movements"
+}

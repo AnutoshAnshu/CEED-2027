@@ -1,0 +1,22 @@
+{
+ "sec": "MSQ",
+ "mod": "typo",
+ "cat": "TYPO",
+ "q": "Which options are set in the <b>same typeface</b> as the word in the figure? (Size does not matter.)",
+ "figs": [
+  "fig.png"
+ ],
+ "ans": [
+  0,
+  1
+ ],
+ "exp": "The figure is set in Josefin Sans. Option typefaces: A Josefin Sans; B Josefin Sans; C Poppins; D Century Gothic. All four are geometric sans faces, so compare letter by letter, not the overall feel: the tail of g and y, the leg of R and K, the bowl of a, the terminals of t and r, and whether the round letters are true circles. Pick the letters the words share first.",
+ "t": 75,
+ "opts_img": [
+  "o0.png",
+  "o1.png",
+  "o2.png",
+  "o3.png"
+ ],
+ "id": "FONT_sameM"
+}

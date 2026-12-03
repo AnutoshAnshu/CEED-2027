@@ -1,0 +1,17 @@
+{
+ "sec": "MCQ",
+ "mod": "gk",
+ "cat": "ART",
+ "q": "Arrange these art and design movements in the order in which they <b>began</b>, earliest first.<br><b>P</b> Impressionism<br><b>Q</b> Pop Art<br><b>R</b> Romanticism<br><b>S</b> Dada",
+ "figs": [],
+ "ans": 2,
+ "exp": "Approximate start dates: Romanticism (1800), Impressionism (1872), Dada (1916), Pop Art (1956).",
+ "t": 45,
+ "opts_txt": [
+  "R \u2192 S \u2192 P \u2192 Q",
+  "P \u2192 R \u2192 S \u2192 Q",
+  "R \u2192 P \u2192 S \u2192 Q",
+  "R \u2192 P \u2192 Q \u2192 S"
+ ],
+ "id": "ORDER_movements"
+}
